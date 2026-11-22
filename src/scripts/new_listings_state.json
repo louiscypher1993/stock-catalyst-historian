@@ -10848,7 +10848,37 @@
     "LOBKV": "2026-11-15",
     "ALDUF": "2026-11-15",
     "ALDWF": "2026-11-15",
-    "LXPIF": "2026-11-15"
+    "LXPIF": "2026-11-15",
+    "NSANY": "2026-11-22",
+    "CORE": "2026-11-22",
+    "EWGFF": "2026-11-22",
+    "ACCH": "2026-11-22",
+    "GWHTQ": "2026-11-22",
+    "PLCEQ": "2026-11-22",
+    "LITF": "2026-11-22",
+    "RDEV": "2026-11-22",
+    "NSCL": "2026-11-22",
+    "TGAI": "2026-11-22",
+    "FUTAY": "2026-11-22",
+    "SCNLF": "2026-11-22",
+    "ZEC": "2026-11-22",
+    "AICP": "2026-11-22",
+    "VCISF": "2026-11-22",
+    "NSANF": "2026-11-22",
+    "CCCP": "2026-11-22",
+    "PRLEQ": "2026-11-22",
+    "PRLPQ": "2026-11-22",
+    "XSUN": "2026-11-22",
+    "PSQHW": "2026-11-22",
+    "RITRD": "2026-11-22",
+    "APLR": "2026-11-22",
+    "BKAIF": "2026-11-22",
+    "FUTIF": "2026-11-22",
+    "SHGSY": "2026-11-22",
+    "CHRHF": "2026-11-22",
+    "CRVNY": "2026-11-22",
+    "MZRHY": "2026-11-22",
+    "MZTFF": "2026-11-22"
   },
   "rejected": {
     "FOIL": {
@@ -11080,48 +11110,44 @@
       "reason": "bars=56 close=10.08 medDV=0.0M"
     },
     "NXAT": {
-      "date": "2026-10-18",
-      "reason": "bars=65 close=0.49 medDV=0.1M"
+      "date": "2026-11-22",
+      "reason": "bars=65 close=0.55 medDV=0.1M"
     },
     "SGRX": {
-      "date": "2026-10-18",
-      "reason": "bars=65 close=0.87 medDV=0.2M"
+      "date": "2026-11-22",
+      "reason": "bars=62 close=2.18 medDV=0.3M"
     },
     "EOCN": {
-      "date": "2026-10-18",
-      "reason": "bars=65 close=2.85 medDV=0.0M"
+      "date": "2026-11-22",
+      "reason": "bars=65 close=1.78 medDV=0.0M"
     },
     "ATTT": {
-      "date": "2026-10-18",
-      "reason": "bars=55 close=2.55 medDV=0.0M"
+      "date": "2026-11-22",
+      "reason": "bars=65 close=2.41 medDV=0.0M"
     },
     "CHAD": {
-      "date": "2026-10-18",
-      "reason": "bars=29 close=9.34 medDV=0.3M"
+      "date": "2026-11-22",
+      "reason": "bars=54 close=9.94 medDV=0.3M"
     },
     "MNGU": {
-      "date": "2026-10-18",
-      "reason": "bars=36 close=26.01 medDV=0.1M"
-    },
-    "KRSA": {
-      "date": "2026-10-18",
-      "reason": "bars=65 close=32.38 medDV=0.5M"
+      "date": "2026-11-22",
+      "reason": "bars=61 close=11.14 medDV=0.1M"
     },
     "NMCO-RI": {
       "date": "2026-09-13",
       "reason": "bars=1 close=0.02 medDV=0.0M"
     },
     "NXATW": {
-      "date": "2026-10-18",
+      "date": "2026-11-22",
       "reason": "bars=1 close=0.01 medDV=0.0M"
     },
     "AMACW": {
-      "date": "2026-10-18",
-      "reason": "bars=29 close=0.21 medDV=0.0M"
+      "date": "2026-11-22",
+      "reason": "bars=54 close=0.18 medDV=0.0M"
     },
     "BRTMW": {
-      "date": "2026-10-18",
-      "reason": "bars=27 close=0.25 medDV=0.0M"
+      "date": "2026-11-22",
+      "reason": "bars=52 close=0.28 medDV=0.0M"
     },
     "DRK": {
       "date": "2026-10-25",
@@ -11312,28 +11338,28 @@
       "reason": "bars=30 close=0.41 medDV=0.0M"
     },
     "IRLA": {
-      "date": "2026-10-18",
-      "reason": "bars=65 close=32.03 medDV=0.7M"
+      "date": "2026-11-22",
+      "reason": "bars=65 close=39.88 medDV=1.1M"
     },
     "BDAI": {
-      "date": "2026-10-18",
-      "reason": "bars=65 close=2.27 medDV=0.1M"
+      "date": "2026-11-22",
+      "reason": "bars=65 close=1.52 medDV=0.1M"
     },
     "RNTZ": {
-      "date": "2026-10-18",
-      "reason": "bars=65 close=4.53 medDV=0.0M"
+      "date": "2026-11-22",
+      "reason": "bars=65 close=3.72 medDV=0.1M"
     },
     "AXNX": {
-      "date": "2026-10-18",
-      "reason": "bars=65 close=0.47 medDV=0.3M"
+      "date": "2026-11-22",
+      "reason": "bars=65 close=0.83 medDV=0.2M"
     },
     "MGOL": {
       "date": "2026-10-18",
       "reason": "bars=3 close=14.07 medDV=0.0M"
     },
     "SKYD-WT": {
-      "date": "2026-10-18",
-      "reason": "bars=1 close=2.85 medDV=133.9M"
+      "date": "2026-11-22",
+      "reason": "bars=1 close=2.87 medDV=6.1M"
     },
     "BMMX": {
       "date": "2026-10-25",
@@ -11490,6 +11516,46 @@
     "SCQCW": {
       "date": "2026-11-15",
       "reason": "bars=1 close=0.03 medDV=0.0M"
+    },
+    "HBR": {
+      "date": "2026-11-22",
+      "reason": "bars=65 close=6.82 medDV=0.7M"
+    },
+    "FDGX": {
+      "date": "2026-11-22",
+      "reason": "bars=65 close=10.40 medDV=0.3M"
+    },
+    "SONN": {
+      "date": "2026-11-22",
+      "reason": "bars=1 close=51.02 medDV=60.4M"
+    },
+    "ENVXW": {
+      "date": "2026-11-22",
+      "reason": "bars=2 close=0.10 medDV=0.6M"
+    },
+    "FDGXU": {
+      "date": "2026-11-22",
+      "reason": "bars=65 close=10.33 medDV=0.0M"
+    },
+    "FDGXW": {
+      "date": "2026-11-22",
+      "reason": "bars=1 close=0.10 medDV=0.0M"
+    },
+    "BRRKW": {
+      "date": "2026-11-22",
+      "reason": "bars=1 close=0.15 medDV=0.0M"
+    },
+    "CZZL": {
+      "date": "2026-11-22",
+      "reason": "bars=12 close=4.07 medDV=0.0M"
+    },
+    "FBLLU": {
+      "date": "2026-11-22",
+      "reason": "bars=0 close=n/a medDV=0.0M"
+    },
+    "PORT-WT": {
+      "date": "2026-11-22",
+      "reason": "bars=1 close=0.19 medDV=0.0M"
     }
   },
   "added": {
@@ -11518,6 +11584,9 @@
     "METAM": "2026-11-08",
     "QUIT": "2026-11-15",
     "GLLD": "2026-11-15",
-    "LOB-PB": "2026-11-15"
+    "LOB-PB": "2026-11-15",
+    "HZN": "2026-11-22",
+    "KRSA": "2026-11-22",
+    "VRSA": "2026-11-22"
   }
 }

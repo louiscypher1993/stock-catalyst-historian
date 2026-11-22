@@ -1,8 +1,8 @@
 {
   "_note": "symbol -> FINRA consolidated short interest (US-listed only). Source: cdn.finra.org biweekly settlement file, free/no-auth. Point-in-time via settlementDate. Rebuild via buildShortInterest.ts.",
-  "_built": "2026-11-15",
-  "_settlementDate": "20261015",
-  "_sourceUrl": "https://cdn.finra.org/equity/otcmarket/biweekly/shrt20261015.csv",
+  "_built": "2026-11-22",
+  "_settlementDate": "20261030",
+  "_sourceUrl": "https://cdn.finra.org/equity/otcmarket/biweekly/shrt20261030.csv",
   "_unmatched": [
     "CAG",
     "RIG",

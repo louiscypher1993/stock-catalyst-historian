@@ -104,6 +104,18 @@
     {
       "symbol": "LOB-PB",
       "companyName": "Live Oak Bancshares, Inc."
+    },
+    {
+      "symbol": "HZN",
+      "companyName": "Bright Horizon Energy Corp"
+    },
+    {
+      "symbol": "KRSA",
+      "companyName": "Korsana Biosciences, Inc."
+    },
+    {
+      "symbol": "VRSA",
+      "companyName": "Versa Bancorp"
     }
   ]
 }
