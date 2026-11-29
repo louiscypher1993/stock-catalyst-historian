@@ -10878,7 +10878,18 @@
     "CHRHF": "2026-11-22",
     "CRVNY": "2026-11-22",
     "MZRHY": "2026-11-22",
-    "MZTFF": "2026-11-22"
+    "MZTFF": "2026-11-22",
+    "ZENO": "2026-11-29",
+    "MERCQ": "2026-11-29",
+    "BRBM": "2026-11-29",
+    "UBTRY": "2026-11-29",
+    "ANSS": "2026-11-29",
+    "EVFMD": "2026-11-29",
+    "CPCPD": "2026-11-29",
+    "LVWRW": "2026-11-29",
+    "TPROF": "2026-11-29",
+    "SHGHF": "2026-11-29",
+    "UBTRF": "2026-11-29"
   },
   "rejected": {
     "FOIL": {
@@ -11150,44 +11161,44 @@
       "reason": "bars=52 close=0.28 medDV=0.0M"
     },
     "DRK": {
-      "date": "2026-10-25",
-      "reason": "bars=65 close=1.96 medDV=0.6M"
+      "date": "2026-11-29",
+      "reason": "bars=64 close=1.22 medDV=0.4M"
     },
     "CATLR": {
-      "date": "2026-10-25",
-      "reason": "bars=27 close=0.18 medDV=0.0M"
+      "date": "2026-11-29",
+      "reason": "bars=51 close=0.13 medDV=0.0M"
     },
     "LEDRU": {
-      "date": "2026-10-25",
-      "reason": "bars=26 close=9.96 medDV=0.0M"
+      "date": "2026-11-29",
+      "reason": "bars=50 close=9.97 medDV=0.0M"
     },
     "HYAC-UN": {
-      "date": "2026-10-25",
-      "reason": "bars=27 close=10.01 medDV=0.1M"
+      "date": "2026-11-29",
+      "reason": "bars=51 close=9.95 medDV=0.0M"
     },
     "XIIIW": {
-      "date": "2026-10-25",
-      "reason": "bars=26 close=0.96 medDV=0.0M"
+      "date": "2026-11-29",
+      "reason": "bars=50 close=0.95 medDV=0.0M"
     },
     "TLACW": {
-      "date": "2026-10-25",
-      "reason": "bars=27 close=0.15 medDV=0.0M"
+      "date": "2026-11-29",
+      "reason": "bars=51 close=0.15 medDV=0.0M"
     },
     "MTAKW": {
-      "date": "2026-10-25",
-      "reason": "bars=27 close=0.18 medDV=0.0M"
+      "date": "2026-11-29",
+      "reason": "bars=51 close=0.18 medDV=0.0M"
     },
     "OCLTR": {
-      "date": "2026-10-25",
-      "reason": "bars=31 close=0.20 medDV=0.0M"
+      "date": "2026-11-29",
+      "reason": "bars=55 close=0.16 medDV=0.0M"
     },
     "OCLTW": {
-      "date": "2026-10-25",
-      "reason": "bars=1 close=0.03 medDV=0.0M"
+      "date": "2026-11-29",
+      "reason": "bars=1 close=0.02 medDV=0.0M"
     },
     "RNAQW": {
-      "date": "2026-10-25",
-      "reason": "bars=29 close=0.40 medDV=0.0M"
+      "date": "2026-11-29",
+      "reason": "bars=53 close=0.56 medDV=0.0M"
     },
     "SVIA": {
       "date": "2026-11-01",
@@ -11362,40 +11373,36 @@
       "reason": "bars=1 close=2.87 medDV=6.1M"
     },
     "BMMX": {
-      "date": "2026-10-25",
-      "reason": "bars=7 close=2.95 medDV=0.2M"
+      "date": "2026-11-29",
+      "reason": "bars=31 close=2.65 medDV=0.0M"
     },
     "LCU": {
-      "date": "2026-10-25",
-      "reason": "bars=65 close=4.01 medDV=0.0M"
+      "date": "2026-11-29",
+      "reason": "bars=64 close=3.47 medDV=0.0M"
     },
     "DCM": {
-      "date": "2026-10-25",
-      "reason": "bars=65 close=3.74 medDV=0.1M"
+      "date": "2026-11-29",
+      "reason": "bars=64 close=3.52 medDV=0.1M"
     },
     "SRTM": {
-      "date": "2026-10-25",
-      "reason": "bars=64 close=0.43 medDV=0.1M"
+      "date": "2026-11-29",
+      "reason": "bars=64 close=0.29 medDV=0.2M"
     },
     "LTCC": {
-      "date": "2026-10-25",
-      "reason": "bars=65 close=14.19 medDV=0.3M"
-    },
-    "SATS": {
-      "date": "2026-10-25",
-      "reason": "bars=4 close=94.88 medDV=60.7M"
+      "date": "2026-11-29",
+      "reason": "bars=64 close=10.64 medDV=0.5M"
     },
     "MSGK-WI": {
       "date": "2026-10-25",
       "reason": "bars=3 close=293.00 medDV=0.5M"
     },
     "IIPR-PB": {
-      "date": "2026-10-25",
-      "reason": "bars=5 close=24.90 medDV=0.5M"
+      "date": "2026-11-29",
+      "reason": "bars=29 close=25.62 medDV=0.1M"
     },
     "NANOW": {
-      "date": "2026-10-25",
-      "reason": "bars=1 close=0.69 medDV=0.5M"
+      "date": "2026-11-29",
+      "reason": "bars=1 close=0.59 medDV=0.0M"
     },
     "MSGR-WI": {
       "date": "2026-10-25",
@@ -11556,6 +11563,30 @@
     "PORT-WT": {
       "date": "2026-11-22",
       "reason": "bars=1 close=0.19 medDV=0.0M"
+    },
+    "AVZO": {
+      "date": "2026-11-29",
+      "reason": "bars=64 close=5.39 medDV=0.2M"
+    },
+    "BIPF-PA": {
+      "date": "2026-11-29",
+      "reason": "bars=1 close=15.71 medDV=0.1M"
+    },
+    "BIPF-PB": {
+      "date": "2026-11-29",
+      "reason": "bars=1 close=15.40 medDV=0.3M"
+    },
+    "VESI": {
+      "date": "2026-11-29",
+      "reason": "bars=1 close=0.76 medDV=6.3M"
+    },
+    "EVRL": {
+      "date": "2026-11-29",
+      "reason": "bars=1 close=0.85 medDV=3.2M"
+    },
+    "EVRLW": {
+      "date": "2026-11-29",
+      "reason": "bars=1 close=0.04 medDV=0.0M"
     }
   },
   "added": {
@@ -11587,6 +11618,7 @@
     "LOB-PB": "2026-11-15",
     "HZN": "2026-11-22",
     "KRSA": "2026-11-22",
-    "VRSA": "2026-11-22"
+    "VRSA": "2026-11-22",
+    "SATS": "2026-11-29"
   }
 }

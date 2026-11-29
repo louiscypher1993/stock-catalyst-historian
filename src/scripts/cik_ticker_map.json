@@ -1642,6 +1642,7 @@
   "1013131": "BVN",
   "1013237": "FDS",
   "1013272": "NWFL",
+  "1013462": "ANSS",
   "1013488": "BJRI",
   "1013605": "PDS",
   "1013857": "PEGA",
@@ -4710,6 +4711,7 @@
   "1670076": "ULCC",
   "1670541": "ADNT",
   "1670592": "YETI",
+  "1670747": "BRBM",
   "1671132": "SONG",
   "1671235": "BMRRY",
   "1671502": "QNRX",
@@ -8214,6 +8216,7 @@
   "2136449": "CSCM",
   "2136530": "MIAC",
   "2136706": "NMRRY",
+  "2136881": "ZENO",
   "2137137": "BEMPY",
   "2137358": "OSOPF",
   "2137679": "OCLT",
@@ -8319,11 +8322,12 @@
   "2163720": "SHGSY",
   "2163752": "CHRHF",
   "2163910": "MZRHY",
+  "2164826": "UBTRY",
   "_note": "Accumulated CIK->ticker map. SEC prunes delisted companies from company_tickers.json, so this copy is merge-only and never pruned — that is what keeps a delisted name resolvable after the fact.",
-  "_built": "2026-11-22T14:29:17.378Z",
+  "_built": "2026-11-29T15:27:04.049Z",
   "_counts": {
-    "retained": 8320,
-    "inCurrentSecFile": 10399,
-    "absentFromSecNow": 328
+    "retained": 8324,
+    "inCurrentSecFile": 10400,
+    "absentFromSecNow": 336
   }
 }

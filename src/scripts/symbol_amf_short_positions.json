@@ -1,20 +1,34 @@
 {
   "_note": "symbol -> AMF aggregate net short position (France, .PA only). Individual holder disclosures aggregated here (latest row per holder+ISIN among OPEN positions, summed) to match the FCA ANSP shape. Source: AMF open data via data.gouv.fr, free/no-auth, URL resolved dynamically (timestamped filename). Joined via ISIN->FIGI, not name matching. Rebuild via buildAmfShortPositions.ts.",
-  "_built": "2026-11-22",
-  "_sourceUrl": "https://amf.s3.sbg.io.cloud.ovh.net/VAD/export_od_vad_20261120111500_20261120123001.csv",
-  "_frenchIssuersWithOpenPositions": 80,
+  "_built": "2026-11-29",
+  "_sourceUrl": "https://amf.s3.sbg.io.cloud.ovh.net/VAD/export_od_vad_20261127111500_20261127123000.csv",
+  "_frenchIssuersWithOpenPositions": 83,
   "amfShortPositions": {
     "CAP.PA": {
-      "aggregateShortPercent": 1.16,
-      "holders": 2,
-      "latestPositionDate": "2026-11-16",
+      "aggregateShortPercent": 0.57,
+      "holders": 1,
+      "latestPositionDate": "2026-10-30",
       "isin": "FR0000125338",
       "issuer": "CAPGEMINI"
     },
+    "SGO.PA": {
+      "aggregateShortPercent": 0.5,
+      "holders": 1,
+      "latestPositionDate": "2026-11-24",
+      "isin": "FR0000125007",
+      "issuer": "COMPAGNIE DE SAINT-GOBAIN"
+    },
+    "ENGI.PA": {
+      "aggregateShortPercent": 0.5,
+      "holders": 1,
+      "latestPositionDate": "2026-11-25",
+      "isin": "FR0010208488",
+      "issuer": "ENGIE"
+    },
     "TEP.PA": {
-      "aggregateShortPercent": 6.12,
-      "holders": 7,
-      "latestPositionDate": "2026-11-18",
+      "aggregateShortPercent": 7.22,
+      "holders": 8,
+      "latestPositionDate": "2026-11-23",
       "isin": "FR0000051807",
       "issuer": "TELEPERFORMANCE"
     },
@@ -33,37 +47,37 @@
       "issuer": "DASSAULT AVIATION"
     },
     "CA.PA": {
-      "aggregateShortPercent": 1.61,
-      "holders": 2,
-      "latestPositionDate": "2026-11-06",
+      "aggregateShortPercent": 2.12,
+      "holders": 3,
+      "latestPositionDate": "2026-11-24",
       "isin": "FR0000120172",
       "issuer": "CARREFOUR"
     },
-    "LI.PA": {
-      "aggregateShortPercent": 0.73,
-      "holders": 1,
-      "latestPositionDate": "2026-10-07",
-      "isin": "FR0000121964",
-      "issuer": "KLEPIERRE"
+    "KER.PA": {
+      "aggregateShortPercent": 1.14,
+      "holders": 2,
+      "latestPositionDate": "2026-11-25",
+      "isin": "FR0000121485",
+      "issuer": "KERING"
     },
     "GFC.PA": {
-      "aggregateShortPercent": 3.17,
-      "holders": 3,
-      "latestPositionDate": "2026-11-17",
+      "aggregateShortPercent": 4.09,
+      "holders": 4,
+      "latestPositionDate": "2026-11-25",
       "isin": "FR0010040865",
       "issuer": "GECINA"
     },
     "WLN.PA": {
-      "aggregateShortPercent": 2.27,
-      "holders": 3,
-      "latestPositionDate": "2026-11-13",
+      "aggregateShortPercent": 3,
+      "holders": 4,
+      "latestPositionDate": "2026-11-25",
       "isin": "FR00140182K6",
       "issuer": "WORLDLINE"
     },
     "ETL.PA": {
-      "aggregateShortPercent": 2.19,
+      "aggregateShortPercent": 2.09,
       "holders": 3,
-      "latestPositionDate": "2026-10-14",
+      "latestPositionDate": "2026-11-19",
       "isin": "FR0010221234",
       "issuer": "EUTELSAT COMMUNICATIONS"
     },
@@ -73,13 +87,6 @@
       "latestPositionDate": "2026-10-07",
       "isin": "FR0000120271",
       "issuer": "TOTALENERGIES SE"
-    },
-    "KER.PA": {
-      "aggregateShortPercent": 0.54,
-      "holders": 1,
-      "latestPositionDate": "2026-11-17",
-      "isin": "FR0000121485",
-      "issuer": "KERING"
     }
   }
 }
