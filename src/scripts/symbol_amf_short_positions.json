@@ -1,8 +1,8 @@
 {
   "_note": "symbol -> AMF aggregate net short position (France, .PA only). Individual holder disclosures aggregated here (latest row per holder+ISIN among OPEN positions, summed) to match the FCA ANSP shape. Source: AMF open data via data.gouv.fr, free/no-auth, URL resolved dynamically (timestamped filename). Joined via ISIN->FIGI, not name matching. Rebuild via buildAmfShortPositions.ts.",
-  "_built": "2026-11-29",
-  "_sourceUrl": "https://amf.s3.sbg.io.cloud.ovh.net/VAD/export_od_vad_20261127111500_20261127123000.csv",
-  "_frenchIssuersWithOpenPositions": 83,
+  "_built": "2026-12-06",
+  "_sourceUrl": "https://amf.s3.sbg.io.cloud.ovh.net/VAD/export_od_vad_20261204111500_20261204123001.csv",
+  "_frenchIssuersWithOpenPositions": 79,
   "amfShortPositions": {
     "CAP.PA": {
       "aggregateShortPercent": 0.57,
@@ -18,17 +18,10 @@
       "isin": "FR0000125007",
       "issuer": "COMPAGNIE DE SAINT-GOBAIN"
     },
-    "ENGI.PA": {
-      "aggregateShortPercent": 0.5,
-      "holders": 1,
-      "latestPositionDate": "2026-11-25",
-      "isin": "FR0010208488",
-      "issuer": "ENGIE"
-    },
     "TEP.PA": {
-      "aggregateShortPercent": 7.22,
+      "aggregateShortPercent": 7.47,
       "holders": 8,
-      "latestPositionDate": "2026-11-23",
+      "latestPositionDate": "2026-12-01",
       "isin": "FR0000051807",
       "issuer": "TELEPERFORMANCE"
     },
@@ -40,37 +33,37 @@
       "issuer": "VIVENDI SE"
     },
     "AM.PA": {
-      "aggregateShortPercent": 0.58,
+      "aggregateShortPercent": 0.6,
       "holders": 1,
-      "latestPositionDate": "2026-10-06",
+      "latestPositionDate": "2026-12-02",
       "isin": "FR0014004L86",
       "issuer": "DASSAULT AVIATION"
     },
     "CA.PA": {
-      "aggregateShortPercent": 2.12,
-      "holders": 3,
-      "latestPositionDate": "2026-11-24",
+      "aggregateShortPercent": 2.7,
+      "holders": 4,
+      "latestPositionDate": "2026-12-02",
       "isin": "FR0000120172",
       "issuer": "CARREFOUR"
     },
     "KER.PA": {
-      "aggregateShortPercent": 1.14,
+      "aggregateShortPercent": 1.23,
       "holders": 2,
-      "latestPositionDate": "2026-11-25",
+      "latestPositionDate": "2026-12-01",
       "isin": "FR0000121485",
       "issuer": "KERING"
     },
     "GFC.PA": {
-      "aggregateShortPercent": 4.09,
-      "holders": 4,
-      "latestPositionDate": "2026-11-25",
+      "aggregateShortPercent": 1.24,
+      "holders": 2,
+      "latestPositionDate": "2026-11-30",
       "isin": "FR0010040865",
       "issuer": "GECINA"
     },
     "WLN.PA": {
-      "aggregateShortPercent": 3,
+      "aggregateShortPercent": 2.78,
       "holders": 4,
-      "latestPositionDate": "2026-11-25",
+      "latestPositionDate": "2026-12-02",
       "isin": "FR00140182K6",
       "issuer": "WORLDLINE"
     },
