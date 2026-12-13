@@ -1,8 +1,8 @@
 {
   "_note": "symbol -> FCA anonymised aggregate net short position (UK, .L universe only). Source: fca.org.uk current ANSP CSV, free/no-auth. Joined via ISIN->FIGI (OpenFIGI) against symbol_figi_map.json, not ticker/name guessing. Regime effective 2026-07-13 (aggregated, not individual positions). Rebuild via buildFcaShortPositions.ts.",
-  "_built": "2026-12-06",
+  "_built": "2026-12-13",
   "_sourceUrl": "https://www.fca.org.uk/publication/documents/aggregated-current-net-short-positions.csv",
-  "_totalDisclosures": 430,
+  "_totalDisclosures": 429,
   "fcaShortPositions": {
     "III.L": {
       "anspPercent": 1.22,
@@ -11,52 +11,46 @@
       "companyName": "3I GROUP PLC"
     },
     "AAL.L": {
-      "anspPercent": 0.78,
-      "positionDate": "2026-12-01",
+      "anspPercent": 0.71,
+      "positionDate": "2026-12-08",
       "isin": "GB00BTK05J60",
       "companyName": "ANGLO AMERICAN PLC"
     },
     "ANTO.L": {
-      "anspPercent": 1.27,
-      "positionDate": "2026-08-10",
+      "anspPercent": 0.98,
+      "positionDate": "2026-12-04",
       "isin": "GB0000456144",
       "companyName": "ANTOFAGASTA PLC"
     },
     "ABF.L": {
       "anspPercent": 3.55,
-      "positionDate": "2026-11-23",
+      "positionDate": "2026-11-30",
       "isin": "GB0006731235",
       "companyName": "ASSOCIATED BRITISH FOODS PLC"
     },
     "AUTO.L": {
-      "anspPercent": 3.96,
-      "positionDate": "2026-12-01",
+      "anspPercent": 4.26,
+      "positionDate": "2026-12-07",
       "isin": "GB00BVYVFW23",
       "companyName": "AUTO TRADER GROUP PLC"
     },
     "AV.L": {
       "anspPercent": 0.69,
-      "positionDate": "2026-06-26",
+      "positionDate": "2026-11-30",
       "isin": "GB00BPQY8M80",
       "companyName": "AVIVA PLC"
     },
     "BME.L": {
-      "anspPercent": 5.82,
-      "positionDate": "2026-12-01",
+      "anspPercent": 5.37,
+      "positionDate": "2026-12-09",
       "isin": "JE00BVSYJW51",
-      "companyName": "B&M European Value Retail PLC"
+      "companyName": "B&M EUROPEAN VALUE RETAIL PLC"
     },
     "BAB.L": {
-      "anspPercent": 2.73,
-      "positionDate": "2026-12-01",
+      "anspPercent": 2.75,
+      "positionDate": "2026-12-07",
       "isin": "GB0009697037",
       "companyName": "BABCOCK INTERNATIONAL GROUP PLC"
-    },
-    "BBY.L": {
-      "anspPercent": 0.27,
-      "positionDate": "2026-11-24",
-      "isin": "GB0000961622",
-      "companyName": "BALFOUR BEATTY PLC"
     },
     "BATS.L": {
       "anspPercent": 0.3,
@@ -66,73 +60,73 @@
     },
     "BLND.L": {
       "anspPercent": 3.92,
-      "positionDate": "2026-12-03",
+      "positionDate": "2026-12-09",
       "isin": "GB0001367019",
       "companyName": "BRITISH LAND COMPANY PUBLIC LIMITED COMPANY(THE)"
     },
     "BNZL.L": {
-      "anspPercent": 3.96,
-      "positionDate": "2026-12-02",
+      "anspPercent": 4.05,
+      "positionDate": "2026-12-09",
       "isin": "GB00B0744B38",
       "companyName": "BUNZL PUBLIC LIMITED COMPANY"
     },
     "BRBY.L": {
-      "anspPercent": 3.6,
-      "positionDate": "2026-12-02",
+      "anspPercent": 4.23,
+      "positionDate": "2026-12-09",
       "isin": "GB0031743007",
       "companyName": "BURBERRY GROUP PLC"
     },
     "CNA.L": {
       "anspPercent": 0.99,
-      "positionDate": "2026-12-01",
+      "positionDate": "2026-12-08",
       "isin": "GB00B033F229",
       "companyName": "CENTRICA PLC"
     },
     "CBG.L": {
-      "anspPercent": 3.49,
-      "positionDate": "2026-12-02",
+      "anspPercent": 3.42,
+      "positionDate": "2026-12-07",
       "isin": "GB0007668071",
-      "companyName": "Close Brothers Group PLC"
+      "companyName": "CLOSE BROTHERS GROUP PLC"
     },
     "COA.L": {
-      "anspPercent": 7.15,
-      "positionDate": "2026-12-01",
+      "anspPercent": 6.55,
+      "positionDate": "2026-12-09",
       "isin": "GB00B4YZN328",
       "companyName": "COATS GROUP PLC"
     },
     "CCH.L": {
-      "anspPercent": 0.62,
-      "positionDate": "2026-11-18",
+      "anspPercent": 0.57,
+      "positionDate": "2026-12-04",
       "isin": "CH0198251305",
       "companyName": "COCA-COLA HBC AG"
     },
     "CTEC.L": {
-      "anspPercent": 2.71,
-      "positionDate": "2026-12-02",
+      "anspPercent": 2.19,
+      "positionDate": "2026-12-08",
       "isin": "GB00BD3VFW73",
       "companyName": "CONVATEC GROUP PLC"
     },
     "CRDA.L": {
-      "anspPercent": 2.21,
-      "positionDate": "2026-12-01",
+      "anspPercent": 2.2,
+      "positionDate": "2026-12-04",
       "isin": "GB00BJFFLV09",
       "companyName": "CRODA INTERNATIONAL PUBLIC LIMITED COMPANY"
     },
     "DCC.L": {
       "anspPercent": 0.24,
-      "positionDate": "2026-11-05",
+      "positionDate": "2026-11-20",
       "isin": "IE0002424939",
       "companyName": "DCC PUBLIC LIMITED COMPANY"
     },
     "DGE.L": {
-      "anspPercent": 3.16,
-      "positionDate": "2026-12-02",
+      "anspPercent": 3.15,
+      "positionDate": "2026-12-09",
       "isin": "GB0002374006",
       "companyName": "DIAGEO PLC"
     },
     "DPLM.L": {
-      "anspPercent": 1.64,
-      "positionDate": "2026-12-02",
+      "anspPercent": 1.9,
+      "positionDate": "2026-12-07",
       "isin": "GB0001826634",
       "companyName": "DIPLOMA PLC"
     },
@@ -143,14 +137,14 @@
       "companyName": "EASYJET PLC"
     },
     "ENT.L": {
-      "anspPercent": 3.85,
-      "positionDate": "2026-12-01",
+      "anspPercent": 3.65,
+      "positionDate": "2026-12-09",
       "isin": "IM00B5VQMV65",
-      "companyName": "Entain PLC"
+      "companyName": "ENTAIN PLC"
     },
     "EXPN.L": {
-      "anspPercent": 1.62,
-      "positionDate": "2026-11-30",
+      "anspPercent": 1.79,
+      "positionDate": "2026-12-09",
       "isin": "GB00B19NLV48",
       "companyName": "EXPERIAN PLC"
     },
@@ -161,22 +155,22 @@
       "companyName": "FRASERS GROUP PLC"
     },
     "GAW.L": {
-      "anspPercent": 0.9,
-      "positionDate": "2026-11-30",
+      "anspPercent": 1,
+      "positionDate": "2026-12-09",
       "isin": "GB0003718474",
       "companyName": "GAMES WORKSHOP GROUP PLC"
     },
     "GRG.L": {
-      "anspPercent": 4.29,
-      "positionDate": "2026-12-02",
+      "anspPercent": 4.13,
+      "positionDate": "2026-12-09",
       "isin": "GB00B63QSB39",
       "companyName": "GREGGS PLC"
     },
     "GSK.L": {
       "anspPercent": 0.77,
-      "positionDate": "2026-11-04",
+      "positionDate": "2026-12-04",
       "isin": "GB00BN7SWP63",
-      "companyName": "GSK Plc"
+      "companyName": "GSK PLC"
     },
     "HLN.L": {
       "anspPercent": 0.7,
@@ -194,41 +188,41 @@
       "anspPercent": 1.1,
       "positionDate": "2026-11-24",
       "isin": "GB00BMBVGQ36",
-      "companyName": "Harbour Energy PLC"
+      "companyName": "HARBOUR ENERGY PLC"
     },
     "HIK.L": {
       "anspPercent": 1.66,
-      "positionDate": "2026-11-25",
+      "positionDate": "2026-12-09",
       "isin": "GB00B0LCW083",
       "companyName": "HIKMA PHARMACEUTICALS PUBLIC LIMITED COMPANY"
     },
     "HSX.L": {
-      "anspPercent": 2.21,
-      "positionDate": "2026-11-20",
+      "anspPercent": 2.18,
+      "positionDate": "2026-12-08",
       "isin": "BMG4593F1389",
       "companyName": "HISCOX LTD"
     },
     "HWDN.L": {
-      "anspPercent": 5.36,
-      "positionDate": "2026-12-02",
+      "anspPercent": 5.46,
+      "positionDate": "2026-12-04",
       "isin": "GB0005576813",
-      "companyName": "Howden Joinery Group Plc"
+      "companyName": "HOWDEN JOINERY GROUP PLC"
     },
     "IMI.L": {
-      "anspPercent": 0.61,
-      "positionDate": "2026-08-24",
+      "anspPercent": 0.79,
+      "positionDate": "2026-12-09",
       "isin": "GB00BGLP8L22",
       "companyName": "IMI PLC"
     },
     "IMB.L": {
-      "anspPercent": 0.54,
-      "positionDate": "2026-12-02",
+      "anspPercent": 0.26,
+      "positionDate": "2026-12-08",
       "isin": "GB0004544929",
       "companyName": "IMPERIAL BRANDS PLC"
     },
     "INF.L": {
-      "anspPercent": 2.82,
-      "positionDate": "2026-11-30",
+      "anspPercent": 2.62,
+      "positionDate": "2026-12-08",
       "isin": "GB00BMJ6DW54",
       "companyName": "INFORMA PLC"
     },
@@ -245,38 +239,38 @@
       "companyName": "INTERNATIONAL CONSOLIDATED AIRLINES GROUP, S.A."
     },
     "ITRK.L": {
-      "anspPercent": 0.82,
-      "positionDate": "2026-12-02",
+      "anspPercent": 0.6,
+      "positionDate": "2026-12-03",
       "isin": "GB0031638363",
       "companyName": "INTERTEK GROUP PLC"
     },
     "ITV.L": {
-      "anspPercent": 4.1,
-      "positionDate": "2026-11-25",
+      "anspPercent": 3.8,
+      "positionDate": "2026-12-08",
       "isin": "GB0033986497",
       "companyName": "ITV PLC"
     },
     "SBRY.L": {
-      "anspPercent": 7.46,
-      "positionDate": "2026-12-02",
+      "anspPercent": 7.58,
+      "positionDate": "2026-12-09",
       "isin": "GB00B019KW72",
       "companyName": "J SAINSBURY PLC"
     },
     "JD.L": {
-      "anspPercent": 2.76,
-      "positionDate": "2026-11-27",
+      "anspPercent": 2.39,
+      "positionDate": "2026-12-09",
       "isin": "GB00BM8Q5M07",
       "companyName": "JD SPORTS FASHION PLC"
     },
     "JMAT.L": {
       "anspPercent": 3.45,
-      "positionDate": "2026-12-03",
+      "positionDate": "2026-12-07",
       "isin": "GB00BTQHVY80",
       "companyName": "JOHNSON MATTHEY PLC"
     },
     "KGF.L": {
-      "anspPercent": 9.98,
-      "positionDate": "2026-12-02",
+      "anspPercent": 10.42,
+      "positionDate": "2026-12-08",
       "isin": "GB0033195214",
       "companyName": "KINGFISHER PLC"
     },
@@ -287,38 +281,38 @@
       "companyName": "LAND SECURITIES GROUP PLC"
     },
     "LGEN.L": {
-      "anspPercent": 4.81,
-      "positionDate": "2026-11-26",
+      "anspPercent": 4.57,
+      "positionDate": "2026-12-09",
       "isin": "GB0005603997",
       "companyName": "LEGAL & GENERAL GROUP PLC"
     },
     "LMP.L": {
-      "anspPercent": 1.74,
-      "positionDate": "2026-12-02",
+      "anspPercent": 1.48,
+      "positionDate": "2026-12-09",
       "isin": "GB00B4WFW713",
       "companyName": "LONDONMETRIC PROPERTY PLC"
     },
     "MNG.L": {
       "anspPercent": 0.76,
-      "positionDate": "2026-11-18",
+      "positionDate": "2026-11-30",
       "isin": "GB00BKFB1C65",
       "companyName": "M&G PLC"
     },
     "MKS.L": {
-      "anspPercent": 3.61,
-      "positionDate": "2026-12-02",
+      "anspPercent": 4.12,
+      "positionDate": "2026-12-08",
       "isin": "GB0031274896",
       "companyName": "MARKS AND SPENCER GROUP P.L.C."
     },
     "MRO.L": {
-      "anspPercent": 6.88,
-      "positionDate": "2026-12-02",
+      "anspPercent": 6.12,
+      "positionDate": "2026-12-09",
       "isin": "GB00BNGDN821",
       "companyName": "MELROSE INDUSTRIES PLC"
     },
     "MNDI.L": {
-      "anspPercent": 6.86,
-      "positionDate": "2026-12-02",
+      "anspPercent": 7.28,
+      "positionDate": "2026-12-09",
       "isin": "GB00BMWC6P49",
       "companyName": "MONDI PLC"
     },
@@ -330,75 +324,75 @@
     },
     "NWG.L": {
       "anspPercent": 0.2,
-      "positionDate": "2026-10-28",
+      "positionDate": "2026-10-30",
       "isin": "GB00BM8PJY71",
-      "companyName": "NATWEST GROUP Plc"
+      "companyName": "NATWEST GROUP PLC"
     },
     "OCDO.L": {
-      "anspPercent": 10.4,
-      "positionDate": "2026-12-02",
+      "anspPercent": 10.93,
+      "positionDate": "2026-12-09",
       "isin": "GB00B3MBS747",
       "companyName": "OCADO GROUP PLC"
     },
     "PSON.L": {
-      "anspPercent": 5.52,
-      "positionDate": "2026-12-02",
+      "anspPercent": 5.7,
+      "positionDate": "2026-12-09",
       "isin": "GB0006776081",
       "companyName": "PEARSON PLC"
     },
     "PNN.L": {
-      "anspPercent": 8.13,
-      "positionDate": "2026-12-02",
+      "anspPercent": 8.12,
+      "positionDate": "2026-12-08",
       "isin": "GB00BNNTLN49",
       "companyName": "PENNON GROUP PLC"
     },
     "PSN.L": {
-      "anspPercent": 7.9,
-      "positionDate": "2026-12-01",
+      "anspPercent": 7.46,
+      "positionDate": "2026-12-08",
       "isin": "GB0006825383",
       "companyName": "PERSIMMON PUBLIC LIMITED COMPANY"
     },
     "QQ.L": {
-      "anspPercent": 3.47,
-      "positionDate": "2026-12-01",
+      "anspPercent": 3.3,
+      "positionDate": "2026-12-08",
       "isin": "GB00B0WMWD03",
       "companyName": "QINETIQ GROUP PLC"
     },
     "RKT.L": {
-      "anspPercent": 0.82,
-      "positionDate": "2026-10-13",
+      "anspPercent": 0.81,
+      "positionDate": "2026-12-09",
       "isin": "GB00BSZBP530",
       "companyName": "RECKITT BENCKISER GROUP PLC"
     },
     "REL.L": {
       "anspPercent": 0.39,
-      "positionDate": "2026-09-03",
+      "positionDate": "2026-11-06",
       "isin": "GB00B2B0DG97",
       "companyName": "RELX PLC"
     },
     "RTO.L": {
-      "anspPercent": 6.57,
-      "positionDate": "2026-12-01",
+      "anspPercent": 6.28,
+      "positionDate": "2026-12-09",
       "isin": "GB00B082RF11",
       "companyName": "RENTOKIL INITIAL PLC"
     },
     "RMV.L": {
-      "anspPercent": 10.95,
-      "positionDate": "2026-12-02",
+      "anspPercent": 10.82,
+      "positionDate": "2026-12-09",
       "isin": "GB00BGDT3G23",
       "companyName": "RIGHTMOVE PLC"
     },
     "RIO.L": {
-      "anspPercent": 0.2,
-      "positionDate": "2026-11-24",
+      "anspPercent": 0.4,
+      "positionDate": "2026-12-03",
       "isin": "GB0007188757",
-      "companyName": "Rio Tinto Plc"
+      "companyName": "RIO TINTO PLC"
     },
     "RS1.L": {
       "anspPercent": 2.3,
       "positionDate": "2026-12-02",
       "isin": "GB0003096442",
-      "companyName": "RS Group Plc"
+      "companyName": "RS GROUP PLC"
     },
     "SGRO.L": {
       "anspPercent": 0.4,
@@ -407,8 +401,8 @@
       "companyName": "SEGRO PUBLIC LIMITED COMPANY"
     },
     "SVT.L": {
-      "anspPercent": 2.71,
-      "positionDate": "2026-12-01",
+      "anspPercent": 2.54,
+      "positionDate": "2026-12-08",
       "isin": "GB00B1FH8J72",
       "companyName": "SEVERN TRENT PLC"
     },
@@ -419,38 +413,38 @@
       "companyName": "SHELL PLC"
     },
     "SN.L": {
-      "anspPercent": 4.21,
-      "positionDate": "2026-12-02",
+      "anspPercent": 4.68,
+      "positionDate": "2026-12-07",
       "isin": "GB0009223206",
       "companyName": "SMITH & NEPHEW PLC"
     },
     "SMIN.L": {
       "anspPercent": 2.14,
-      "positionDate": "2026-12-02",
+      "positionDate": "2026-12-08",
       "isin": "GB00B1WY2338",
       "companyName": "SMITHS GROUP PLC"
     },
     "SPX.L": {
-      "anspPercent": 2.69,
-      "positionDate": "2026-11-26",
+      "anspPercent": 2.59,
+      "positionDate": "2026-12-09",
       "isin": "GB00BWFGQN14",
       "companyName": "SPIRAX GROUP PLC"
     },
     "SSE.L": {
-      "anspPercent": 1.6,
-      "positionDate": "2026-12-01",
+      "anspPercent": 1.9,
+      "positionDate": "2026-12-07",
       "isin": "GB0007908733",
       "companyName": "SSE PLC"
     },
     "STJ.L": {
-      "anspPercent": 3.95,
-      "positionDate": "2026-12-02",
+      "anspPercent": 4.51,
+      "positionDate": "2026-12-09",
       "isin": "GB0007669376",
-      "companyName": "St. James's Place PLC"
+      "companyName": "ST. JAMES'S PLACE PLC"
     },
     "STAN.L": {
       "anspPercent": 0.51,
-      "positionDate": "2026-11-02",
+      "positionDate": "2026-12-01",
       "isin": "GB0004082847",
       "companyName": "STANDARD CHARTERED PLC"
     },
@@ -461,92 +455,92 @@
       "companyName": "TATE & LYLE PUBLIC LIMITED COMPANY"
     },
     "TW.L": {
-      "anspPercent": 9.46,
-      "positionDate": "2026-12-02",
+      "anspPercent": 9.42,
+      "positionDate": "2026-12-08",
       "isin": "GB0008782301",
       "companyName": "TAYLOR WIMPEY PLC"
     },
     "TSCO.L": {
-      "anspPercent": 0.2,
-      "positionDate": "2026-11-16",
+      "anspPercent": 0.3,
+      "positionDate": "2026-12-09",
       "isin": "GB00BLGZ9862",
       "companyName": "TESCO PLC"
     },
     "BKG.L": {
-      "anspPercent": 4.39,
-      "positionDate": "2026-12-02",
+      "anspPercent": 5.1,
+      "positionDate": "2026-12-09",
       "isin": "GB00BP0RGD03",
       "companyName": "THE BERKELEY GROUP HOLDINGS PLC"
     },
     "SGE.L": {
-      "anspPercent": 0.54,
-      "positionDate": "2026-11-17",
+      "anspPercent": 1.01,
+      "positionDate": "2026-12-04",
       "isin": "GB00B8C3BL03",
       "companyName": "THE SAGE GROUP PLC."
     },
     "UTG.L": {
-      "anspPercent": 7.52,
-      "positionDate": "2026-12-01",
+      "anspPercent": 7.65,
+      "positionDate": "2026-12-10",
       "isin": "GB0006928617",
       "companyName": "THE UNITE GROUP PLC"
     },
     "THG.L": {
-      "anspPercent": 3.93,
-      "positionDate": "2026-12-02",
+      "anspPercent": 3.72,
+      "positionDate": "2026-12-07",
       "isin": "GB00BMTV7393",
       "companyName": "THG PLC"
     },
     "BBOX.L": {
-      "anspPercent": 1.2,
-      "positionDate": "2026-11-18",
+      "anspPercent": 1.54,
+      "positionDate": "2026-12-09",
       "isin": "GB00BG49KP99",
       "companyName": "TRITAX BIG BOX REIT PLC"
     },
     "UU.L": {
-      "anspPercent": 3.54,
-      "positionDate": "2026-11-30",
+      "anspPercent": 3.17,
+      "positionDate": "2026-12-09",
       "isin": "GB00B39J2M42",
       "companyName": "UNITED UTILITIES GROUP PLC"
     },
     "VTY.L": {
-      "anspPercent": 16.53,
-      "positionDate": "2026-12-02",
+      "anspPercent": 16.33,
+      "positionDate": "2026-12-10",
       "isin": "GB0001859296",
-      "companyName": "Vistry Group PLC"
+      "companyName": "VISTRY GROUP PLC"
     },
     "VOD.L": {
       "anspPercent": 1.1,
-      "positionDate": "2026-11-16",
+      "positionDate": "2026-12-02",
       "isin": "GB00BH4HKS39",
       "companyName": "VODAFONE GROUP PUBLIC LIMITED COMPANY"
     },
     "WEIR.L": {
-      "anspPercent": 9.67,
-      "positionDate": "2026-12-02",
+      "anspPercent": 9.14,
+      "positionDate": "2026-12-08",
       "isin": "GB0009465807",
       "companyName": "WEIR GROUP PLC(THE)"
     },
     "WTB.L": {
-      "anspPercent": 4.96,
-      "positionDate": "2026-12-02",
+      "anspPercent": 5.29,
+      "positionDate": "2026-12-09",
       "isin": "GB00B1KJJ408",
       "companyName": "WHITBREAD PLC"
     },
     "WISE.L": {
-      "anspPercent": 0.89,
-      "positionDate": "2026-10-28",
+      "anspPercent": 0.79,
+      "positionDate": "2026-12-03",
       "isin": "JE00BQKY0816",
       "companyName": "WISE GROUP PLC"
     },
     "WIZZ.L": {
-      "anspPercent": 10.51,
-      "positionDate": "2026-12-02",
+      "anspPercent": 10.64,
+      "positionDate": "2026-12-09",
       "isin": "JE00BN574F90",
-      "companyName": "Wizz Air Holdings PLC"
+      "companyName": "WIZZ AIR HOLDINGS PLC"
     },
     "WPP.L": {
-      "anspPercent": 4.96,
-      "positionDate": "2026-12-02",
+      "anspPercent": 4.77,
+      "positionDate": "2026-12-09",
       "isin": "JE00B8KF9B49",
       "companyName": "WPP PLC"
     }

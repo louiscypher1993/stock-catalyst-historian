@@ -3184,6 +3184,7 @@
   "1414767": "NCPL",
   "1414932": "OCSL",
   "1414953": "MOJO",
+  "1415306": "PSRU",
   "1415311": "AGQ",
   "1415332": "LTUM",
   "1415397": "RAPH",
@@ -7549,6 +7550,7 @@
   "2065232": "FIT",
   "2065282": "ACMIF",
   "2065287": "DNKC",
+  "2065462": "AGXIW",
   "2065485": "JXAMY",
   "2065601": "CBC",
   "2065636": "MWH",
@@ -8225,6 +8227,7 @@
   "2136706": "NMRRY",
   "2136881": "ZENO",
   "2137137": "BEMPY",
+  "2137291": "KRITF",
   "2137358": "OSOPF",
   "2137679": "OCLT",
   "2137754": "PRLG",
@@ -8288,6 +8291,7 @@
   "2148436": "PORT",
   "2148546": "PTRT",
   "2149111": "PSTEY",
+  "2149535": "CALD",
   "2149916": "TCXB",
   "2150455": "PGA",
   "2150886": "FNLPF",
@@ -8312,6 +8316,7 @@
   "2154118": "GMNHY",
   "2154119": "CNGMY",
   "2154524": "KPGH",
+  "2155175": "VNTEY",
   "2155226": "UNIC",
   "2155258": "JSTYY",
   "2155396": "BIP",
@@ -8340,11 +8345,12 @@
   "2163910": "MZRHY",
   "2164826": "UBTRY",
   "2166480": "FFRY",
+  "2167500": "AREHY",
   "_note": "Accumulated CIK->ticker map. SEC prunes delisted companies from company_tickers.json, so this copy is merge-only and never pruned — that is what keeps a delisted name resolvable after the fact.",
-  "_built": "2026-12-06T15:33:45.628Z",
+  "_built": "2026-12-13T21:17:08.501Z",
   "_counts": {
-    "retained": 8341,
-    "inCurrentSecFile": 10341,
-    "absentFromSecNow": 389
+    "retained": 8347,
+    "inCurrentSecFile": 10338,
+    "absentFromSecNow": 394
   }
 }

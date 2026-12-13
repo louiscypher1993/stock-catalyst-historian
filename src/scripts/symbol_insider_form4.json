@@ -1,139 +1,13 @@
 {
- "generated": "2026-12-06",
+ "generated": "2026-12-13",
  "ledger_days": 45,
  "note": "SEC Form 4 non-derivative transactions, universe issuers only. EDGAR is permanent so older history is backfillable; ledger keeps 45d. Aggregates: net_shares_30d = A-D all codes; open_market_net_30d = P minus S only. Not a feature yet.",
  "aggregates": {
-  "AGNT": {
-   "net_shares_30d": 10775,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "ALV": {
-   "net_shares_30d": 657,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "ALGT": {
-   "net_shares_30d": -17354,
-   "open_market_net_30d": -14640,
-   "buys_30d": 0,
-   "sells_30d": 3
-  },
-  "CVS": {
-   "net_shares_30d": 20913,
-   "open_market_net_30d": 23855,
-   "buys_30d": 1,
-   "sells_30d": 0
-  },
-  "ROAD": {
-   "net_shares_30d": 2600,
-   "open_market_net_30d": 2600,
-   "buys_30d": 3,
-   "sells_30d": 0
-  },
-  "EL": {
-   "net_shares_30d": -418920,
-   "open_market_net_30d": -434181,
-   "buys_30d": 0,
-   "sells_30d": 16
-  },
-  "NPO": {
-   "net_shares_30d": 355,
-   "open_market_net_30d": -1700,
-   "buys_30d": 0,
-   "sells_30d": 2
-  },
-  "HCA": {
-   "net_shares_30d": -18694,
-   "open_market_net_30d": -25213,
-   "buys_30d": 0,
-   "sells_30d": 8
-  },
-  "NIO": {
-   "net_shares_30d": 249609,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "QCOM": {
-   "net_shares_30d": -7261.6691,
-   "open_market_net_30d": -8098.6691,
-   "buys_30d": 0,
-   "sells_30d": 14
-  },
-  "RELY": {
-   "net_shares_30d": -67467,
-   "open_market_net_30d": 2884,
-   "buys_30d": 2,
-   "sells_30d": 4
-  },
-  "SN": {
-   "net_shares_30d": -102176,
-   "open_market_net_30d": -173156,
-   "buys_30d": 0,
-   "sells_30d": 13
-  },
-  "TXG": {
-   "net_shares_30d": -91054,
-   "open_market_net_30d": -136590,
-   "buys_30d": 0,
-   "sells_30d": 21
-  },
-  "AMD": {
-   "net_shares_30d": -116503,
-   "open_market_net_30d": -89034,
-   "buys_30d": 0,
-   "sells_30d": 31
-  },
-  "AFL": {
-   "net_shares_30d": -242330,
-   "open_market_net_30d": -242330,
-   "buys_30d": 0,
-   "sells_30d": 39
-  },
-  "ADP": {
-   "net_shares_30d": 8408,
-   "open_market_net_30d": -2026,
-   "buys_30d": 0,
-   "sells_30d": 4
-  },
-  "APO": {
-   "net_shares_30d": -1547182,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
   "ARR": {
    "net_shares_30d": 37589,
    "open_market_net_30d": 8500,
    "buys_30d": 3,
    "sells_30d": 0
-  },
-  "ASTH": {
-   "net_shares_30d": -778,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "TEAM": {
-   "net_shares_30d": 225716,
-   "open_market_net_30d": 182529,
-   "buys_30d": 91,
-   "sells_30d": 42
-  },
-  "BAC": {
-   "net_shares_30d": -6890,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "BOX": {
-   "net_shares_30d": 177707,
-   "open_market_net_30d": -22293,
-   "buys_30d": 0,
-   "sells_30d": 3
   },
   "BILI": {
    "net_shares_30d": 0,
@@ -142,172 +16,40 @@
    "sells_30d": 0
   },
   "BX": {
-   "net_shares_30d": 453.3598999999999,
-   "open_market_net_30d": 453.35990000000004,
-   "buys_30d": 3,
+   "net_shares_30d": 0,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
    "sells_30d": 0
   },
   "VTOL": {
-   "net_shares_30d": -216523,
-   "open_market_net_30d": -215503,
-   "buys_30d": 0,
-   "sells_30d": 9
-  },
-  "CAT": {
-   "net_shares_30d": 350,
-   "open_market_net_30d": 350,
-   "buys_30d": 1,
-   "sells_30d": 0
-  },
-  "CVCO": {
-   "net_shares_30d": -2615,
-   "open_market_net_30d": -2615,
-   "buys_30d": 0,
-   "sells_30d": 3
-  },
-  "CHE": {
-   "net_shares_30d": -1428,
-   "open_market_net_30d": -1300,
-   "buys_30d": 0,
-   "sells_30d": 2
-  },
-  "CVX": {
-   "net_shares_30d": -4790,
-   "open_market_net_30d": -122790,
-   "buys_30d": 0,
-   "sells_30d": 4
-  },
-  "KO": {
-   "net_shares_30d": 3941,
-   "open_market_net_30d": -175532,
+   "net_shares_30d": -147923,
+   "open_market_net_30d": -146903,
    "buys_30d": 0,
    "sells_30d": 6
   },
-  "CMC": {
-   "net_shares_30d": 94,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "CORT": {
-   "net_shares_30d": -7928,
-   "open_market_net_30d": -56500,
-   "buys_30d": 0,
-   "sells_30d": 9
-  },
-  "CRVL": {
-   "net_shares_30d": -9983,
-   "open_market_net_30d": -25967,
-   "buys_30d": 0,
-   "sells_30d": 8
-  },
-  "COST": {
-   "net_shares_30d": -1856.4389999999999,
-   "open_market_net_30d": -1656.4389999999999,
-   "buys_30d": 0,
-   "sells_30d": 2
-  },
-  "CRESY": {
-   "net_shares_30d": 223324,
-   "open_market_net_30d": 223324,
-   "buys_30d": 10,
-   "sells_30d": 0
-  },
-  "COR": {
-   "net_shares_30d": 44687,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "CHEF": {
-   "net_shares_30d": -10000,
-   "open_market_net_30d": -10000,
-   "buys_30d": 0,
-   "sells_30d": 2
-  },
-  "CVSA": {
-   "net_shares_30d": 27725,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "CRWD": {
-   "net_shares_30d": -184000,
-   "open_market_net_30d": -184000,
-   "buys_30d": 0,
-   "sells_30d": 197
-  },
-  "CWK": {
-   "net_shares_30d": -22518,
-   "open_market_net_30d": -22518,
-   "buys_30d": 0,
-   "sells_30d": 2
-  },
-  "XRAY": {
-   "net_shares_30d": -3977,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "EGBN": {
-   "net_shares_30d": -21806,
-   "open_market_net_30d": -21806,
-   "buys_30d": 2,
-   "sells_30d": 5
-  },
   "EWBC": {
-   "net_shares_30d": -70000,
-   "open_market_net_30d": -70000,
+   "net_shares_30d": -35023,
+   "open_market_net_30d": -35023,
    "buys_30d": 0,
-   "sells_30d": 2
+   "sells_30d": 1
   },
-  "EBAY": {
-   "net_shares_30d": -30732,
-   "open_market_net_30d": -237639,
+  "EL": {
+   "net_shares_30d": -334099,
+   "open_market_net_30d": -339099,
    "buys_30d": 0,
-   "sells_30d": 25
-  },
-  "EPC": {
-   "net_shares_30d": 92554,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "PLUS": {
-   "net_shares_30d": -18800,
-   "open_market_net_30d": -18800,
-   "buys_30d": 0,
-   "sells_30d": 17
+   "sells_30d": 10
   },
   "EW": {
    "net_shares_30d": -101,
-   "open_market_net_30d": -49519,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
+  "NPO": {
+   "net_shares_30d": 1500,
+   "open_market_net_30d": -1700,
    "buys_30d": 0,
    "sells_30d": 2
-  },
-  "ENVA": {
-   "net_shares_30d": -19678,
-   "open_market_net_30d": -82178,
-   "buys_30d": 0,
-   "sells_30d": 4
-  },
-  "EXLS": {
-   "net_shares_30d": -244870,
-   "open_market_net_30d": -239870,
-   "buys_30d": 0,
-   "sells_30d": 6
-  },
-  "FA": {
-   "net_shares_30d": -20208222,
-   "open_market_net_30d": -15042191,
-   "buys_30d": 0,
-   "sells_30d": 4
-  },
-  "FOXF": {
-   "net_shares_30d": 111302,
-   "open_market_net_30d": -1375,
-   "buys_30d": 0,
-   "sells_30d": 1
   },
   "FCPT": {
    "net_shares_30d": 15734,
@@ -315,65 +57,11 @@
    "buys_30d": 2,
    "sells_30d": 0
   },
-  "FTDR": {
-   "net_shares_30d": 0,
-   "open_market_net_30d": -208747,
-   "buys_30d": 0,
-   "sells_30d": 3
-  },
-  "GATX": {
-   "net_shares_30d": -943,
-   "open_market_net_30d": -3943,
-   "buys_30d": 0,
-   "sells_30d": 3
-  },
-  "G": {
-   "net_shares_30d": -2364,
-   "open_market_net_30d": -202364,
-   "buys_30d": 0,
-   "sells_30d": 2
-  },
-  "GSAT": {
-   "net_shares_30d": -115558,
-   "open_market_net_30d": -155554,
-   "buys_30d": 0,
-   "sells_30d": 5
-  },
-  "HRB": {
-   "net_shares_30d": 34667,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "HAE": {
-   "net_shares_30d": -2510,
-   "open_market_net_30d": -836,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "THG": {
-   "net_shares_30d": 9288,
-   "open_market_net_30d": -14422,
-   "buys_30d": 0,
-   "sells_30d": 3
-  },
-  "HSY": {
-   "net_shares_30d": -169182,
-   "open_market_net_30d": -180000,
-   "buys_30d": 0,
-   "sells_30d": 96
-  },
-  "HOPE": {
-   "net_shares_30d": -3200,
-   "open_market_net_30d": -3200,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
   "ICUI": {
    "net_shares_30d": 0,
-   "open_market_net_30d": -2648,
+   "open_market_net_30d": -2583,
    "buys_30d": 0,
-   "sells_30d": 3
+   "sells_30d": 2
   },
   "INDB": {
    "net_shares_30d": -1000,
@@ -381,47 +69,11 @@
    "buys_30d": 0,
    "sells_30d": 1
   },
-  "IR": {
-   "net_shares_30d": 571,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "INVX": {
-   "net_shares_30d": -20874,
-   "open_market_net_30d": -20874,
-   "buys_30d": 0,
-   "sells_30d": 2
-  },
-  "ICE": {
-   "net_shares_30d": -180261,
-   "open_market_net_30d": -192709,
-   "buys_30d": 0,
-   "sells_30d": 18
-  },
   "INSW": {
-   "net_shares_30d": -6000,
+   "net_shares_30d": -16212,
    "open_market_net_30d": -16212,
    "buys_30d": 0,
    "sells_30d": 3
-  },
-  "JBLU": {
-   "net_shares_30d": -2000,
-   "open_market_net_30d": -2000,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "JPM": {
-   "net_shares_30d": -872,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "KKR": {
-   "net_shares_30d": -505000,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
   },
   "KTOS": {
    "net_shares_30d": -14500,
@@ -429,125 +81,23 @@
    "buys_30d": 1,
    "sells_30d": 3
   },
-  "KGS": {
-   "net_shares_30d": 19979,
-   "open_market_net_30d": 19979,
-   "buys_30d": 4,
-   "sells_30d": 2
-  },
-  "KRYS": {
-   "net_shares_30d": -3500,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "LKQ": {
-   "net_shares_30d": 614958,
-   "open_market_net_30d": 26000,
-   "buys_30d": 1,
-   "sells_30d": 0
-  },
-  "LTH": {
-   "net_shares_30d": -5093398,
-   "open_market_net_30d": -4495766,
-   "buys_30d": 0,
-   "sells_30d": 11
-  },
-  "LFST": {
-   "net_shares_30d": -82529316,
-   "open_market_net_30d": -83441263,
-   "buys_30d": 0,
-   "sells_30d": 13
-  },
-  "LIVN": {
-   "net_shares_30d": -2500,
-   "open_market_net_30d": -2500,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
   "LYV": {
    "net_shares_30d": -55644,
-   "open_market_net_30d": -300248,
-   "buys_30d": 0,
-   "sells_30d": 7
-  },
-  "LCID": {
-   "net_shares_30d": 201219,
-   "open_market_net_30d": -1000,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "MAR": {
-   "net_shares_30d": -23847.177,
-   "open_market_net_30d": -13043,
-   "buys_30d": 0,
-   "sells_30d": 6
-  },
-  "MZTI": {
-   "net_shares_30d": 6288,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "MDU": {
-   "net_shares_30d": 62655,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "MTG": {
-   "net_shares_30d": -57323.803000000014,
-   "open_market_net_30d": -58265,
-   "buys_30d": 0,
-   "sells_30d": 3
-  },
-  "MOH": {
-   "net_shares_30d": -18418,
-   "open_market_net_30d": -11918,
-   "buys_30d": 0,
-   "sells_30d": 6
-  },
-  "MPWR": {
-   "net_shares_30d": -2720,
-   "open_market_net_30d": -2717,
-   "buys_30d": 0,
-   "sells_30d": 12
-  },
-  "MOG-A": {
-   "net_shares_30d": 24501,
-   "open_market_net_30d": -3000,
-   "buys_30d": 0,
-   "sells_30d": 9
-  },
-  "MTH": {
-   "net_shares_30d": 0,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "MORN": {
-   "net_shares_30d": -70395,
-   "open_market_net_30d": -71346,
-   "buys_30d": 0,
-   "sells_30d": 46
-  },
-  "NTCT": {
-   "net_shares_30d": -40725,
-   "open_market_net_30d": -40725,
+   "open_market_net_30d": -104670,
    "buys_30d": 0,
    "sells_30d": 4
   },
-  "NJR": {
-   "net_shares_30d": 59459.6994,
-   "open_market_net_30d": 0,
+  "MOH": {
+   "net_shares_30d": -9636,
+   "open_market_net_30d": -3136,
    "buys_30d": 0,
-   "sells_30d": 0
+   "sells_30d": 4
   },
-  "NKE": {
-   "net_shares_30d": 17633,
-   "open_market_net_30d": 0,
+  "MORN": {
+   "net_shares_30d": -48510,
+   "open_market_net_30d": -49461,
    "buys_30d": 0,
-   "sells_30d": 0
+   "sells_30d": 37
   },
   "NMIH": {
    "net_shares_30d": -140522,
@@ -555,161 +105,11 @@
    "buys_30d": 0,
    "sells_30d": 4
   },
-  "NXPI": {
-   "net_shares_30d": 2425,
-   "open_market_net_30d": -1643,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "NTRA": {
-   "net_shares_30d": 953,
-   "open_market_net_30d": -4650,
-   "buys_30d": 0,
-   "sells_30d": 33
-  },
-  "NXRT": {
-   "net_shares_30d": 8447,
-   "open_market_net_30d": 8447,
-   "buys_30d": 3,
-   "sells_30d": 1
-  },
-  "PCAR": {
-   "net_shares_30d": -175979.14899999998,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "CASH": {
-   "net_shares_30d": 29198,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "PTON": {
-   "net_shares_30d": 337683,
-   "open_market_net_30d": -308784,
-   "buys_30d": 0,
-   "sells_30d": 6
-  },
-  "PLAB": {
-   "net_shares_30d": 1437,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "PLTR": {
-   "net_shares_30d": 678872,
-   "open_market_net_30d": -614391,
-   "buys_30d": 3,
-   "sells_30d": 126
-  },
-  "PCTY": {
-   "net_shares_30d": -98609,
-   "open_market_net_30d": -77875,
-   "buys_30d": 0,
-   "sells_30d": 40
-  },
-  "POST": {
-   "net_shares_30d": -48058,
-   "open_market_net_30d": -5000,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "PRI": {
-   "net_shares_30d": -5599,
-   "open_market_net_30d": -4599,
-   "buys_30d": 0,
-   "sells_30d": 4
-  },
-  "PGNY": {
-   "net_shares_30d": -136348,
-   "open_market_net_30d": -738308,
-   "buys_30d": 0,
-   "sells_30d": 15
-  },
-  "QTWO": {
-   "net_shares_30d": -2655,
-   "open_market_net_30d": -2655,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "RGA": {
-   "net_shares_30d": -882,
-   "open_market_net_30d": -3852,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "ROK": {
-   "net_shares_30d": -2767,
-   "open_market_net_30d": -3480,
-   "buys_30d": 0,
-   "sells_30d": 6
-  },
-  "RCL": {
-   "net_shares_30d": -750000,
-   "open_market_net_30d": -750000,
-   "buys_30d": 0,
-   "sells_30d": 45
-  },
-  "SBSI": {
-   "net_shares_30d": -4172,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "SBUX": {
-   "net_shares_30d": 129178.29100000001,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "STWD": {
-   "net_shares_30d": 1587511,
-   "open_market_net_30d": 1587511,
-   "buys_30d": 5,
-   "sells_30d": 0
-  },
-  "SBH": {
-   "net_shares_30d": 375808,
-   "open_market_net_30d": -417200,
-   "buys_30d": 0,
-   "sells_30d": 7
-  },
-  "ST": {
-   "net_shares_30d": -7726,
-   "open_market_net_30d": -7726,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "SEZL": {
-   "net_shares_30d": 47923,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
   "FUN": {
-   "net_shares_30d": 3714000,
-   "open_market_net_30d": 3714000,
-   "buys_30d": 18,
+   "net_shares_30d": 1650000,
+   "open_market_net_30d": 1650000,
+   "buys_30d": 11,
    "sells_30d": 0
-  },
-  "SNAP": {
-   "net_shares_30d": -5837214,
-   "open_market_net_30d": -4923034,
-   "buys_30d": 0,
-   "sells_30d": 13
-  },
-  "TXN": {
-   "net_shares_30d": 0,
-   "open_market_net_30d": -8758,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "TMP": {
-   "net_shares_30d": 1304.004,
-   "open_market_net_30d": -500,
-   "buys_30d": 0,
-   "sells_30d": 1
   },
   "TTMI": {
    "net_shares_30d": -1116,
@@ -717,1445 +117,11 @@
    "buys_30d": 1,
    "sells_30d": 2
   },
-  "TLN": {
-   "net_shares_30d": -104178,
-   "open_market_net_30d": -96433,
-   "buys_30d": 0,
-   "sells_30d": 36
-  },
-  "UNH": {
-   "net_shares_30d": -6086.536,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "UPST": {
-   "net_shares_30d": -66078,
-   "open_market_net_30d": 28216,
-   "buys_30d": 4,
-   "sells_30d": 9
-  },
-  "VIAV": {
-   "net_shares_30d": 218271,
-   "open_market_net_30d": -39175,
-   "buys_30d": 0,
-   "sells_30d": 3
-  },
-  "VCTR": {
-   "net_shares_30d": 79896,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "WWD": {
-   "net_shares_30d": 32034,
-   "open_market_net_30d": -8424,
-   "buys_30d": 0,
-   "sells_30d": 3
-  },
-  "XPO": {
-   "net_shares_30d": -2500,
-   "open_market_net_30d": -2500,
-   "buys_30d": 0,
-   "sells_30d": 5
-  },
-  "ZD": {
-   "net_shares_30d": -9711,
-   "open_market_net_30d": -10600,
-   "buys_30d": 0,
-   "sells_30d": 4
-  },
-  "AEIS": {
-   "net_shares_30d": -5958,
-   "open_market_net_30d": -5238,
-   "buys_30d": 0,
-   "sells_30d": 2
-  },
-  "AGYS": {
-   "net_shares_30d": -3000,
-   "open_market_net_30d": -3000,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "ALNY": {
-   "net_shares_30d": -7490,
-   "open_market_net_30d": 3510,
-   "buys_30d": 2,
-   "sells_30d": 0
-  },
-  "AMKR": {
-   "net_shares_30d": -3381500,
-   "open_market_net_30d": -3000,
-   "buys_30d": 0,
-   "sells_30d": 3
-  },
-  "APPF": {
-   "net_shares_30d": -15030,
-   "open_market_net_30d": -2672,
-   "buys_30d": 0,
-   "sells_30d": 8
-  },
-  "APG": {
-   "net_shares_30d": -346267,
-   "open_market_net_30d": -349999,
-   "buys_30d": 0,
-   "sells_30d": 2
-  },
-  "ADUS": {
-   "net_shares_30d": -12362,
-   "open_market_net_30d": -37664,
-   "buys_30d": 0,
-   "sells_30d": 15
-  },
-  "ABNB": {
-   "net_shares_30d": -221132.24599999998,
-   "open_market_net_30d": -361306,
-   "buys_30d": 0,
-   "sells_30d": 17
-  },
-  "ALRM": {
-   "net_shares_30d": -14624,
-   "open_market_net_30d": -80824,
-   "buys_30d": 0,
-   "sells_30d": 6
-  },
-  "ALHC": {
-   "net_shares_30d": -4930,
-   "open_market_net_30d": -4930,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "AMH": {
-   "net_shares_30d": 7951,
-   "open_market_net_30d": 5000,
-   "buys_30d": 6,
-   "sells_30d": 0
-  },
-  "ANDE": {
-   "net_shares_30d": 2841.154,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "AAPL": {
-   "net_shares_30d": -259593,
-   "open_market_net_30d": -209593,
-   "buys_30d": 0,
-   "sells_30d": 8
-  },
-  "ARMK": {
-   "net_shares_30d": 241879.89500000005,
-   "open_market_net_30d": -9629,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "AVTR": {
-   "net_shares_30d": -2900,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "BSY": {
-   "net_shares_30d": -731005,
-   "open_market_net_30d": -722000,
-   "buys_30d": 0,
-   "sells_30d": 9
-  },
-  "BIO": {
-   "net_shares_30d": -2969,
-   "open_market_net_30d": -2969,
-   "buys_30d": 0,
-   "sells_30d": 3
-  },
-  "BA": {
-   "net_shares_30d": -4418.474999999999,
-   "open_market_net_30d": 6,
-   "buys_30d": 1,
-   "sells_30d": 1
-  },
-  "BFH": {
-   "net_shares_30d": -68187,
-   "open_market_net_30d": -65000,
-   "buys_30d": 4,
-   "sells_30d": 10
-  },
-  "BBWI": {
-   "net_shares_30d": 11547,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "BLK": {
-   "net_shares_30d": -8000,
-   "open_market_net_30d": -7000,
-   "buys_30d": 0,
-   "sells_30d": 3
-  },
-  "BOOT": {
-   "net_shares_30d": -7379,
-   "open_market_net_30d": 2000,
-   "buys_30d": 1,
-   "sells_30d": 0
-  },
-  "BG": {
-   "net_shares_30d": 37930,
-   "open_market_net_30d": 20000,
-   "buys_30d": 4,
-   "sells_30d": 0
-  },
-  "CBT": {
-   "net_shares_30d": 37188,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "CACI": {
-   "net_shares_30d": -235,
-   "open_market_net_30d": -235,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "CDNS": {
-   "net_shares_30d": -10595,
-   "open_market_net_30d": -9901,
-   "buys_30d": 0,
-   "sells_30d": 17
-  },
-  "COF": {
-   "net_shares_30d": -6695,
-   "open_market_net_30d": -6695,
-   "buys_30d": 0,
-   "sells_30d": 4
-  },
-  "CVNA": {
-   "net_shares_30d": -76358,
-   "open_market_net_30d": -97001,
-   "buys_30d": 0,
-   "sells_30d": 11
-  },
-  "CSCO": {
-   "net_shares_30d": -450726.519,
-   "open_market_net_30d": -500945,
-   "buys_30d": 0,
-   "sells_30d": 29
-  },
-  "CL": {
-   "net_shares_30d": -6403,
-   "open_market_net_30d": -4100,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "CBSH": {
-   "net_shares_30d": 4136,
-   "open_market_net_30d": -1295,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "CRK": {
-   "net_shares_30d": -16170,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "DAR": {
-   "net_shares_30d": -19500,
-   "open_market_net_30d": -19500,
-   "buys_30d": 1,
-   "sells_30d": 1
-  },
-  "DGII": {
-   "net_shares_30d": 154452,
-   "open_market_net_30d": -10709,
-   "buys_30d": 0,
-   "sells_30d": 2
-  },
-  "DDOG": {
-   "net_shares_30d": -178046,
-   "open_market_net_30d": -218006,
-   "buys_30d": 0,
-   "sells_30d": 29
-  },
-  "DKNG": {
-   "net_shares_30d": 247077,
-   "open_market_net_30d": 78908,
-   "buys_30d": 3,
-   "sells_30d": 0
-  },
-  "ECL": {
-   "net_shares_30d": 600,
-   "open_market_net_30d": -16674,
-   "buys_30d": 1,
-   "sells_30d": 2
-  },
-  "ECPG": {
-   "net_shares_30d": -10227,
-   "open_market_net_30d": -10493,
-   "buys_30d": 0,
-   "sells_30d": 2
-  },
-  "ENR": {
-   "net_shares_30d": 123157,
-   "open_market_net_30d": -117642,
-   "buys_30d": 0,
-   "sells_30d": 4
-  },
-  "EPAM": {
-   "net_shares_30d": -6090,
-   "open_market_net_30d": -9389,
-   "buys_30d": 0,
-   "sells_30d": 5
-  },
-  "ENOV": {
-   "net_shares_30d": 8459,
-   "open_market_net_30d": 8674,
-   "buys_30d": 8,
-   "sells_30d": 1
-  },
-  "ENPH": {
-   "net_shares_30d": -1471400,
-   "open_market_net_30d": -1471400,
-   "buys_30d": 0,
-   "sells_30d": 5
-  },
-  "P": {
-   "net_shares_30d": -100000,
-   "open_market_net_30d": -100000,
-   "buys_30d": 0,
-   "sells_30d": 14
-  },
-  "FG": {
-   "net_shares_30d": 1007282,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "FLG": {
-   "net_shares_30d": 41650,
-   "open_market_net_30d": 52324,
-   "buys_30d": 2,
-   "sells_30d": 0
-  },
-  "FMC": {
-   "net_shares_30d": 2514,
-   "open_market_net_30d": 2514,
-   "buys_30d": 1,
-   "sells_30d": 0
-  },
-  "FUL": {
-   "net_shares_30d": -1200,
-   "open_market_net_30d": -1200,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "FNF": {
-   "net_shares_30d": 167168,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "FAF": {
-   "net_shares_30d": -5871,
-   "open_market_net_30d": -2500,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "GMED": {
-   "net_shares_30d": 0,
-   "open_market_net_30d": -41666,
-   "buys_30d": 0,
-   "sells_30d": 2
-  },
-  "GEF": {
-   "net_shares_30d": -5262,
-   "open_market_net_30d": -2000,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "HXL": {
-   "net_shares_30d": 1000,
-   "open_market_net_30d": 1000,
-   "buys_30d": 1,
-   "sells_30d": 0
-  },
-  "DINO": {
-   "net_shares_30d": 94545,
-   "open_market_net_30d": -1012,
-   "buys_30d": 0,
-   "sells_30d": 2
-  },
-  "HLX": {
-   "net_shares_30d": 616078.14,
-   "open_market_net_30d": 616078.14,
-   "buys_30d": 5,
-   "sells_30d": 0
-  },
-  "HUM": {
-   "net_shares_30d": -6372,
-   "open_market_net_30d": -5935,
-   "buys_30d": 0,
-   "sells_30d": 2
-  },
-  "IDXX": {
-   "net_shares_30d": 1912,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "ILMN": {
-   "net_shares_30d": -285554,
-   "open_market_net_30d": -285554,
-   "buys_30d": 0,
-   "sells_30d": 24
-  },
-  "IOSP": {
-   "net_shares_30d": 345,
-   "open_market_net_30d": 345,
-   "buys_30d": 1,
-   "sells_30d": 0
-  },
-  "ISRG": {
-   "net_shares_30d": -630,
-   "open_market_net_30d": -630,
-   "buys_30d": 0,
-   "sells_30d": 6
-  },
-  "JXN": {
-   "net_shares_30d": 4539.92,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "KLAC": {
-   "net_shares_30d": -72014,
-   "open_market_net_30d": -72014,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "LRCX": {
-   "net_shares_30d": 4462,
-   "open_market_net_30d": -16,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "LGND": {
-   "net_shares_30d": -5750,
-   "open_market_net_30d": -5750,
-   "buys_30d": 0,
-   "sells_30d": 13
-  },
-  "LNN": {
-   "net_shares_30d": -450,
-   "open_market_net_30d": -450,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "MCD": {
-   "net_shares_30d": -1500,
-   "open_market_net_30d": -1500,
-   "buys_30d": 0,
-   "sells_30d": 2
-  },
-  "MET": {
-   "net_shares_30d": 61104,
-   "open_market_net_30d": -193958,
-   "buys_30d": 0,
-   "sells_30d": 2
-  },
-  "MSFT": {
-   "net_shares_30d": -13285.696,
-   "open_market_net_30d": -12305,
-   "buys_30d": 0,
-   "sells_30d": 3
-  },
-  "MHK": {
-   "net_shares_30d": 961,
-   "open_market_net_30d": -5000,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "MP": {
-   "net_shares_30d": 43603,
-   "open_market_net_30d": 43603,
-   "buys_30d": 7,
-   "sells_30d": 0
-  },
-  "MMI": {
-   "net_shares_30d": -173,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "MTDR": {
-   "net_shares_30d": 16459,
-   "open_market_net_30d": 16459,
-   "buys_30d": 10,
-   "sells_30d": 0
-  },
-  "META": {
-   "net_shares_30d": 18106,
-   "open_market_net_30d": -26804,
+  "AFL": {
+   "net_shares_30d": -202830,
+   "open_market_net_30d": -202830,
    "buys_30d": 0,
    "sells_30d": 30
-  },
-  "MSI": {
-   "net_shares_30d": -88379.59,
-   "open_market_net_30d": -402676.58999999997,
-   "buys_30d": 0,
-   "sells_30d": 102
-  },
-  "NVMI": {
-   "net_shares_30d": -2456,
-   "open_market_net_30d": -2456,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "OPLN": {
-   "net_shares_30d": -5600,
-   "open_market_net_30d": -89528,
-   "buys_30d": 0,
-   "sells_30d": 8
-  },
-  "OPCH": {
-   "net_shares_30d": -16492,
-   "open_market_net_30d": -6492,
-   "buys_30d": 0,
-   "sells_30d": 2
-  },
-  "PEP": {
-   "net_shares_30d": -8540.9927,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "PINS": {
-   "net_shares_30d": 981736,
-   "open_market_net_30d": -376050,
-   "buys_30d": 0,
-   "sells_30d": 9
-  },
-  "PG": {
-   "net_shares_30d": -2250,
-   "open_market_net_30d": -2250,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "PAM": {
-   "net_shares_30d": 346809,
-   "open_market_net_30d": 346809,
-   "buys_30d": 20,
-   "sells_30d": 0
-  },
-  "PRIM": {
-   "net_shares_30d": 1450,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "QNST": {
-   "net_shares_30d": -55373,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "RPM": {
-   "net_shares_30d": -4429,
-   "open_market_net_30d": -1896,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "RDNT": {
-   "net_shares_30d": -62051,
-   "open_market_net_30d": -58261,
-   "buys_30d": 0,
-   "sells_30d": 2
-  },
-  "RBLX": {
-   "net_shares_30d": -140403,
-   "open_market_net_30d": -136515,
-   "buys_30d": 0,
-   "sells_30d": 28
-  },
-  "ROIV": {
-   "net_shares_30d": -17393293,
-   "open_market_net_30d": -5840398,
-   "buys_30d": 0,
-   "sells_30d": 29
-  },
-  "RSI": {
-   "net_shares_30d": -181332,
-   "open_market_net_30d": -181332,
-   "buys_30d": 0,
-   "sells_30d": 7
-  },
-  "JBSS": {
-   "net_shares_30d": 72993,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "SEIC": {
-   "net_shares_30d": -8000,
-   "open_market_net_30d": -8000,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "SMP": {
-   "net_shares_30d": 6121,
-   "open_market_net_30d": -7826,
-   "buys_30d": 0,
-   "sells_30d": 4
-  },
-  "SXI": {
-   "net_shares_30d": -52.24199999999837,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "STT": {
-   "net_shares_30d": -14004,
-   "open_market_net_30d": -6965,
-   "buys_30d": 0,
-   "sells_30d": 3
-  },
-  "SBRA": {
-   "net_shares_30d": 13214,
-   "open_market_net_30d": -10000,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "SAFE": {
-   "net_shares_30d": -9448,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "SDGR": {
-   "net_shares_30d": 6722,
-   "open_market_net_30d": -65605,
-   "buys_30d": 0,
-   "sells_30d": 8
-  },
-  "SEI": {
-   "net_shares_30d": 4643,
-   "open_market_net_30d": 15070,
-   "buys_30d": 16,
-   "sells_30d": 0
-  },
-  "SMCI": {
-   "net_shares_30d": 21370,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "TEVA": {
-   "net_shares_30d": -465901,
-   "open_market_net_30d": -635231,
-   "buys_30d": 0,
-   "sells_30d": 9
-  },
-  "TRUP": {
-   "net_shares_30d": -23772,
-   "open_market_net_30d": -59510,
-   "buys_30d": 0,
-   "sells_30d": 6
-  },
-  "TPC": {
-   "net_shares_30d": -445251,
-   "open_market_net_30d": -465219,
-   "buys_30d": 0,
-   "sells_30d": 8
-  },
-  "TXRH": {
-   "net_shares_30d": -7340,
-   "open_market_net_30d": -6316,
-   "buys_30d": 0,
-   "sells_30d": 3
-  },
-  "TOST": {
-   "net_shares_30d": 375359,
-   "open_market_net_30d": -26421,
-   "buys_30d": 0,
-   "sells_30d": 4
-  },
-  "TMDX": {
-   "net_shares_30d": -4059,
-   "open_market_net_30d": -4059,
-   "buys_30d": 0,
-   "sells_30d": 2
-  },
-  "TNL": {
-   "net_shares_30d": -48805,
-   "open_market_net_30d": -44976,
-   "buys_30d": 0,
-   "sells_30d": 5
-  },
-  "UNP": {
-   "net_shares_30d": -7.1579999999999995,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "UTHR": {
-   "net_shares_30d": 0,
-   "open_market_net_30d": -89720,
-   "buys_30d": 0,
-   "sells_30d": 147
-  },
-  "UHS": {
-   "net_shares_30d": 15573,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "VRRM": {
-   "net_shares_30d": -2500,
-   "open_market_net_30d": -2500,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "VSAT": {
-   "net_shares_30d": -6587,
-   "open_market_net_30d": -167437,
-   "buys_30d": 0,
-   "sells_30d": 9
-  },
-  "V": {
-   "net_shares_30d": 79285,
-   "open_market_net_30d": -45309,
-   "buys_30d": 0,
-   "sells_30d": 11
-  },
-  "VLTO": {
-   "net_shares_30d": -3926,
-   "open_market_net_30d": -5146,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "VCEL": {
-   "net_shares_30d": 0,
-   "open_market_net_30d": -103901,
-   "buys_30d": 0,
-   "sells_30d": 12
-  },
-  "WAFD": {
-   "net_shares_30d": 5172,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "WFC": {
-   "net_shares_30d": 0,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "WEX": {
-   "net_shares_30d": -166740,
-   "open_market_net_30d": -166740,
-   "buys_30d": 0,
-   "sells_30d": 8
-  },
-  "WKC": {
-   "net_shares_30d": -10755,
-   "open_market_net_30d": -10000,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "WH": {
-   "net_shares_30d": -58659,
-   "open_market_net_30d": -37000,
-   "buys_30d": 0,
-   "sells_30d": 3
-  },
-  "WRBY": {
-   "net_shares_30d": 11088,
-   "open_market_net_30d": -156035,
-   "buys_30d": 0,
-   "sells_30d": 3
-  },
-  "XNCR": {
-   "net_shares_30d": -15597,
-   "open_market_net_30d": -91352,
-   "buys_30d": 0,
-   "sells_30d": 3
-  },
-  "NVT": {
-   "net_shares_30d": 25226,
-   "open_market_net_30d": 3000,
-   "buys_30d": 1,
-   "sells_30d": 0
-  },
-  "AGCO": {
-   "net_shares_30d": -27393,
-   "open_market_net_30d": -27393,
-   "buys_30d": 0,
-   "sells_30d": 2
-  },
-  "ALB": {
-   "net_shares_30d": -2621,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "ARCB": {
-   "net_shares_30d": -6000,
-   "open_market_net_30d": -6000,
-   "buys_30d": 0,
-   "sells_30d": 2
-  },
-  "AZN": {
-   "net_shares_30d": 1,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "AMTM": {
-   "net_shares_30d": 558198,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "AHR": {
-   "net_shares_30d": -4500,
-   "open_market_net_30d": -4500,
-   "buys_30d": 0,
-   "sells_30d": 2
-  },
-  "ANET": {
-   "net_shares_30d": -1749823,
-   "open_market_net_30d": -930892,
-   "buys_30d": 0,
-   "sells_30d": 87
-  },
-  "ARLO": {
-   "net_shares_30d": -112409,
-   "open_market_net_30d": -152402,
-   "buys_30d": 1,
-   "sells_30d": 1
-  },
-  "AJG": {
-   "net_shares_30d": -14857.96,
-   "open_market_net_30d": -55170,
-   "buys_30d": 0,
-   "sells_30d": 9
-  },
-  "AESI": {
-   "net_shares_30d": -1309412,
-   "open_market_net_30d": -1309412,
-   "buys_30d": 0,
-   "sells_30d": 6
-  },
-  "AX": {
-   "net_shares_30d": -452,
-   "open_market_net_30d": -913,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "BILL": {
-   "net_shares_30d": 17235,
-   "open_market_net_30d": -123049,
-   "buys_30d": 0,
-   "sells_30d": 6
-  },
-  "BLKB": {
-   "net_shares_30d": -8018769,
-   "open_market_net_30d": -8018769,
-   "buys_30d": 0,
-   "sells_30d": 4
-  },
-  "BWXT": {
-   "net_shares_30d": 819.6590000000001,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "CRBG": {
-   "net_shares_30d": -3237634,
-   "open_market_net_30d": -3227700,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "CHTR": {
-   "net_shares_30d": 1634,
-   "open_market_net_30d": -1000,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "CLH": {
-   "net_shares_30d": -4485,
-   "open_market_net_30d": -4135,
-   "buys_30d": 0,
-   "sells_30d": 2
-  },
-  "CME": {
-   "net_shares_30d": -34387,
-   "open_market_net_30d": -34387,
-   "buys_30d": 0,
-   "sells_30d": 6
-  },
-  "CCI": {
-   "net_shares_30d": -2500,
-   "open_market_net_30d": -2500,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "CON": {
-   "net_shares_30d": -961295,
-   "open_market_net_30d": -161295,
-   "buys_30d": 0,
-   "sells_30d": 8
-  },
-  "CXW": {
-   "net_shares_30d": -35000,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "DHR": {
-   "net_shares_30d": -5166,
-   "open_market_net_30d": -30650,
-   "buys_30d": 0,
-   "sells_30d": 6
-  },
-  "DXCM": {
-   "net_shares_30d": -10818,
-   "open_market_net_30d": -6465,
-   "buys_30d": 0,
-   "sells_30d": 4
-  },
-  "DFIN": {
-   "net_shares_30d": -50204,
-   "open_market_net_30d": -84504,
-   "buys_30d": 0,
-   "sells_30d": 3
-  },
-  "EMN": {
-   "net_shares_30d": 2451,
-   "open_market_net_30d": 2451,
-   "buys_30d": 1,
-   "sells_30d": 0
-  },
-  "EMR": {
-   "net_shares_30d": -36211,
-   "open_market_net_30d": -17427,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "EPAC": {
-   "net_shares_30d": -1944,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "ENSG": {
-   "net_shares_30d": -3847,
-   "open_market_net_30d": -450,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "FDX": {
-   "net_shares_30d": 17572,
-   "open_market_net_30d": -16762,
-   "buys_30d": 0,
-   "sells_30d": 2
-  },
-  "FHN": {
-   "net_shares_30d": -339704,
-   "open_market_net_30d": -100932,
-   "buys_30d": 0,
-   "sells_30d": 5
-  },
-  "FULT": {
-   "net_shares_30d": -5000,
-   "open_market_net_30d": -5000,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "FND": {
-   "net_shares_30d": -720,
-   "open_market_net_30d": -21428,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "GRAB": {
-   "net_shares_30d": -256153,
-   "open_market_net_30d": -1056153,
-   "buys_30d": 0,
-   "sells_30d": 6
-  },
-  "HMN": {
-   "net_shares_30d": -8969,
-   "open_market_net_30d": -7500,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "HLT": {
-   "net_shares_30d": 0,
-   "open_market_net_30d": -15638,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "ITW": {
-   "net_shares_30d": 311.15999999999997,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "JAZZ": {
-   "net_shares_30d": 11692,
-   "open_market_net_30d": -74808,
-   "buys_30d": 0,
-   "sells_30d": 5
-  },
-  "KTB": {
-   "net_shares_30d": -21922,
-   "open_market_net_30d": -9472,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "LAMR": {
-   "net_shares_30d": -7600,
-   "open_market_net_30d": -7600,
-   "buys_30d": 0,
-   "sells_30d": 2
-  },
-  "LSCC": {
-   "net_shares_30d": -6764,
-   "open_market_net_30d": -4643,
-   "buys_30d": 0,
-   "sells_30d": 3
-  },
-  "LNC": {
-   "net_shares_30d": -102063,
-   "open_market_net_30d": -95812,
-   "buys_30d": 0,
-   "sells_30d": 4
-  },
-  "MKTX": {
-   "net_shares_30d": -100,
-   "open_market_net_30d": -100,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "MCY": {
-   "net_shares_30d": 1343,
-   "open_market_net_30d": 1343,
-   "buys_30d": 2,
-   "sells_30d": 0
-  },
-  "MS": {
-   "net_shares_30d": -356.50300000000027,
-   "open_market_net_30d": -2480,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "MBIN": {
-   "net_shares_30d": -22159,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "NFLX": {
-   "net_shares_30d": -27312,
-   "open_market_net_30d": -27312,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "NXST": {
-   "net_shares_30d": -13687,
-   "open_market_net_30d": -12337,
-   "buys_30d": 0,
-   "sells_30d": 6
-  },
-  "OSW": {
-   "net_shares_30d": -325163,
-   "open_market_net_30d": -325163,
-   "buys_30d": 0,
-   "sells_30d": 4
-  },
-  "OGN": {
-   "net_shares_30d": 52819,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "CNXN": {
-   "net_shares_30d": -20981,
-   "open_market_net_30d": -30078,
-   "buys_30d": 1,
-   "sells_30d": 10
-  },
-  "PNR": {
-   "net_shares_30d": 28291,
-   "open_market_net_30d": -5244,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "PLTK": {
-   "net_shares_30d": -632627,
-   "open_market_net_30d": -598989,
-   "buys_30d": 0,
-   "sells_30d": 3
-  },
-  "ROKU": {
-   "net_shares_30d": -798229,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "SCHW": {
-   "net_shares_30d": -287728,
-   "open_market_net_30d": -147150,
-   "buys_30d": 0,
-   "sells_30d": 3
-  },
-  "SBCF": {
-   "net_shares_30d": -1385,
-   "open_market_net_30d": -4419,
-   "buys_30d": 0,
-   "sells_30d": 2
-  },
-  "SIGI": {
-   "net_shares_30d": 0,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "SMTC": {
-   "net_shares_30d": -2500,
-   "open_market_net_30d": -2500,
-   "buys_30d": 0,
-   "sells_30d": 2
-  },
-  "SPSC": {
-   "net_shares_30d": -29656,
-   "open_market_net_30d": -40852,
-   "buys_30d": 0,
-   "sells_30d": 3
-  },
-  "SPXC": {
-   "net_shares_30d": 1439,
-   "open_market_net_30d": 1000,
-   "buys_30d": 1,
-   "sells_30d": 0
-  },
-  "SCL": {
-   "net_shares_30d": 272,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "S": {
-   "net_shares_30d": -95360,
-   "open_market_net_30d": -95360,
-   "buys_30d": 0,
-   "sells_30d": 5
-  },
-  "NOW": {
-   "net_shares_30d": 33432,
-   "open_market_net_30d": -4238,
-   "buys_30d": 0,
-   "sells_30d": 3
-  },
-  "SMPL": {
-   "net_shares_30d": 62777,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "STRA": {
-   "net_shares_30d": 1890,
-   "open_market_net_30d": 1890,
-   "buys_30d": 2,
-   "sells_30d": 0
-  },
-  "TSM": {
-   "net_shares_30d": 7640,
-   "open_market_net_30d": 7640,
-   "buys_30d": 28,
-   "sells_30d": 0
-  },
-  "TDC": {
-   "net_shares_30d": -14072,
-   "open_market_net_30d": -26025,
-   "buys_30d": 0,
-   "sells_30d": 2
-  },
-  "TRU": {
-   "net_shares_30d": -46001,
-   "open_market_net_30d": -43791,
-   "buys_30d": 0,
-   "sells_30d": 6
-  },
-  "PATH": {
-   "net_shares_30d": -27404,
-   "open_market_net_30d": -27404,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "UAL": {
-   "net_shares_30d": -105078,
-   "open_market_net_30d": -105078,
-   "buys_30d": 0,
-   "sells_30d": 2
-  },
-  "U": {
-   "net_shares_30d": -335652,
-   "open_market_net_30d": -335652,
-   "buys_30d": 0,
-   "sells_30d": 27
-  },
-  "VRTX": {
-   "net_shares_30d": -27113,
-   "open_market_net_30d": -36758,
-   "buys_30d": 0,
-   "sells_30d": 6
-  },
-  "WD": {
-   "net_shares_30d": 4850,
-   "open_market_net_30d": -3494,
-   "buys_30d": 1,
-   "sells_30d": 1
-  },
-  "WAY": {
-   "net_shares_30d": 60317,
-   "open_market_net_30d": -82500,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "AEP": {
-   "net_shares_30d": -1121,
-   "open_market_net_30d": -1121,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "AFG": {
-   "net_shares_30d": -65547,
-   "open_market_net_30d": -2827,
-   "buys_30d": 0,
-   "sells_30d": 2
-  },
-  "AIG": {
-   "net_shares_30d": 127.5309,
-   "open_market_net_30d": 127.5309,
-   "buys_30d": 1,
-   "sells_30d": 0
-  },
-  "AMGN": {
-   "net_shares_30d": 691.6754000000001,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "NLY": {
-   "net_shares_30d": 100000,
-   "open_market_net_30d": 100000,
-   "buys_30d": 2,
-   "sells_30d": 0
-  },
-  "AN": {
-   "net_shares_30d": -7659,
-   "open_market_net_30d": -7659,
-   "buys_30d": 1,
-   "sells_30d": 1
-  },
-  "CAR": {
-   "net_shares_30d": -42005,
-   "open_market_net_30d": -42005,
-   "buys_30d": 0,
-   "sells_30d": 10
-  },
-  "BFAM": {
-   "net_shares_30d": -4574,
-   "open_market_net_30d": -5758,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "BC": {
-   "net_shares_30d": -4300,
-   "open_market_net_30d": -4300,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "TBBK": {
-   "net_shares_30d": 500,
-   "open_market_net_30d": 500,
-   "buys_30d": 1,
-   "sells_30d": 1
-  },
-  "BAH": {
-   "net_shares_30d": -6904,
-   "open_market_net_30d": -3500,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "CWT": {
-   "net_shares_30d": -6700,
-   "open_market_net_30d": -3700,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "CRC": {
-   "net_shares_30d": 3000,
-   "open_market_net_30d": 3000,
-   "buys_30d": 2,
-   "sells_30d": 0
-  },
-  "CARG": {
-   "net_shares_30d": -590,
-   "open_market_net_30d": -590,
-   "buys_30d": 0,
-   "sells_30d": 4
-  },
-  "CE": {
-   "net_shares_30d": 1265,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "CELH": {
-   "net_shares_30d": 49632,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "DAL": {
-   "net_shares_30d": -32768,
-   "open_market_net_30d": -45768,
-   "buys_30d": 0,
-   "sells_30d": 3
-  },
-  "EQIX": {
-   "net_shares_30d": -20.75,
-   "open_market_net_30d": -566.75,
-   "buys_30d": 0,
-   "sells_30d": 32
-  },
-  "FHI": {
-   "net_shares_30d": 142540,
-   "open_market_net_30d": -34460,
-   "buys_30d": 0,
-   "sells_30d": 9
-  },
-  "FORM": {
-   "net_shares_30d": 3697,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "GILD": {
-   "net_shares_30d": -24399,
-   "open_market_net_30d": -248357,
-   "buys_30d": 0,
-   "sells_30d": 15
-  },
-  "GWRE": {
-   "net_shares_30d": -4800,
-   "open_market_net_30d": -4800,
-   "buys_30d": 0,
-   "sells_30d": 4
-  },
-  "HSTM": {
-   "net_shares_30d": -563,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "LKFN": {
-   "net_shares_30d": -2248,
-   "open_market_net_30d": 1918,
-   "buys_30d": 1,
-   "sells_30d": 0
-  },
-  "LEA": {
-   "net_shares_30d": 216,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "LUMN": {
-   "net_shares_30d": 155000,
-   "open_market_net_30d": 155000,
-   "buys_30d": 3,
-   "sells_30d": 0
-  },
-  "MTSI": {
-   "net_shares_30d": -96809,
-   "open_market_net_30d": -92519,
-   "buys_30d": 0,
-   "sells_30d": 45
-  },
-  "NIC": {
-   "net_shares_30d": -8247,
-   "open_market_net_30d": -4175,
-   "buys_30d": 0,
-   "sells_30d": 3
-  },
-  "NWN": {
-   "net_shares_30d": -759.415,
-   "open_market_net_30d": -1500,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "OSIS": {
-   "net_shares_30d": -1062,
-   "open_market_net_30d": -1036,
-   "buys_30d": 0,
-   "sells_30d": 2
-  },
-  "OC": {
-   "net_shares_30d": 2580,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "PSN": {
-   "net_shares_30d": 49676,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "SHEN": {
-   "net_shares_30d": 937.1149999999999,
-   "open_market_net_30d": 520,
-   "buys_30d": 1,
-   "sells_30d": 0
-  },
-  "SO": {
-   "net_shares_30d": -3433,
-   "open_market_net_30d": -3433,
-   "buys_30d": 0,
-   "sells_30d": 2
-  },
-  "SONO": {
-   "net_shares_30d": 195934,
-   "open_market_net_30d": 100000,
-   "buys_30d": 2,
-   "sells_30d": 0
-  },
-  "TREX": {
-   "net_shares_30d": -2969,
-   "open_market_net_30d": -2969,
-   "buys_30d": 0,
-   "sells_30d": 3
-  },
-  "TFIN": {
-   "net_shares_30d": -15500,
-   "open_market_net_30d": -15500,
-   "buys_30d": 0,
-   "sells_30d": 2
-  },
-  "UFCS": {
-   "net_shares_30d": 4598,
-   "open_market_net_30d": 5000,
-   "buys_30d": 1,
-   "sells_30d": 0
-  },
-  "WWW": {
-   "net_shares_30d": -81787,
-   "open_market_net_30d": -110184,
-   "buys_30d": 0,
-   "sells_30d": 6
   },
   "ADC": {
    "net_shares_30d": -262,
@@ -2164,16 +130,52 @@
    "sells_30d": 0
   },
   "AMZN": {
-   "net_shares_30d": -705886,
+   "net_shares_30d": -31798,
    "open_market_net_30d": -70372,
    "buys_30d": 0,
    "sells_30d": 53
   },
-  "AFRM": {
-   "net_shares_30d": 134494,
-   "open_market_net_30d": -2000,
+  "AMKR": {
+   "net_shares_30d": -3379500,
+   "open_market_net_30d": -1000,
    "buys_30d": 0,
    "sells_30d": 1
+  },
+  "CAR": {
+   "net_shares_30d": -7500,
+   "open_market_net_30d": -7500,
+   "buys_30d": 0,
+   "sells_30d": 5
+  },
+  "AFRM": {
+   "net_shares_30d": 136494,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
+  "ALGT": {
+   "net_shares_30d": -2714,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
+  "APO": {
+   "net_shares_30d": -1518032,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
+  "ANET": {
+   "net_shares_30d": -1489823,
+   "open_market_net_30d": -670892,
+   "buys_30d": 0,
+   "sells_30d": 81
+  },
+  "TEAM": {
+   "net_shares_30d": 198916,
+   "open_market_net_30d": 155729,
+   "buys_30d": 82,
+   "sells_30d": 42
   },
   "ATMU": {
    "net_shares_30d": 5070,
@@ -2183,6 +185,24 @@
   },
   "BCC": {
    "net_shares_30d": -751,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
+  "BFH": {
+   "net_shares_30d": -78187,
+   "open_market_net_30d": -75000,
+   "buys_30d": 2,
+   "sells_30d": 10
+  },
+  "BFAM": {
+   "net_shares_30d": -3866,
+   "open_market_net_30d": -5758,
+   "buys_30d": 0,
+   "sells_30d": 1
+  },
+  "CBT": {
+   "net_shares_30d": 41388,
    "open_market_net_30d": 0,
    "buys_30d": 0,
    "sells_30d": 0
@@ -2199,11 +219,29 @@
    "buys_30d": 0,
    "sells_30d": 1
   },
+  "CSCO": {
+   "net_shares_30d": -509434.326,
+   "open_market_net_30d": -500945,
+   "buys_30d": 0,
+   "sells_30d": 29
+  },
   "C": {
    "net_shares_30d": -1700,
    "open_market_net_30d": -1700,
    "buys_30d": 0,
    "sells_30d": 1
+  },
+  "CLH": {
+   "net_shares_30d": -4135,
+   "open_market_net_30d": -4135,
+   "buys_30d": 0,
+   "sells_30d": 2
+  },
+  "CRESY": {
+   "net_shares_30d": 123324,
+   "open_market_net_30d": 123324,
+   "buys_30d": 9,
+   "sells_30d": 0
   },
   "NET": {
    "net_shares_30d": -30524,
@@ -2218,10 +256,10 @@
    "sells_30d": 1
   },
   "DBX": {
-   "net_shares_30d": -1054009,
-   "open_market_net_30d": -1314153,
+   "net_shares_30d": -246430,
+   "open_market_net_30d": -506574,
    "buys_30d": 0,
-   "sells_30d": 19
+   "sells_30d": 14
   },
   "DASH": {
    "net_shares_30d": -107837,
@@ -2247,6 +285,24 @@
    "buys_30d": 1,
    "sells_30d": 0
   },
+  "ENOV": {
+   "net_shares_30d": 3997,
+   "open_market_net_30d": 4212,
+   "buys_30d": 2,
+   "sells_30d": 1
+  },
+  "FHI": {
+   "net_shares_30d": 148240,
+   "open_market_net_30d": -28760,
+   "buys_30d": 0,
+   "sells_30d": 8
+  },
+  "FLG": {
+   "net_shares_30d": -5674,
+   "open_market_net_30d": 5000,
+   "buys_30d": 1,
+   "sells_30d": 0
+  },
   "FTNT": {
    "net_shares_30d": -172230,
    "open_market_net_30d": -880,
@@ -2261,9 +317,9 @@
   },
   "GKOS": {
    "net_shares_30d": 0,
-   "open_market_net_30d": -374890,
+   "open_market_net_30d": -329973,
    "buys_30d": 0,
-   "sells_30d": 56
+   "sells_30d": 50
   },
   "GVA": {
    "net_shares_30d": -1210,
@@ -2289,6 +345,12 @@
    "buys_30d": 0,
    "sells_30d": 3
   },
+  "GRAB": {
+   "net_shares_30d": -108153,
+   "open_market_net_30d": -108153,
+   "buys_30d": 0,
+   "sells_30d": 3
+  },
   "HD": {
    "net_shares_30d": -3235,
    "open_market_net_30d": -34786,
@@ -2300,6 +362,18 @@
    "open_market_net_30d": -263,
    "buys_30d": 0,
    "sells_30d": 3
+  },
+  "IDXX": {
+   "net_shares_30d": 163,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
+  "ISRG": {
+   "net_shares_30d": -230,
+   "open_market_net_30d": -230,
+   "buys_30d": 0,
+   "sells_30d": 5
   },
   "IBP": {
    "net_shares_30d": -1598,
@@ -2325,11 +399,23 @@
    "buys_30d": 0,
    "sells_30d": 0
   },
+  "MET": {
+   "net_shares_30d": -200,
+   "open_market_net_30d": -6533,
+   "buys_30d": 0,
+   "sells_30d": 1
+  },
   "MKSI": {
    "net_shares_30d": -8015.206,
    "open_market_net_30d": -12300,
    "buys_30d": 0,
    "sells_30d": 3
+  },
+  "MS": {
+   "net_shares_30d": 2123.497,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
   },
   "MSA": {
    "net_shares_30d": -3233,
@@ -2343,6 +429,24 @@
    "buys_30d": 0,
    "sells_30d": 3
   },
+  "MTDR": {
+   "net_shares_30d": 12270,
+   "open_market_net_30d": 12270,
+   "buys_30d": 5,
+   "sells_30d": 0
+  },
+  "MBIN": {
+   "net_shares_30d": -12079,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
+  "NXST": {
+   "net_shares_30d": -12337,
+   "open_market_net_30d": -12337,
+   "buys_30d": 0,
+   "sells_30d": 6
+  },
   "NXT": {
    "net_shares_30d": -2022,
    "open_market_net_30d": -39203,
@@ -2354,6 +458,12 @@
    "open_market_net_30d": 0,
    "buys_30d": 0,
    "sells_30d": 0
+  },
+  "PTON": {
+   "net_shares_30d": 342683,
+   "open_market_net_30d": -303784,
+   "buys_30d": 0,
+   "sells_30d": 5
   },
   "PLXS": {
    "net_shares_30d": 20379,
@@ -2397,8 +507,20 @@
    "buys_30d": 0,
    "sells_30d": 1
   },
+  "RGA": {
+   "net_shares_30d": 0,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
   "RLI": {
    "net_shares_30d": 12320,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
+  "RPM": {
+   "net_shares_30d": -2400,
    "open_market_net_30d": 0,
    "buys_30d": 0,
    "sells_30d": 0
@@ -2421,11 +543,23 @@
    "buys_30d": 0,
    "sells_30d": 2
   },
+  "SMTC": {
+   "net_shares_30d": -500,
+   "open_market_net_30d": -500,
+   "buys_30d": 0,
+   "sells_30d": 1
+  },
   "SLGN": {
    "net_shares_30d": -88861,
    "open_market_net_30d": -88861,
    "buys_30d": 0,
    "sells_30d": 4
+  },
+  "SBUX": {
+   "net_shares_30d": -8865.599,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
   },
   "SYK": {
    "net_shares_30d": -2453,
@@ -2433,11 +567,35 @@
    "buys_30d": 0,
    "sells_30d": 3
   },
+  "SEZL": {
+   "net_shares_30d": 78954,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
+  "SNAP": {
+   "net_shares_30d": -426277,
+   "open_market_net_30d": -708034,
+   "buys_30d": 0,
+   "sells_30d": 8
+  },
+  "SEI": {
+   "net_shares_30d": -505,
+   "open_market_net_30d": 14245,
+   "buys_30d": 12,
+   "sells_30d": 0
+  },
   "SWX": {
    "net_shares_30d": -1105,
    "open_market_net_30d": -1105,
    "buys_30d": 0,
    "sells_30d": 1
+  },
+  "TSM": {
+   "net_shares_30d": 6375,
+   "open_market_net_30d": 6375,
+   "buys_30d": 3,
+   "sells_30d": 0
   },
   "TGT": {
    "net_shares_30d": -66912,
@@ -2446,10 +604,10 @@
    "sells_30d": 3
   },
   "THC": {
-   "net_shares_30d": -2775,
-   "open_market_net_30d": -1312,
+   "net_shares_30d": -1775,
+   "open_market_net_30d": -312,
    "buys_30d": 0,
-   "sells_30d": 2
+   "sells_30d": 1
   },
   "TTEK": {
    "net_shares_30d": 211273,
@@ -2481,6 +639,12 @@
    "buys_30d": 0,
    "sells_30d": 10
   },
+  "UPST": {
+   "net_shares_30d": -119728,
+   "open_market_net_30d": -21784,
+   "buys_30d": 3,
+   "sells_30d": 9
+  },
   "VNO": {
    "net_shares_30d": 3452,
    "open_market_net_30d": 0,
@@ -2492,6 +656,12 @@
    "open_market_net_30d": -1874,
    "buys_30d": 0,
    "sells_30d": 3
+  },
+  "WEX": {
+   "net_shares_30d": -128343,
+   "open_market_net_30d": -128343,
+   "buys_30d": 0,
+   "sells_30d": 5
   },
   "DIS": {
    "net_shares_30d": -6327,
@@ -2511,11 +681,23 @@
    "buys_30d": 0,
    "sells_30d": 7
   },
+  "AMD": {
+   "net_shares_30d": -77837,
+   "open_market_net_30d": -80034,
+   "buys_30d": 0,
+   "sells_30d": 30
+  },
   "AOSL": {
    "net_shares_30d": 33223,
    "open_market_net_30d": -6569,
    "buys_30d": 0,
    "sells_30d": 4
+  },
+  "APPF": {
+   "net_shares_30d": -9080,
+   "open_market_net_30d": -2058,
+   "buys_30d": 0,
+   "sells_30d": 6
   },
   "ASTS": {
    "net_shares_30d": 83564,
@@ -2523,15 +705,57 @@
    "buys_30d": 3,
    "sells_30d": 0
   },
-  "APLE": {
-   "net_shares_30d": -37583,
+  "AMTM": {
+   "net_shares_30d": 515674,
    "open_market_net_30d": 0,
    "buys_30d": 0,
    "sells_30d": 0
   },
+  "APLE": {
+   "net_shares_30d": -27583,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
+  "AAPL": {
+   "net_shares_30d": -257194,
+   "open_market_net_30d": -207194,
+   "buys_30d": 0,
+   "sells_30d": 7
+  },
+  "ARMK": {
+   "net_shares_30d": 105474.89499999999,
+   "open_market_net_30d": -9629,
+   "buys_30d": 0,
+   "sells_30d": 1
+  },
+  "BSY": {
+   "net_shares_30d": -621005,
+   "open_market_net_30d": -612000,
+   "buys_30d": 0,
+   "sells_30d": 7
+  },
+  "BILL": {
+   "net_shares_30d": 27235,
+   "open_market_net_30d": -63049,
+   "buys_30d": 0,
+   "sells_30d": 3
+  },
   "BMRN": {
    "net_shares_30d": -21991,
    "open_market_net_30d": -5147,
+   "buys_30d": 0,
+   "sells_30d": 1
+  },
+  "BWXT": {
+   "net_shares_30d": 695.329,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
+  "BAH": {
+   "net_shares_30d": -3500,
+   "open_market_net_30d": -3500,
    "buys_30d": 0,
    "sells_30d": 1
   },
@@ -2540,6 +764,12 @@
    "open_market_net_30d": -7231,
    "buys_30d": 0,
    "sells_30d": 1
+  },
+  "CME": {
+   "net_shares_30d": -33855,
+   "open_market_net_30d": -33855,
+   "buys_30d": 0,
+   "sells_30d": 5
   },
   "CVLT": {
    "net_shares_30d": -19576,
@@ -2555,6 +785,12 @@
   },
   "CVBF": {
    "net_shares_30d": 15000,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
+  "CE": {
+   "net_shares_30d": -1170,
    "open_market_net_30d": 0,
    "buys_30d": 0,
    "sells_30d": 0
@@ -2583,6 +819,12 @@
    "buys_30d": 0,
    "sells_30d": 0
   },
+  "CRWD": {
+   "net_shares_30d": -154000,
+   "open_market_net_30d": -154000,
+   "buys_30d": 0,
+   "sells_30d": 165
+  },
   "DECK": {
    "net_shares_30d": 5630,
    "open_market_net_30d": 0,
@@ -2601,6 +843,12 @@
    "buys_30d": 0,
    "sells_30d": 1
   },
+  "DKNG": {
+   "net_shares_30d": 223169,
+   "open_market_net_30d": 55000,
+   "buys_30d": 1,
+   "sells_30d": 0
+  },
   "EOG": {
    "net_shares_30d": -522,
    "open_market_net_30d": 0,
@@ -2612,6 +860,18 @@
    "open_market_net_30d": 202000,
    "buys_30d": 3,
    "sells_30d": 0
+  },
+  "ENPH": {
+   "net_shares_30d": -1171400,
+   "open_market_net_30d": -1171400,
+   "buys_30d": 0,
+   "sells_30d": 4
+  },
+  "FA": {
+   "net_shares_30d": -25856,
+   "open_market_net_30d": -42191,
+   "buys_30d": 0,
+   "sells_30d": 3
   },
   "FISV": {
    "net_shares_30d": 533,
@@ -2661,6 +921,12 @@
    "buys_30d": 0,
    "sells_30d": 2
   },
+  "ICE": {
+   "net_shares_30d": -179653,
+   "open_market_net_30d": -186337,
+   "buys_30d": 0,
+   "sells_30d": 13
+  },
   "LUNR": {
    "net_shares_30d": -2313,
    "open_market_net_30d": -2313,
@@ -2680,10 +946,10 @@
    "sells_30d": 0
   },
   "KNTK": {
-   "net_shares_30d": -60143,
-   "open_market_net_30d": -2360143,
+   "net_shares_30d": -58334,
+   "open_market_net_30d": -2358334,
    "buys_30d": 0,
-   "sells_30d": 8
+   "sells_30d": 7
   },
   "LNTH": {
    "net_shares_30d": -6206,
@@ -2703,6 +969,12 @@
    "buys_30d": 0,
    "sells_30d": 1
   },
+  "MHK": {
+   "net_shares_30d": 7491,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
   "MLI": {
    "net_shares_30d": -40000,
    "open_market_net_30d": -2000,
@@ -2715,11 +987,41 @@
    "buys_30d": 0,
    "sells_30d": 5
   },
+  "META": {
+   "net_shares_30d": 19681,
+   "open_market_net_30d": -25229,
+   "buys_30d": 0,
+   "sells_30d": 25
+  },
+  "NTCT": {
+   "net_shares_30d": -3725,
+   "open_market_net_30d": -3725,
+   "buys_30d": 0,
+   "sells_30d": 1
+  },
   "NBIX": {
    "net_shares_30d": -5768,
    "open_market_net_30d": -20768,
    "buys_30d": 0,
    "sells_30d": 8
+  },
+  "NIC": {
+   "net_shares_30d": -7647,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
+  "NXRT": {
+   "net_shares_30d": -4000,
+   "open_market_net_30d": -4000,
+   "buys_30d": 1,
+   "sells_30d": 1
+  },
+  "NWN": {
+   "net_shares_30d": -1500,
+   "open_market_net_30d": -1500,
+   "buys_30d": 0,
+   "sells_30d": 1
   },
   "PENN": {
    "net_shares_30d": 0,
@@ -2733,11 +1035,29 @@
    "buys_30d": 0,
    "sells_30d": 5
   },
+  "PCTY": {
+   "net_shares_30d": -90909,
+   "open_market_net_30d": -70175,
+   "buys_30d": 0,
+   "sells_30d": 36
+  },
+  "POST": {
+   "net_shares_30d": -67674,
+   "open_market_net_30d": -5000,
+   "buys_30d": 0,
+   "sells_30d": 1
+  },
   "PLD": {
    "net_shares_30d": 4992,
    "open_market_net_30d": 4700,
    "buys_30d": 1,
    "sells_30d": 0
+  },
+  "QCOM": {
+   "net_shares_30d": -2500,
+   "open_market_net_30d": -3337,
+   "buys_30d": 0,
+   "sells_30d": 11
   },
   "RBA": {
    "net_shares_30d": -43050,
@@ -2757,6 +1077,30 @@
    "buys_30d": 2,
    "sells_30d": 5
   },
+  "SCHW": {
+   "net_shares_30d": -185128,
+   "open_market_net_30d": -76400,
+   "buys_30d": 0,
+   "sells_30d": 2
+  },
+  "SBH": {
+   "net_shares_30d": 441308,
+   "open_market_net_30d": -351700,
+   "buys_30d": 0,
+   "sells_30d": 5
+  },
+  "NOW": {
+   "net_shares_30d": 27115,
+   "open_market_net_30d": -2949,
+   "buys_30d": 0,
+   "sells_30d": 2
+  },
+  "SMCI": {
+   "net_shares_30d": 14181,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
   "TER": {
    "net_shares_30d": -4967,
    "open_market_net_30d": -4967,
@@ -2769,8 +1113,38 @@
    "buys_30d": 0,
    "sells_30d": 1
   },
+  "TLN": {
+   "net_shares_30d": -100575,
+   "open_market_net_30d": -93130,
+   "buys_30d": 0,
+   "sells_30d": 35
+  },
   "UMBF": {
-   "net_shares_30d": -10400,
+   "net_shares_30d": -7800,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
+  "UNP": {
+   "net_shares_30d": -17,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
+  "UTHR": {
+   "net_shares_30d": 0,
+   "open_market_net_30d": -50510,
+   "buys_30d": 0,
+   "sells_30d": 85
+  },
+  "VSAT": {
+   "net_shares_30d": -6587,
+   "open_market_net_30d": -129937,
+   "buys_30d": 0,
+   "sells_30d": 8
+  },
+  "VCTR": {
+   "net_shares_30d": -91273,
    "open_market_net_30d": 0,
    "buys_30d": 0,
    "sells_30d": 0
@@ -2787,11 +1161,29 @@
    "buys_30d": 0,
    "sells_30d": 6
   },
+  "WAY": {
+   "net_shares_30d": 60317,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
+  "ZD": {
+   "net_shares_30d": -7061,
+   "open_market_net_30d": -7950,
+   "buys_30d": 0,
+   "sells_30d": 3
+  },
   "WMS": {
    "net_shares_30d": -5030,
    "open_market_net_30d": -24351,
    "buys_30d": 0,
    "sells_30d": 3
+  },
+  "AFG": {
+   "net_shares_30d": -65246,
+   "open_market_net_30d": -2526,
+   "buys_30d": 0,
+   "sells_30d": 1
   },
   "ANIP": {
    "net_shares_30d": -12750,
@@ -2823,6 +1215,12 @@
    "buys_30d": 0,
    "sells_30d": 0
   },
+  "ABNB": {
+   "net_shares_30d": 90387.75400000002,
+   "open_market_net_30d": -246792,
+   "buys_30d": 0,
+   "sells_30d": 10
+  },
   "AMPH": {
    "net_shares_30d": 0,
    "open_market_net_30d": -11000,
@@ -2834,6 +1232,12 @@
    "open_market_net_30d": -52145,
    "buys_30d": 0,
    "sells_30d": 2
+  },
+  "AJG": {
+   "net_shares_30d": -14857.96,
+   "open_market_net_30d": -40150,
+   "buys_30d": 0,
+   "sells_30d": 8
   },
   "BANF": {
    "net_shares_30d": -2000,
@@ -2865,14 +1269,26 @@
    "buys_30d": 0,
    "sells_30d": 3
   },
+  "BA": {
+   "net_shares_30d": -1424.475,
+   "open_market_net_30d": 3000,
+   "buys_30d": 1,
+   "sells_30d": 0
+  },
   "EAT": {
-   "net_shares_30d": 1784,
+   "net_shares_30d": -640,
    "open_market_net_30d": -640,
    "buys_30d": 0,
    "sells_30d": 1
   },
+  "COF": {
+   "net_shares_30d": -3754,
+   "open_market_net_30d": -3754,
+   "buys_30d": 0,
+   "sells_30d": 2
+  },
   "CHKP": {
-   "net_shares_30d": -39341,
+   "net_shares_30d": -24341,
    "open_market_net_30d": -4341,
    "buys_30d": 0,
    "sells_30d": 1
@@ -2882,6 +1298,12 @@
    "open_market_net_30d": -38821,
    "buys_30d": 0,
    "sells_30d": 2
+  },
+  "KO": {
+   "net_shares_30d": 3941,
+   "open_market_net_30d": -160532,
+   "buys_30d": 0,
+   "sells_30d": 5
   },
   "CNS": {
    "net_shares_30d": 1560,
@@ -2895,6 +1317,12 @@
    "buys_30d": 0,
    "sells_30d": 13
   },
+  "CRVL": {
+   "net_shares_30d": 0,
+   "open_market_net_30d": -14967,
+   "buys_30d": 0,
+   "sells_30d": 7
+  },
   "CMI": {
    "net_shares_30d": 0,
    "open_market_net_30d": 0,
@@ -2907,6 +1335,18 @@
    "buys_30d": 0,
    "sells_30d": 8
   },
+  "CRC": {
+   "net_shares_30d": 2200,
+   "open_market_net_30d": 2200,
+   "buys_30d": 1,
+   "sells_30d": 0
+  },
+  "DXCM": {
+   "net_shares_30d": -6465,
+   "open_market_net_30d": -6465,
+   "buys_30d": 0,
+   "sells_30d": 4
+  },
   "DOV": {
    "net_shares_30d": 9100,
    "open_market_net_30d": 0,
@@ -2918,6 +1358,12 @@
    "open_market_net_30d": -9102,
    "buys_30d": 0,
    "sells_30d": 10
+  },
+  "EPAM": {
+   "net_shares_30d": -6090,
+   "open_market_net_30d": -6090,
+   "buys_30d": 0,
+   "sells_30d": 4
   },
   "ESE": {
    "net_shares_30d": 13331,
@@ -2975,9 +1421,21 @@
   },
   "HALO": {
    "net_shares_30d": -10000,
-   "open_market_net_30d": -120000,
+   "open_market_net_30d": -100000,
    "buys_30d": 0,
-   "sells_30d": 26
+   "sells_30d": 24
+  },
+  "HSY": {
+   "net_shares_30d": -130000,
+   "open_market_net_30d": -130000,
+   "buys_30d": 0,
+   "sells_30d": 65
+  },
+  "DINO": {
+   "net_shares_30d": -7171,
+   "open_market_net_30d": -1012,
+   "buys_30d": 0,
+   "sells_30d": 2
   },
   "HAYW": {
    "net_shares_30d": -10000,
@@ -2997,6 +1455,36 @@
    "buys_30d": 0,
    "sells_30d": 1
   },
+  "INVX": {
+   "net_shares_30d": -6,
+   "open_market_net_30d": -6,
+   "buys_30d": 0,
+   "sells_30d": 1
+  },
+  "KGS": {
+   "net_shares_30d": 8834,
+   "open_market_net_30d": 8834,
+   "buys_30d": 1,
+   "sells_30d": 1
+  },
+  "LSCC": {
+   "net_shares_30d": -6314,
+   "open_market_net_30d": -4193,
+   "buys_30d": 0,
+   "sells_30d": 1
+  },
+  "LKQ": {
+   "net_shares_30d": 26000,
+   "open_market_net_30d": 26000,
+   "buys_30d": 1,
+   "sells_30d": 0
+  },
+  "LFST": {
+   "net_shares_30d": -43087772,
+   "open_market_net_30d": -43087772,
+   "buys_30d": 0,
+   "sells_30d": 6
+  },
   "LQDA": {
    "net_shares_30d": 22833,
    "open_market_net_30d": -273,
@@ -3014,6 +1502,12 @@
    "open_market_net_30d": 0,
    "buys_30d": 0,
    "sells_30d": 0
+  },
+  "MAR": {
+   "net_shares_30d": -18535,
+   "open_market_net_30d": -9899,
+   "buys_30d": 0,
+   "sells_30d": 3
   },
   "VAC": {
    "net_shares_30d": -19643,
@@ -3039,6 +1533,12 @@
    "buys_30d": 0,
    "sells_30d": 1
   },
+  "MMI": {
+   "net_shares_30d": -609,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
   "MRNA": {
    "net_shares_30d": -375853,
    "open_market_net_30d": -995806,
@@ -3051,11 +1551,35 @@
    "buys_30d": 0,
    "sells_30d": 18
   },
+  "MSI": {
+   "net_shares_30d": -7670.169999999998,
+   "open_market_net_30d": -228145.17,
+   "buys_30d": 0,
+   "sells_30d": 58
+  },
   "NHI": {
    "net_shares_30d": 1500,
    "open_market_net_30d": 1500,
    "buys_30d": 1,
    "sells_30d": 0
+  },
+  "CASH": {
+   "net_shares_30d": 30048,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
+  "CNXN": {
+   "net_shares_30d": -23471,
+   "open_market_net_30d": -32568,
+   "buys_30d": 0,
+   "sells_30d": 10
+  },
+  "PINS": {
+   "net_shares_30d": -1050,
+   "open_market_net_30d": -282300,
+   "buys_30d": 0,
+   "sells_30d": 7
   },
   "PLUG": {
    "net_shares_30d": 16447,
@@ -3074,6 +1598,18 @@
    "open_market_net_30d": -41929,
    "buys_30d": 0,
    "sells_30d": 6
+  },
+  "PAM": {
+   "net_shares_30d": 298102,
+   "open_market_net_30d": 298102,
+   "buys_30d": 15,
+   "sells_30d": 0
+  },
+  "PRI": {
+   "net_shares_30d": -3099,
+   "open_market_net_30d": -3099,
+   "buys_30d": 0,
+   "sells_30d": 3
   },
   "PRLB": {
    "net_shares_30d": 2965,
@@ -3111,10 +1647,34 @@
    "buys_30d": 0,
    "sells_30d": 37
   },
+  "ROIV": {
+   "net_shares_30d": -15831627,
+   "open_market_net_30d": -5540398,
+   "buys_30d": 0,
+   "sells_30d": 25
+  },
+  "RSI": {
+   "net_shares_30d": -175842,
+   "open_market_net_30d": -175842,
+   "buys_30d": 0,
+   "sells_30d": 4
+  },
   "SIG": {
    "net_shares_30d": -2962.430000000001,
    "open_market_net_30d": 0,
    "buys_30d": 0,
+   "sells_30d": 0
+  },
+  "SBSI": {
+   "net_shares_30d": -872,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
+  "STWD": {
+   "net_shares_30d": 172711,
+   "open_market_net_30d": 172711,
+   "buys_30d": 1,
    "sells_30d": 0
   },
   "SYNA": {
@@ -3122,6 +1682,12 @@
    "open_market_net_30d": -27292,
    "buys_30d": 0,
    "sells_30d": 5
+  },
+  "SN": {
+   "net_shares_30d": 50980,
+   "open_market_net_30d": -20000,
+   "buys_30d": 0,
+   "sells_30d": 2
   },
   "SOFI": {
    "net_shares_30d": 39238,
@@ -3131,9 +1697,9 @@
   },
   "SPOT": {
    "net_shares_30d": -1721.334,
-   "open_market_net_30d": -30911,
+   "open_market_net_30d": -10001,
    "buys_30d": 0,
-   "sells_30d": 21
+   "sells_30d": 14
   },
   "TWLO": {
    "net_shares_30d": -1418,
@@ -3147,11 +1713,23 @@
    "buys_30d": 0,
    "sells_30d": 5
   },
-  "UBER": {
-   "net_shares_30d": -17677,
-   "open_market_net_30d": -35800,
+  "UFCS": {
+   "net_shares_30d": -402,
+   "open_market_net_30d": 0,
    "buys_30d": 0,
-   "sells_30d": 2
+   "sells_30d": 0
+  },
+  "UHS": {
+   "net_shares_30d": 3950,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
+  "UBER": {
+   "net_shares_30d": 18123,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
   },
   "PRKS": {
    "net_shares_30d": 12468,
@@ -3171,6 +1749,18 @@
    "buys_30d": 0,
    "sells_30d": 2
   },
+  "VRTX": {
+   "net_shares_30d": 39,
+   "open_market_net_30d": -9606,
+   "buys_30d": 0,
+   "sells_30d": 4
+  },
+  "VLTO": {
+   "net_shares_30d": -3926,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
   "WT": {
    "net_shares_30d": -30000,
    "open_market_net_30d": -30000,
@@ -3183,8 +1773,20 @@
    "buys_30d": 0,
    "sells_30d": 0
   },
+  "AEIS": {
+   "net_shares_30d": -2000,
+   "open_market_net_30d": -2000,
+   "buys_30d": 0,
+   "sells_30d": 1
+  },
   "ALK": {
    "net_shares_30d": 0,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
+  "ALB": {
+   "net_shares_30d": -1772,
    "open_market_net_30d": 0,
    "buys_30d": 0,
    "sells_30d": 0
@@ -3194,6 +1796,12 @@
    "open_market_net_30d": -1356,
    "buys_30d": 0,
    "sells_30d": 1
+  },
+  "ALNY": {
+   "net_shares_30d": -11000,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
   },
   "ASB": {
    "net_shares_30d": 234.4448,
@@ -3220,16 +1828,40 @@
    "sells_30d": 0
   },
   "ADNT": {
-   "net_shares_30d": 1072261,
+   "net_shares_30d": 304903,
    "open_market_net_30d": 0,
    "buys_30d": 0,
    "sells_30d": 0
+  },
+  "AHR": {
+   "net_shares_30d": -2000,
+   "open_market_net_30d": -2000,
+   "buys_30d": 0,
+   "sells_30d": 1
   },
   "ACHR": {
    "net_shares_30d": 105439,
    "open_market_net_30d": -122248,
    "buys_30d": 0,
    "sells_30d": 4
+  },
+  "AESI": {
+   "net_shares_30d": -318912,
+   "open_market_net_30d": -318912,
+   "buys_30d": 0,
+   "sells_30d": 2
+  },
+  "AX": {
+   "net_shares_30d": 461,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
+  "BAC": {
+   "net_shares_30d": 13110,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
   },
   "BE": {
    "net_shares_30d": -10489,
@@ -3255,6 +1887,12 @@
    "buys_30d": 0,
    "sells_30d": 1
   },
+  "CDNS": {
+   "net_shares_30d": -5825,
+   "open_market_net_30d": -6750,
+   "buys_30d": 0,
+   "sells_30d": 14
+  },
   "CRS": {
    "net_shares_30d": -1000,
    "open_market_net_30d": 0,
@@ -3273,6 +1911,12 @@
    "buys_30d": 0,
    "sells_30d": 3
   },
+  "CORT": {
+   "net_shares_30d": -7928,
+   "open_market_net_30d": -55000,
+   "buys_30d": 0,
+   "sells_30d": 8
+  },
   "COTY": {
    "net_shares_30d": 25000,
    "open_market_net_30d": 0,
@@ -3280,9 +1924,9 @@
    "sells_30d": 0
   },
   "CACC": {
-   "net_shares_30d": -1683.6999999999998,
-   "open_market_net_30d": 500,
-   "buys_30d": 1,
+   "net_shares_30d": -2183.7,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
    "sells_30d": 0
   },
   "CSW": {
@@ -3297,11 +1941,29 @@
    "buys_30d": 0,
    "sells_30d": 0
   },
+  "CON": {
+   "net_shares_30d": -124907,
+   "open_market_net_30d": -124907,
+   "buys_30d": 0,
+   "sells_30d": 6
+  },
+  "CVSA": {
+   "net_shares_30d": -11154,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
   "QBTS": {
    "net_shares_30d": -51251,
    "open_market_net_30d": -17275,
    "buys_30d": 0,
    "sells_30d": 1
+  },
+  "DHR": {
+   "net_shares_30d": -3066,
+   "open_market_net_30d": -11165,
+   "buys_30d": 0,
+   "sells_30d": 4
   },
   "LPG": {
    "net_shares_30d": -29164,
@@ -3309,11 +1971,29 @@
    "buys_30d": 1,
    "sells_30d": 0
   },
+  "DFIN": {
+   "net_shares_30d": -35000,
+   "open_market_net_30d": -50000,
+   "buys_30d": 0,
+   "sells_30d": 1
+  },
   "DOCS": {
    "net_shares_30d": -65518,
    "open_market_net_30d": -27917,
    "buys_30d": 0,
    "sells_30d": 3
+  },
+  "EBAY": {
+   "net_shares_30d": -9739,
+   "open_market_net_30d": -153880,
+   "buys_30d": 0,
+   "sells_30d": 19
+  },
+  "EPC": {
+   "net_shares_30d": 35708,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
   },
   "LLY": {
    "net_shares_30d": 2456.4709000000003,
@@ -3345,14 +2025,32 @@
    "buys_30d": 0,
    "sells_30d": 2
   },
+  "FG": {
+   "net_shares_30d": 440664,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
   "F": {
    "net_shares_30d": 16913,
    "open_market_net_30d": 0,
    "buys_30d": 0,
    "sells_30d": 0
   },
+  "GILD": {
+   "net_shares_30d": -21000,
+   "open_market_net_30d": -234582,
+   "buys_30d": 0,
+   "sells_30d": 10
+  },
   "HLIT": {
    "net_shares_30d": 50785,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
+  "HCA": {
+   "net_shares_30d": 0,
    "open_market_net_30d": 0,
    "buys_30d": 0,
    "sells_30d": 0
@@ -3368,6 +2066,12 @@
    "open_market_net_30d": -10000,
    "buys_30d": 0,
    "sells_30d": 1
+  },
+  "JXN": {
+   "net_shares_30d": -1230.0800000000002,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
   },
   "KSS": {
    "net_shares_30d": -18958,
@@ -3398,6 +2102,24 @@
    "open_market_net_30d": -24404,
    "buys_30d": 0,
    "sells_30d": 2
+  },
+  "MPWR": {
+   "net_shares_30d": -2700,
+   "open_market_net_30d": -2697,
+   "buys_30d": 0,
+   "sells_30d": 11
+  },
+  "MOG-A": {
+   "net_shares_30d": 23617,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
+  "MP": {
+   "net_shares_30d": 6127,
+   "open_market_net_30d": 6127,
+   "buys_30d": 2,
+   "sells_30d": 0
   },
   "MPC": {
    "net_shares_30d": -2585,
@@ -3453,6 +2175,12 @@
    "buys_30d": 0,
    "sells_30d": 0
   },
+  "PLTR": {
+   "net_shares_30d": 678872,
+   "open_market_net_30d": -229711,
+   "buys_30d": 3,
+   "sells_30d": 119
+  },
   "PAYC": {
    "net_shares_30d": -55125,
    "open_market_net_30d": -53480,
@@ -3464,6 +2192,12 @@
    "open_market_net_30d": 0,
    "buys_30d": 0,
    "sells_30d": 0
+  },
+  "PLTK": {
+   "net_shares_30d": -412627,
+   "open_market_net_30d": -378989,
+   "buys_30d": 0,
+   "sells_30d": 2
   },
   "QLYS": {
    "net_shares_30d": -12908,
@@ -3483,11 +2217,29 @@
    "buys_30d": 0,
    "sells_30d": 0
   },
+  "JBSS": {
+   "net_shares_30d": -597,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
   "SANM": {
    "net_shares_30d": 2024,
    "open_market_net_30d": 1406,
    "buys_30d": 4,
    "sells_30d": 0
+  },
+  "SMP": {
+   "net_shares_30d": 5170,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
+  "STT": {
+   "net_shares_30d": -7567,
+   "open_market_net_30d": -528,
+   "buys_30d": 0,
+   "sells_30d": 2
   },
   "SABR": {
    "net_shares_30d": -73343,
@@ -3513,6 +2265,30 @@
    "buys_30d": 0,
    "sells_30d": 9
   },
+  "TDC": {
+   "net_shares_30d": -4072,
+   "open_market_net_30d": -16025,
+   "buys_30d": 0,
+   "sells_30d": 1
+  },
+  "TEVA": {
+   "net_shares_30d": -206367,
+   "open_market_net_30d": -278229,
+   "buys_30d": 0,
+   "sells_30d": 2
+  },
+  "TRUP": {
+   "net_shares_30d": 8228,
+   "open_market_net_30d": -27510,
+   "buys_30d": 0,
+   "sells_30d": 3
+  },
+  "TRU": {
+   "net_shares_30d": -6710,
+   "open_market_net_30d": -4500,
+   "buys_30d": 0,
+   "sells_30d": 3
+  },
   "TRIP": {
    "net_shares_30d": 31004,
    "open_market_net_30d": 0,
@@ -3532,10 +2308,16 @@
    "sells_30d": 0
   },
   "VVV": {
-   "net_shares_30d": 38221,
+   "net_shares_30d": 9663,
    "open_market_net_30d": -10039,
    "buys_30d": 0,
    "sells_30d": 3
+  },
+  "VCEL": {
+   "net_shares_30d": 0,
+   "open_market_net_30d": -41252,
+   "buys_30d": 0,
+   "sells_30d": 6
   },
   "VGNT": {
    "net_shares_30d": -21889,
@@ -3567,6 +2349,24 @@
    "buys_30d": 0,
    "sells_30d": 0
   },
+  "WWW": {
+   "net_shares_30d": -82911,
+   "open_market_net_30d": -110184,
+   "buys_30d": 0,
+   "sells_30d": 6
+  },
+  "WH": {
+   "net_shares_30d": -46659,
+   "open_market_net_30d": -25000,
+   "buys_30d": 0,
+   "sells_30d": 2
+  },
+  "WWD": {
+   "net_shares_30d": 25222,
+   "open_market_net_30d": -8424,
+   "buys_30d": 0,
+   "sells_30d": 3
+  },
   "WS": {
    "net_shares_30d": -3321,
    "open_market_net_30d": -3321,
@@ -3585,59 +2385,29 @@
    "buys_30d": 0,
    "sells_30d": 4
   },
-  "AMG": {
-   "net_shares_30d": 2500,
-   "open_market_net_30d": 2500,
-   "buys_30d": 1,
-   "sells_30d": 0
-  },
-  "AZZ": {
-   "net_shares_30d": -8000,
+  "AGNT": {
+   "net_shares_30d": 2008,
    "open_market_net_30d": 0,
    "buys_30d": 0,
    "sells_30d": 0
-  },
-  "AGRO": {
-   "net_shares_30d": 3000,
-   "open_market_net_30d": 3000,
-   "buys_30d": 1,
-   "sells_30d": 0
-  },
-  "GOOGL": {
-   "net_shares_30d": -69878,
-   "open_market_net_30d": -382,
-   "buys_30d": 0,
-   "sells_30d": 2
   },
   "AZTA": {
-   "net_shares_30d": 66344,
+   "net_shares_30d": -12359,
    "open_market_net_30d": 0,
    "buys_30d": 0,
    "sells_30d": 0
   },
-  "CAH": {
-   "net_shares_30d": 6000,
-   "open_market_net_30d": 0,
+  "CHE": {
+   "net_shares_30d": -428,
+   "open_market_net_30d": -300,
    "buys_30d": 0,
-   "sells_30d": 0
-  },
-  "CNH": {
-   "net_shares_30d": 45600,
-   "open_market_net_30d": 45600,
-   "buys_30d": 1,
-   "sells_30d": 0
-  },
-  "COLL": {
-   "net_shares_30d": -11737,
-   "open_market_net_30d": 0,
-   "buys_30d": 0,
-   "sells_30d": 0
+   "sells_30d": 1
   },
   "CPRI": {
-   "net_shares_30d": -2448531,
-   "open_market_net_30d": -2448531,
+   "net_shares_30d": -2384806,
+   "open_market_net_30d": -2384806,
    "buys_30d": 0,
-   "sells_30d": 4
+   "sells_30d": 3
   },
   "DLX": {
    "net_shares_30d": 11976,
@@ -3651,11 +2421,35 @@
    "buys_30d": 0,
    "sells_30d": 0
   },
-  "GOLD": {
-   "net_shares_30d": 163184,
-   "open_market_net_30d": 150000,
-   "buys_30d": 1,
+  "PLUS": {
+   "net_shares_30d": -12532,
+   "open_market_net_30d": -12532,
+   "buys_30d": 0,
+   "sells_30d": 8
+  },
+  "EQIX": {
+   "net_shares_30d": 177.25,
+   "open_market_net_30d": -368.75,
+   "buys_30d": 0,
+   "sells_30d": 31
+  },
+  "EXLS": {
+   "net_shares_30d": -129197,
+   "open_market_net_30d": -124197,
+   "buys_30d": 0,
+   "sells_30d": 3
+  },
+  "FNF": {
+   "net_shares_30d": -41399,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
    "sells_30d": 0
+  },
+  "GWRE": {
+   "net_shares_30d": -3600,
+   "open_market_net_30d": -3600,
+   "buys_30d": 0,
+   "sells_30d": 3
   },
   "HL": {
    "net_shares_30d": 20000,
@@ -3669,29 +2463,41 @@
    "buys_30d": 0,
    "sells_30d": 0
   },
+  "HLX": {
+   "net_shares_30d": 335212.29099999997,
+   "open_market_net_30d": 335212.29099999997,
+   "buys_30d": 3,
+   "sells_30d": 0
+  },
   "NSP": {
    "net_shares_30d": -5178,
    "open_market_net_30d": -5178,
    "buys_30d": 0,
    "sells_30d": 1
   },
-  "LYNX": {
-   "net_shares_30d": 1705,
-   "open_market_net_30d": 1705,
-   "buys_30d": 1,
-   "sells_30d": 0
-  },
-  "MANH": {
-   "net_shares_30d": -400,
+  "MTSI": {
+   "net_shares_30d": -131,
    "open_market_net_30d": 0,
    "buys_30d": 0,
    "sells_30d": 0
   },
-  "MRK": {
-   "net_shares_30d": 0,
-   "open_market_net_30d": -58185,
+  "MCD": {
+   "net_shares_30d": -750,
+   "open_market_net_30d": -750,
    "buys_30d": 0,
    "sells_30d": 1
+  },
+  "MSFT": {
+   "net_shares_30d": -980.696,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
+  "NKE": {
+   "net_shares_30d": -11115,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
   },
   "ODFL": {
    "net_shares_30d": -28061,
@@ -3699,11 +2505,11 @@
    "buys_30d": 0,
    "sells_30d": 1
   },
-  "ONB": {
-   "net_shares_30d": 17040,
-   "open_market_net_30d": 0,
+  "OSW": {
+   "net_shares_30d": -65588,
+   "open_market_net_30d": -65588,
    "buys_30d": 0,
-   "sells_30d": 0
+   "sells_30d": 1
   },
   "OSK": {
    "net_shares_30d": 5618.418,
@@ -3711,23 +2517,29 @@
    "buys_30d": 0,
    "sells_30d": 0
   },
-  "PDFS": {
-   "net_shares_30d": -10000,
-   "open_market_net_30d": -10000,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "SFNC": {
-   "net_shares_30d": 2878,
+  "OGN": {
+   "net_shares_30d": 44573,
    "open_market_net_30d": 0,
    "buys_30d": 0,
    "sells_30d": 0
+  },
+  "RCL": {
+   "net_shares_30d": -88326,
+   "open_market_net_30d": -88326,
+   "buys_30d": 0,
+   "sells_30d": 8
   },
   "FOUR": {
    "net_shares_30d": -19058,
    "open_market_net_30d": -19058,
    "buys_30d": 0,
    "sells_30d": 1
+  },
+  "SONO": {
+   "net_shares_30d": 63572,
+   "open_market_net_30d": 10190,
+   "buys_30d": 1,
+   "sells_30d": 0
   },
   "STNE": {
    "net_shares_30d": -1366,
@@ -3746,6 +2558,12 @@
    "open_market_net_30d": -14413,
    "buys_30d": 0,
    "sells_30d": 13
+  },
+  "TPC": {
+   "net_shares_30d": -306338,
+   "open_market_net_30d": -306338,
+   "buys_30d": 0,
+   "sells_30d": 5
   },
   "TRNO": {
    "net_shares_30d": -2000,
@@ -3777,35 +2595,17 @@
    "buys_30d": 0,
    "sells_30d": 11
   },
-  "ELF": {
-   "net_shares_30d": -1951,
-   "open_market_net_30d": -1951,
-   "buys_30d": 0,
-   "sells_30d": 2
-  },
-  "MNDY": {
-   "net_shares_30d": -6675,
-   "open_market_net_30d": -8152,
-   "buys_30d": 0,
-   "sells_30d": 4
-  },
-  "JNJ": {
-   "net_shares_30d": 0,
-   "open_market_net_30d": -13072,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
-  "KRG": {
-   "net_shares_30d": -34492,
-   "open_market_net_30d": -34492,
-   "buys_30d": 0,
-   "sells_30d": 1
-  },
   "AME": {
    "net_shares_30d": -19247,
    "open_market_net_30d": -60802,
    "buys_30d": 0,
    "sells_30d": 11
+  },
+  "ALRM": {
+   "net_shares_30d": -10000,
+   "open_market_net_30d": -76200,
+   "buys_30d": 0,
+   "sells_30d": 5
   },
   "BJRI": {
    "net_shares_30d": -425,
@@ -3837,6 +2637,12 @@
    "buys_30d": 0,
    "sells_30d": 6
   },
+  "FDX": {
+   "net_shares_30d": 18841,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
   "IESC": {
    "net_shares_30d": 3164,
    "open_market_net_30d": -33253,
@@ -3851,6 +2657,12 @@
   },
   "JEF": {
    "net_shares_30d": 142880,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
+  "LKFN": {
+   "net_shares_30d": -4166,
    "open_market_net_30d": 0,
    "buys_30d": 0,
    "sells_30d": 0
@@ -3885,11 +2697,35 @@
    "buys_30d": 0,
    "sells_30d": 0
   },
+  "RELY": {
+   "net_shares_30d": -56967,
+   "open_market_net_30d": 13384,
+   "buys_30d": 2,
+   "sells_30d": 2
+  },
   "WM": {
    "net_shares_30d": 0,
    "open_market_net_30d": -2493,
    "buys_30d": 0,
    "sells_30d": 1
+  },
+  "TXG": {
+   "net_shares_30d": -60054,
+   "open_market_net_30d": -105590,
+   "buys_30d": 0,
+   "sells_30d": 20
+  },
+  "AMGN": {
+   "net_shares_30d": -37,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
+  "ADP": {
+   "net_shares_30d": -350,
+   "open_market_net_30d": -2026,
+   "buys_30d": 0,
+   "sells_30d": 4
   },
   "BKE": {
    "net_shares_30d": -1750,
@@ -3903,6 +2739,24 @@
    "buys_30d": 1,
    "sells_30d": 0
   },
+  "BLK": {
+   "net_shares_30d": -1000,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
+  "BG": {
+   "net_shares_30d": 22879,
+   "open_market_net_30d": 20000,
+   "buys_30d": 4,
+   "sells_30d": 0
+  },
+  "CVX": {
+   "net_shares_30d": -4790,
+   "open_market_net_30d": -4790,
+   "buys_30d": 0,
+   "sells_30d": 1
+  },
   "CG": {
    "net_shares_30d": 36953,
    "open_market_net_30d": -25000,
@@ -3915,6 +2769,24 @@
    "buys_30d": 0,
    "sells_30d": 1
   },
+  "ROAD": {
+   "net_shares_30d": 2500,
+   "open_market_net_30d": 2500,
+   "buys_30d": 2,
+   "sells_30d": 0
+  },
+  "EMR": {
+   "net_shares_30d": 0,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
+  "ENR": {
+   "net_shares_30d": -117642,
+   "open_market_net_30d": -117642,
+   "buys_30d": 0,
+   "sells_30d": 4
+  },
   "EXPO": {
    "net_shares_30d": -3500,
    "open_market_net_30d": 0,
@@ -3926,6 +2798,12 @@
    "open_market_net_30d": 200,
    "buys_30d": 1,
    "sells_30d": 0
+  },
+  "ENVA": {
+   "net_shares_30d": -18478,
+   "open_market_net_30d": -80978,
+   "buys_30d": 0,
+   "sells_30d": 3
   },
   "EQH": {
    "net_shares_30d": -17484.07,
@@ -3957,6 +2835,18 @@
    "buys_30d": 0,
    "sells_30d": 1
   },
+  "GOLD": {
+   "net_shares_30d": 150000,
+   "open_market_net_30d": 150000,
+   "buys_30d": 1,
+   "sells_30d": 0
+  },
+  "ILMN": {
+   "net_shares_30d": -5196,
+   "open_market_net_30d": -5196,
+   "buys_30d": 0,
+   "sells_30d": 2
+  },
   "IART": {
    "net_shares_30d": -2000,
    "open_market_net_30d": -2000,
@@ -3969,11 +2859,23 @@
    "buys_30d": 0,
    "sells_30d": 20
   },
+  "KTB": {
+   "net_shares_30d": -12450,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
   "LZB": {
    "net_shares_30d": -3000,
    "open_market_net_30d": -3000,
    "buys_30d": 0,
    "sells_30d": 1
+  },
+  "LTH": {
+   "net_shares_30d": -742266,
+   "open_market_net_30d": -1128464,
+   "buys_30d": 0,
+   "sells_30d": 7
   },
   "MMS": {
    "net_shares_30d": 89165.90899999999,
@@ -4011,6 +2913,12 @@
    "buys_30d": 0,
    "sells_30d": 0
   },
+  "RBLX": {
+   "net_shares_30d": -135332,
+   "open_market_net_30d": -131444,
+   "buys_30d": 0,
+   "sells_30d": 26
+  },
   "BFS": {
    "net_shares_30d": 3716,
    "open_market_net_30d": 3716,
@@ -4028,6 +2936,18 @@
    "open_market_net_30d": -5627,
    "buys_30d": 0,
    "sells_30d": 4
+  },
+  "TMP": {
+   "net_shares_30d": -2043,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
+  "V": {
+   "net_shares_30d": 82686,
+   "open_market_net_30d": -40041,
+   "buys_30d": 0,
+   "sells_30d": 9
   },
   "WINA": {
    "net_shares_30d": 1424,
@@ -4053,6 +2973,12 @@
    "buys_30d": 0,
    "sells_30d": 14
   },
+  "ELF": {
+   "net_shares_30d": -1051,
+   "open_market_net_30d": -1051,
+   "buys_30d": 0,
+   "sells_30d": 1
+  },
   "ATEN": {
    "net_shares_30d": -2652,
    "open_market_net_30d": -2652,
@@ -4071,6 +2997,12 @@
    "buys_30d": 0,
    "sells_30d": 4
   },
+  "ADUS": {
+   "net_shares_30d": -4871,
+   "open_market_net_30d": -4871,
+   "buys_30d": 0,
+   "sells_30d": 2
+  },
   "ALKS": {
    "net_shares_30d": 0,
    "open_market_net_30d": -57019,
@@ -4079,6 +3011,18 @@
   },
   "APP": {
    "net_shares_30d": -14480,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
+  "TBBK": {
+   "net_shares_30d": 5000,
+   "open_market_net_30d": 5000,
+   "buys_30d": 1,
+   "sells_30d": 0
+  },
+  "BOOT": {
+   "net_shares_30d": -9379,
    "open_market_net_30d": 0,
    "buys_30d": 0,
    "sells_30d": 0
@@ -4095,6 +3039,24 @@
    "buys_30d": 0,
    "sells_30d": 0
   },
+  "CBSH": {
+   "net_shares_30d": 4939,
+   "open_market_net_30d": -1295,
+   "buys_30d": 0,
+   "sells_30d": 1
+  },
+  "COR": {
+   "net_shares_30d": 6627,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
+  "DGII": {
+   "net_shares_30d": 95142,
+   "open_market_net_30d": -10709,
+   "buys_30d": 0,
+   "sells_30d": 2
+  },
   "D": {
    "net_shares_30d": -325,
    "open_market_net_30d": 0,
@@ -4106,6 +3068,12 @@
    "open_market_net_30d": 500,
    "buys_30d": 1,
    "sells_30d": 0
+  },
+  "DDOG": {
+   "net_shares_30d": -128085,
+   "open_market_net_30d": -168045,
+   "buys_30d": 0,
+   "sells_30d": 24
   },
   "DAVE": {
    "net_shares_30d": -3556,
@@ -4161,8 +3129,26 @@
    "buys_30d": 2,
    "sells_30d": 0
   },
+  "MTG": {
+   "net_shares_30d": -29058.803,
+   "open_market_net_30d": -30000,
+   "buys_30d": 0,
+   "sells_30d": 1
+  },
   "MGY": {
    "net_shares_30d": -32202906,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
+  "OSIS": {
+   "net_shares_30d": -526,
+   "open_market_net_30d": -500,
+   "buys_30d": 0,
+   "sells_30d": 1
+  },
+  "OPCH": {
+   "net_shares_30d": -10000,
    "open_market_net_30d": 0,
    "buys_30d": 0,
    "sells_30d": 0
@@ -4203,6 +3189,12 @@
    "buys_30d": 0,
    "sells_30d": 1
   },
+  "SXI": {
+   "net_shares_30d": 7.75800000000163,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
   "SNEX": {
    "net_shares_30d": 69168,
    "open_market_net_30d": 12918,
@@ -4226,6 +3218,12 @@
    "open_market_net_30d": -12810,
    "buys_30d": 0,
    "sells_30d": 3
+  },
+  "GOOGL": {
+   "net_shares_30d": -69578,
+   "open_market_net_30d": -82,
+   "buys_30d": 0,
+   "sells_30d": 1
   },
   "BL": {
    "net_shares_30d": -22816,
@@ -4251,11 +3249,23 @@
    "buys_30d": 0,
    "sells_30d": 0
   },
+  "CVS": {
+   "net_shares_30d": -2942,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
   "DOCN": {
    "net_shares_30d": -114378,
    "open_market_net_30d": -70533,
    "buys_30d": 1,
    "sells_30d": 4
+  },
+  "FAF": {
+   "net_shares_30d": -2500,
+   "open_market_net_30d": -2500,
+   "buys_30d": 0,
+   "sells_30d": 1
   },
   "ROCK": {
    "net_shares_30d": -9751,
@@ -4274,6 +3284,18 @@
    "open_market_net_30d": -30000,
    "buys_30d": 0,
    "sells_30d": 12
+  },
+  "LRCX": {
+   "net_shares_30d": -1514,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
+  "LNC": {
+   "net_shares_30d": -14149,
+   "open_market_net_30d": -7898,
+   "buys_30d": 0,
+   "sells_30d": 1
   },
   "LYFT": {
    "net_shares_30d": -400666,
@@ -4323,6 +3345,12 @@
    "buys_30d": 0,
    "sells_30d": 0
   },
+  "UNH": {
+   "net_shares_30d": -5500,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
   "WELL": {
    "net_shares_30d": 636,
    "open_market_net_30d": 0,
@@ -4359,6 +3387,12 @@
    "buys_30d": 0,
    "sells_30d": 1
   },
+  "ARLO": {
+   "net_shares_30d": -120659,
+   "open_market_net_30d": -160652,
+   "buys_30d": 0,
+   "sells_30d": 1
+  },
   "BCPC": {
    "net_shares_30d": 0,
    "open_market_net_30d": -46,
@@ -4370,6 +3404,12 @@
    "open_market_net_30d": -2089,
    "buys_30d": 0,
    "sells_30d": 3
+  },
+  "CL": {
+   "net_shares_30d": -2303,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
   },
   "CBU": {
    "net_shares_30d": 805,
@@ -4383,14 +3423,38 @@
    "buys_30d": 0,
    "sells_30d": 4
   },
+  "DAR": {
+   "net_shares_30d": -20000,
+   "open_market_net_30d": -20000,
+   "buys_30d": 0,
+   "sells_30d": 1
+  },
   "DCOM": {
    "net_shares_30d": -1500,
    "open_market_net_30d": -1500,
    "buys_30d": 0,
    "sells_30d": 1
   },
+  "GEF": {
+   "net_shares_30d": -3262,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
+  "HAE": {
+   "net_shares_30d": -2096,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
   "IONQ": {
    "net_shares_30d": 798258,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
+  "KKR": {
+   "net_shares_30d": -105000,
    "open_market_net_30d": 0,
    "buys_30d": 0,
    "sells_30d": 0
@@ -4443,6 +3507,12 @@
    "buys_30d": 0,
    "sells_30d": 0
   },
+  "NJR": {
+   "net_shares_30d": 1613.6994,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
   "NEM": {
    "net_shares_30d": -12696,
    "open_market_net_30d": -12696,
@@ -4473,11 +3543,29 @@
    "buys_30d": 0,
    "sells_30d": 0
   },
+  "PGNY": {
+   "net_shares_30d": -48974,
+   "open_market_net_30d": -304204,
+   "buys_30d": 0,
+   "sells_30d": 7
+  },
+  "RDNT": {
+   "net_shares_30d": -16750,
+   "open_market_net_30d": -13600,
+   "buys_30d": 0,
+   "sells_30d": 1
+  },
   "SXT": {
    "net_shares_30d": 27095,
    "open_market_net_30d": 0,
    "buys_30d": 0,
    "sells_30d": 0
+  },
+  "SPSC": {
+   "net_shares_30d": -29656,
+   "open_market_net_30d": -29656,
+   "buys_30d": 0,
+   "sells_30d": 2
   },
   "SHC": {
    "net_shares_30d": -80781,
@@ -4491,6 +3579,18 @@
    "buys_30d": 0,
    "sells_30d": 0
   },
+  "TXRH": {
+   "net_shares_30d": -6024,
+   "open_market_net_30d": -5000,
+   "buys_30d": 0,
+   "sells_30d": 1
+  },
+  "TNL": {
+   "net_shares_30d": -48805,
+   "open_market_net_30d": -25000,
+   "buys_30d": 0,
+   "sells_30d": 2
+  },
   "VCYT": {
    "net_shares_30d": -148447,
    "open_market_net_30d": -31219,
@@ -4499,6 +3599,18 @@
   },
   "WSO": {
    "net_shares_30d": -15740,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
+  "WKC": {
+   "net_shares_30d": -10000,
+   "open_market_net_30d": -10000,
+   "buys_30d": 0,
+   "sells_30d": 1
+  },
+  "WRBY": {
+   "net_shares_30d": 18588,
    "open_market_net_30d": 0,
    "buys_30d": 0,
    "sells_30d": 0
@@ -4520,6 +3632,18 @@
    "open_market_net_30d": 0,
    "buys_30d": 0,
    "sells_30d": 0
+  },
+  "APG": {
+   "net_shares_30d": 3732,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
+  "AN": {
+   "net_shares_30d": -8200,
+   "open_market_net_30d": -8200,
+   "buys_30d": 0,
+   "sells_30d": 1
   },
   "ADEA": {
    "net_shares_30d": 16100,
@@ -4550,6 +3674,24 @@
    "open_market_net_30d": -1678,
    "buys_30d": 0,
    "sells_30d": 5
+  },
+  "CAH": {
+   "net_shares_30d": -1245,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
+  "CVNA": {
+   "net_shares_30d": -43107,
+   "open_market_net_30d": -63750,
+   "buys_30d": 0,
+   "sells_30d": 4
+  },
+  "CVCO": {
+   "net_shares_30d": -233,
+   "open_market_net_30d": -233,
+   "buys_30d": 0,
+   "sells_30d": 2
   },
   "CTAS": {
    "net_shares_30d": 395,
@@ -4589,6 +3731,12 @@
   },
   "CWEN": {
    "net_shares_30d": 9250,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
+  "CRBG": {
+   "net_shares_30d": -9934,
    "open_market_net_30d": 0,
    "buys_30d": 0,
    "sells_30d": 0
@@ -4635,6 +3783,12 @@
    "buys_30d": 0,
    "sells_30d": 0
   },
+  "THG": {
+   "net_shares_30d": -683,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
   "HOG": {
    "net_shares_30d": 3684,
    "open_market_net_30d": 0,
@@ -4647,11 +3801,35 @@
    "buys_30d": 0,
    "sells_30d": 0
   },
+  "HMN": {
+   "net_shares_30d": -7500,
+   "open_market_net_30d": -7500,
+   "buys_30d": 0,
+   "sells_30d": 1
+  },
   "HGV": {
    "net_shares_30d": -5500000,
    "open_market_net_30d": 0,
    "buys_30d": 0,
    "sells_30d": 0
+  },
+  "JAZZ": {
+   "net_shares_30d": -6000,
+   "open_market_net_30d": -6000,
+   "buys_30d": 0,
+   "sells_30d": 1
+  },
+  "LGND": {
+   "net_shares_30d": -250,
+   "open_market_net_30d": -250,
+   "buys_30d": 0,
+   "sells_30d": 5
+  },
+  "LCID": {
+   "net_shares_30d": -1000,
+   "open_market_net_30d": -1000,
+   "buys_30d": 0,
+   "sells_30d": 1
   },
   "MBC": {
    "net_shares_30d": -14426,
@@ -4683,11 +3861,23 @@
    "buys_30d": 0,
    "sells_30d": 1
   },
+  "PCAR": {
+   "net_shares_30d": 275.851,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
   "PEGA": {
    "net_shares_30d": 2515,
    "open_market_net_30d": -1000,
    "buys_30d": 0,
    "sells_30d": 1
+  },
+  "PEP": {
+   "net_shares_30d": 4020.0073,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
   },
   "PMT": {
    "net_shares_30d": -2443,
@@ -4707,8 +3897,20 @@
    "buys_30d": 0,
    "sells_30d": 0
   },
+  "SPXC": {
+   "net_shares_30d": 439,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
   "STC": {
    "net_shares_30d": 613,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
+  "SAFE": {
+   "net_shares_30d": -9448,
    "open_market_net_30d": 0,
    "buys_30d": 0,
    "sells_30d": 0
@@ -4737,11 +3939,23 @@
    "buys_30d": 0,
    "sells_30d": 2
   },
+  "TOST": {
+   "net_shares_30d": -80256,
+   "open_market_net_30d": -19536,
+   "buys_30d": 0,
+   "sells_30d": 3
+  },
   "RIG": {
    "net_shares_30d": 624208,
    "open_market_net_30d": 0,
    "buys_30d": 0,
    "sells_30d": 0
+  },
+  "VIAV": {
+   "net_shares_30d": 117125,
+   "open_market_net_30d": -25369,
+   "buys_30d": 0,
+   "sells_30d": 2
   },
   "VSXY": {
    "net_shares_30d": -7000,
@@ -4767,6 +3981,12 @@
    "buys_30d": 0,
    "sells_30d": 0
   },
+  "MNDY": {
+   "net_shares_30d": 825,
+   "open_market_net_30d": -652,
+   "buys_30d": 0,
+   "sells_30d": 1
+  },
   "ARE": {
    "net_shares_30d": -1067,
    "open_market_net_30d": 0,
@@ -4788,6 +4008,12 @@
   "AMRX": {
    "net_shares_30d": -95000,
    "open_market_net_30d": -95000,
+   "buys_30d": 0,
+   "sells_30d": 1
+  },
+  "CHTR": {
+   "net_shares_30d": -1000,
+   "open_market_net_30d": -1000,
    "buys_30d": 0,
    "sells_30d": 1
   },
@@ -4815,6 +4041,12 @@
    "buys_30d": 0,
    "sells_30d": 0
   },
+  "CELH": {
+   "net_shares_30d": 24757,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
   "DOCU": {
    "net_shares_30d": 2826,
    "open_market_net_30d": -5942,
@@ -4832,6 +4064,18 @@
    "open_market_net_30d": 0,
    "buys_30d": 0,
    "sells_30d": 0
+  },
+  "ECPG": {
+   "net_shares_30d": 266,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
+  "ENSG": {
+   "net_shares_30d": -2070,
+   "open_market_net_30d": -450,
+   "buys_30d": 0,
+   "sells_30d": 1
   },
   "FLR": {
    "net_shares_30d": -3293,
@@ -4863,6 +4107,12 @@
    "buys_30d": 1,
    "sells_30d": 0
   },
+  "JBLU": {
+   "net_shares_30d": -2000,
+   "open_market_net_30d": -2000,
+   "buys_30d": 0,
+   "sells_30d": 1
+  },
   "KMPR": {
    "net_shares_30d": -15477,
    "open_market_net_30d": 0,
@@ -4893,6 +4143,12 @@
    "buys_30d": 0,
    "sells_30d": 0
   },
+  "PNR": {
+   "net_shares_30d": 14046,
+   "open_market_net_30d": -5244,
+   "buys_30d": 0,
+   "sells_30d": 1
+  },
   "PBI": {
    "net_shares_30d": -150000,
    "open_market_net_30d": -150000,
@@ -4917,9 +4173,21 @@
    "buys_30d": 0,
    "sells_30d": 4
   },
+  "SHEN": {
+   "net_shares_30d": 417.11499999999995,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
   "SLB": {
    "net_shares_30d": -22751,
    "open_market_net_30d": -25000,
+   "buys_30d": 0,
+   "sells_30d": 1
+  },
+  "SO": {
+   "net_shares_30d": -100,
+   "open_market_net_30d": -100,
    "buys_30d": 0,
    "sells_30d": 1
   },
@@ -4928,6 +4196,12 @@
    "open_market_net_30d": 0,
    "buys_30d": 0,
    "sells_30d": 0
+  },
+  "SDGR": {
+   "net_shares_30d": -10000,
+   "open_market_net_30d": -10000,
+   "buys_30d": 0,
+   "sells_30d": 2
   },
   "SPNT": {
    "net_shares_30d": -2375,
@@ -4965,6 +4239,12 @@
    "buys_30d": 0,
    "sells_30d": 10
   },
+  "WFC": {
+   "net_shares_30d": 0,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
   "WSFS": {
    "net_shares_30d": 1960,
    "open_market_net_30d": 0,
@@ -4977,11 +4257,23 @@
    "buys_30d": 0,
    "sells_30d": 14
   },
+  "XPO": {
+   "net_shares_30d": -750,
+   "open_market_net_30d": -750,
+   "buys_30d": 0,
+   "sells_30d": 1
+  },
   "PFS": {
    "net_shares_30d": -9620,
    "open_market_net_30d": -9620,
    "buys_30d": 0,
    "sells_30d": 2
+  },
+  "NLY": {
+   "net_shares_30d": 50000,
+   "open_market_net_30d": 50000,
+   "buys_30d": 1,
+   "sells_30d": 0
   },
   "ALLY": {
    "net_shares_30d": -3670,
@@ -4995,11 +4287,23 @@
    "buys_30d": 0,
    "sells_30d": 1
   },
+  "ASTH": {
+   "net_shares_30d": -136,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
   "BANC": {
    "net_shares_30d": 4040,
    "open_market_net_30d": 4040,
    "buys_30d": 1,
    "sells_30d": 0
+  },
+  "BLKB": {
+   "net_shares_30d": -8000000,
+   "open_market_net_30d": -8000000,
+   "buys_30d": 0,
+   "sells_30d": 1
   },
   "CSL": {
    "net_shares_30d": 219,
@@ -5018,6 +4322,18 @@
    "open_market_net_30d": 0,
    "buys_30d": 0,
    "sells_30d": 0
+  },
+  "CWK": {
+   "net_shares_30d": -10000,
+   "open_market_net_30d": -10000,
+   "buys_30d": 0,
+   "sells_30d": 1
+  },
+  "ECL": {
+   "net_shares_30d": 0,
+   "open_market_net_30d": -17274,
+   "buys_30d": 0,
+   "sells_30d": 2
   },
   "EPRT": {
    "net_shares_30d": -10000,
@@ -5091,6 +4407,12 @@
    "buys_30d": 0,
    "sells_30d": 1
   },
+  "NTRA": {
+   "net_shares_30d": 5603,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
   "NAVI": {
    "net_shares_30d": -6619,
    "open_market_net_30d": 0,
@@ -5109,6 +4431,12 @@
    "buys_30d": 0,
    "sells_30d": 1
   },
+  "ROK": {
+   "net_shares_30d": -2267,
+   "open_market_net_30d": -2980,
+   "buys_30d": 0,
+   "sells_30d": 5
+  },
   "RITM": {
    "net_shares_30d": -16586,
    "open_market_net_30d": -16586,
@@ -5117,6 +4445,12 @@
   },
   "SGI": {
    "net_shares_30d": -3950,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
+  "SBRA": {
+   "net_shares_30d": 23214,
    "open_market_net_30d": 0,
    "buys_30d": 0,
    "sells_30d": 0
@@ -5139,11 +4473,35 @@
    "buys_30d": 0,
    "sells_30d": 14
   },
+  "WD": {
+   "net_shares_30d": 0,
+   "open_market_net_30d": -8344,
+   "buys_30d": 0,
+   "sells_30d": 1
+  },
   "ZBRA": {
    "net_shares_30d": -2455,
    "open_market_net_30d": -2455,
    "buys_30d": 0,
    "sells_30d": 1
+  },
+  "BIO": {
+   "net_shares_30d": -667,
+   "open_market_net_30d": -667,
+   "buys_30d": 0,
+   "sells_30d": 1
+  },
+  "BOX": {
+   "net_shares_30d": 200000,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
+  "CXW": {
+   "net_shares_30d": -10000,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
   },
   "DAN": {
    "net_shares_30d": 105342,
@@ -5157,11 +4515,29 @@
    "buys_30d": 0,
    "sells_30d": 0
   },
+  "FND": {
+   "net_shares_30d": -720,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
+  "HSTM": {
+   "net_shares_30d": 337,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
+  },
   "JLL": {
    "net_shares_30d": -852,
    "open_market_net_30d": -852,
    "buys_30d": 0,
    "sells_30d": 1
+  },
+  "LUMN": {
+   "net_shares_30d": 30000,
+   "open_market_net_30d": 30000,
+   "buys_30d": 1,
+   "sells_30d": 0
   },
   "PENG": {
    "net_shares_30d": -4000,
@@ -5181,6 +4557,12 @@
    "buys_30d": 0,
    "sells_30d": 2
   },
+  "SBCF": {
+   "net_shares_30d": -385,
+   "open_market_net_30d": -3419,
+   "buys_30d": 0,
+   "sells_30d": 1
+  },
   "TEX": {
    "net_shares_30d": -30000,
    "open_market_net_30d": -30000,
@@ -5198,929 +4580,21 @@
    "open_market_net_30d": 0,
    "buys_30d": 0,
    "sells_30d": 0
+  },
+  "U": {
+   "net_shares_30d": -235652,
+   "open_market_net_30d": -235652,
+   "buys_30d": 0,
+   "sells_30d": 26
+  },
+  "CWT": {
+   "net_shares_30d": -3000,
+   "open_market_net_30d": 0,
+   "buys_30d": 0,
+   "sells_30d": 0
   }
  },
  "transactions": [
-  [
-   "0000007536-26-000148",
-   "ARW",
-   "2026-10-22",
-   "A",
-   "A",
-   31042
-  ],
-  [
-   "0001739445-26-000162",
-   "ACA",
-   "2026-10-23",
-   "A",
-   "A",
-   38907
-  ],
-  [
-   "0001739445-26-000162",
-   "ACA",
-   "2026-10-23",
-   "D",
-   "D",
-   132171
-  ],
-  [
-   "0001739445-26-000163",
-   "ACA",
-   "2026-10-23",
-   "D",
-   "D",
-   19931
-  ],
-  [
-   "0001739445-26-000164",
-   "ACA",
-   "2026-10-23",
-   "A",
-   "A",
-   29484
-  ],
-  [
-   "0001739445-26-000164",
-   "ACA",
-   "2026-10-23",
-   "D",
-   "D",
-   66960
-  ],
-  [
-   "0001739445-26-000165",
-   "ACA",
-   "2026-10-23",
-   "D",
-   "D",
-   9413
-  ],
-  [
-   "0001739445-26-000166",
-   "ACA",
-   "2026-10-23",
-   "D",
-   "D",
-   17931
-  ],
-  [
-   "0001739445-26-000167",
-   "ACA",
-   "2026-10-23",
-   "D",
-   "D",
-   6546
-  ],
-  [
-   "0001739445-26-000168",
-   "ACA",
-   "2026-10-23",
-   "D",
-   "D",
-   19931
-  ],
-  [
-   "0001739445-26-000169",
-   "ACA",
-   "2026-10-23",
-   "A",
-   "A",
-   7934
-  ],
-  [
-   "0001739445-26-000169",
-   "ACA",
-   "2026-10-23",
-   "D",
-   "D",
-   11053
-  ],
-  [
-   "0001739445-26-000170",
-   "ACA",
-   "2026-10-23",
-   "D",
-   "D",
-   19931
-  ],
-  [
-   "0001739445-26-000171",
-   "ACA",
-   "2026-10-23",
-   "D",
-   "D",
-   60863
-  ],
-  [
-   "0001739445-26-000172",
-   "ACA",
-   "2026-10-23",
-   "A",
-   "A",
-   168305
-  ],
-  [
-   "0001739445-26-000172",
-   "ACA",
-   "2026-10-23",
-   "D",
-   "D",
-   667240
-  ],
-  [
-   "0001739445-26-000173",
-   "ACA",
-   "2026-10-23",
-   "A",
-   "A",
-   43264
-  ],
-  [
-   "0001739445-26-000173",
-   "ACA",
-   "2026-10-23",
-   "D",
-   "D",
-   128956
-  ],
-  [
-   "0001739445-26-000174",
-   "ACA",
-   "2026-10-23",
-   "D",
-   "D",
-   12611
-  ],
-  [
-   "0001739445-26-000175",
-   "ACA",
-   "2026-10-23",
-   "A",
-   "A",
-   24702
-  ],
-  [
-   "0001739445-26-000175",
-   "ACA",
-   "2026-10-23",
-   "D",
-   "D",
-   52189
-  ],
-  [
-   "0001628280-26-066981",
-   "AZTA",
-   "2026-10-22",
-   "F",
-   "D",
-   1294
-  ],
-  [
-   "0000726854-26-000185",
-   "CHCO",
-   "2026-10-23",
-   "P",
-   "A",
-   165
-  ],
-  [
-   "0000726854-26-000186",
-   "CHCO",
-   "2026-10-23",
-   "P",
-   "A",
-   100
-  ],
-  [
-   "0000726854-26-000187",
-   "CHCO",
-   "2026-10-23",
-   "P",
-   "A",
-   95
-  ],
-  [
-   "0000726854-26-000188",
-   "CHCO",
-   "2026-10-23",
-   "P",
-   "A",
-   120
-  ],
-  [
-   "0000764065-26-000117",
-   "CLF",
-   "2026-10-22",
-   "P",
-   "A",
-   7400
-  ],
-  [
-   "0001778564-26-000191",
-   "CRWD",
-   "2026-10-22",
-   "S",
-   "D",
-   400
-  ],
-  [
-   "0001778564-26-000191",
-   "CRWD",
-   "2026-10-22",
-   "S",
-   "D",
-   1040
-  ],
-  [
-   "0001778564-26-000191",
-   "CRWD",
-   "2026-10-22",
-   "S",
-   "D",
-   2960
-  ],
-  [
-   "0001778564-26-000191",
-   "CRWD",
-   "2026-10-22",
-   "S",
-   "D",
-   3000
-  ],
-  [
-   "0001778564-26-000191",
-   "CRWD",
-   "2026-10-22",
-   "S",
-   "D",
-   760
-  ],
-  [
-   "0001778564-26-000191",
-   "CRWD",
-   "2026-10-22",
-   "S",
-   "D",
-   480
-  ],
-  [
-   "0001778564-26-000191",
-   "CRWD",
-   "2026-10-22",
-   "S",
-   "D",
-   397
-  ],
-  [
-   "0001778564-26-000191",
-   "CRWD",
-   "2026-10-22",
-   "S",
-   "D",
-   563
-  ],
-  [
-   "0001778564-26-000191",
-   "CRWD",
-   "2026-10-22",
-   "S",
-   "D",
-   280
-  ],
-  [
-   "0001778564-26-000191",
-   "CRWD",
-   "2026-10-22",
-   "S",
-   "D",
-   120
-  ],
-  [
-   "0001193125-26-430416",
-   "CURB",
-   "2026-10-23",
-   "G",
-   "D",
-   105000
-  ],
-  [
-   "0001193125-26-430416",
-   "CURB",
-   "2026-10-23",
-   "G",
-   "A",
-   105000
-  ],
-  [
-   "0001748691-26-000008",
-   "ELV",
-   "2026-10-22",
-   "S",
-   "D",
-   400
-  ],
-  [
-   "0001748691-26-000008",
-   "ELV",
-   "2026-10-22",
-   "S",
-   "D",
-   321
-  ],
-  [
-   "0001748691-26-000008",
-   "ELV",
-   "2026-10-22",
-   "S",
-   "D",
-   1660
-  ],
-  [
-   "0001748691-26-000008",
-   "ELV",
-   "2026-10-22",
-   "S",
-   "D",
-   560
-  ],
-  [
-   "0001748691-26-000008",
-   "ELV",
-   "2026-10-22",
-   "S",
-   "D",
-   240
-  ],
-  [
-   "0001748691-26-000008",
-   "ELV",
-   "2026-10-22",
-   "S",
-   "D",
-   1160
-  ],
-  [
-   "0001748691-26-000008",
-   "ELV",
-   "2026-10-22",
-   "S",
-   "D",
-   1720
-  ],
-  [
-   "0001748691-26-000008",
-   "ELV",
-   "2026-10-22",
-   "S",
-   "D",
-   2343
-  ],
-  [
-   "0001748691-26-000008",
-   "ELV",
-   "2026-10-22",
-   "S",
-   "D",
-   480
-  ],
-  [
-   "0001748691-26-000008",
-   "ELV",
-   "2026-10-22",
-   "S",
-   "D",
-   440
-  ],
-  [
-   "0001748691-26-000008",
-   "ELV",
-   "2026-10-22",
-   "S",
-   "D",
-   160
-  ],
-  [
-   "0001748691-26-000008",
-   "ELV",
-   "2026-10-22",
-   "S",
-   "D",
-   827
-  ],
-  [
-   "0001748691-26-000008",
-   "ELV",
-   "2026-10-22",
-   "S",
-   "D",
-   273
-  ],
-  [
-   "0001493152-26-048199",
-   "FIBK",
-   "2026-10-22",
-   "S",
-   "D",
-   5000
-  ],
-  [
-   "0000923120-26-000023",
-   "GBX",
-   "2026-10-22",
-   "F",
-   "D",
-   6217
-  ],
-  [
-   "0000923120-26-000024",
-   "GBX",
-   "2026-10-22",
-   "F",
-   "D",
-   350
-  ],
-  [
-   "0000923120-26-000025",
-   "GBX",
-   "2026-10-22",
-   "F",
-   "D",
-   615
-  ],
-  [
-   "0000923120-26-000026",
-   "GBX",
-   "2026-10-22",
-   "F",
-   "D",
-   1862
-  ],
-  [
-   "0000923120-26-000027",
-   "GBX",
-   "2026-10-22",
-   "F",
-   "D",
-   745
-  ],
-  [
-   "0000923120-26-000028",
-   "GBX",
-   "2026-10-22",
-   "F",
-   "D",
-   544
-  ],
-  [
-   "0000923120-26-000029",
-   "GBX",
-   "2026-10-22",
-   "M",
-   "D",
-   1026
-  ],
-  [
-   "0000923120-26-000029",
-   "GBX",
-   "2026-10-22",
-   "F",
-   "D",
-   584
-  ],
-  [
-   "0000923120-26-000030",
-   "GBX",
-   "2026-10-22",
-   "F",
-   "D",
-   2798
-  ],
-  [
-   "0001437749-26-033424",
-   "HSTM",
-   "2026-10-23",
-   "S",
-   "D",
-   12000
-  ],
-  [
-   "0001628280-26-067095",
-   "INTU",
-   "2026-10-22",
-   "M",
-   "A",
-   43
-  ],
-  [
-   "0001628280-26-067097",
-   "INTU",
-   "2026-10-22",
-   "M",
-   "A",
-   52
-  ],
-  [
-   "0000885639-26-000186",
-   "KSS",
-   "2026-10-22",
-   "S",
-   "D",
-   22940
-  ],
-  [
-   "0001003078-26-000112",
-   "MSM",
-   "2026-10-23",
-   "P",
-   "A",
-   370
-  ],
-  [
-   "0001003078-26-000112",
-   "MSM",
-   "2026-10-23",
-   "P",
-   "A",
-   63
-  ],
-  [
-   "0001108524-26-000227",
-   "CRM",
-   "2026-10-22",
-   "M",
-   "A",
-   1785
-  ],
-  [
-   "0001108524-26-000227",
-   "CRM",
-   "2026-10-22",
-   "F",
-   "D",
-   886
-  ],
-  [
-   "0001177394-26-000138",
-   "SNX",
-   "2026-10-22",
-   "S",
-   "D",
-   2450
-  ],
-  [
-   "0001177394-26-000138",
-   "SNX",
-   "2026-10-22",
-   "S",
-   "D",
-   1243
-  ],
-  [
-   "0001177394-26-000138",
-   "SNX",
-   "2026-10-22",
-   "S",
-   "D",
-   82
-  ],
-  [
-   "0000086312-26-000186",
-   "TRV",
-   "2026-10-22",
-   "M",
-   "A",
-   9016
-  ],
-  [
-   "0000086312-26-000186",
-   "TRV",
-   "2026-10-22",
-   "S",
-   "D",
-   9016
-  ],
-  [
-   "0000086312-26-000187",
-   "TRV",
-   "2026-10-22",
-   "M",
-   "A",
-   5000
-  ],
-  [
-   "0000086312-26-000187",
-   "TRV",
-   "2026-10-22",
-   "S",
-   "D",
-   5000
-  ],
-  [
-   "0000086312-26-000189",
-   "TRV",
-   "2026-10-22",
-   "M",
-   "A",
-   34771
-  ],
-  [
-   "0000086312-26-000189",
-   "TRV",
-   "2026-10-22",
-   "S",
-   "D",
-   32671
-  ],
-  [
-   "0000086312-26-000189",
-   "TRV",
-   "2026-10-22",
-   "S",
-   "D",
-   2100
-  ],
-  [
-   "0001106578-26-000170",
-   "UTHR",
-   "2026-10-22",
-   "M",
-   "A",
-   9500
-  ],
-  [
-   "0001106578-26-000170",
-   "UTHR",
-   "2026-10-22",
-   "S",
-   "D",
-   74
-  ],
-  [
-   "0001106578-26-000170",
-   "UTHR",
-   "2026-10-22",
-   "S",
-   "D",
-   110
-  ],
-  [
-   "0001106578-26-000170",
-   "UTHR",
-   "2026-10-22",
-   "S",
-   "D",
-   160
-  ],
-  [
-   "0001106578-26-000170",
-   "UTHR",
-   "2026-10-22",
-   "S",
-   "D",
-   160
-  ],
-  [
-   "0001106578-26-000170",
-   "UTHR",
-   "2026-10-22",
-   "S",
-   "D",
-   160
-  ],
-  [
-   "0001106578-26-000170",
-   "UTHR",
-   "2026-10-22",
-   "S",
-   "D",
-   40
-  ],
-  [
-   "0001106578-26-000170",
-   "UTHR",
-   "2026-10-22",
-   "S",
-   "D",
-   130
-  ],
-  [
-   "0001106578-26-000170",
-   "UTHR",
-   "2026-10-22",
-   "S",
-   "D",
-   190
-  ],
-  [
-   "0001106578-26-000170",
-   "UTHR",
-   "2026-10-22",
-   "S",
-   "D",
-   280
-  ],
-  [
-   "0001106578-26-000170",
-   "UTHR",
-   "2026-10-22",
-   "S",
-   "D",
-   160
-  ],
-  [
-   "0001106578-26-000170",
-   "UTHR",
-   "2026-10-22",
-   "S",
-   "D",
-   160
-  ],
-  [
-   "0001106578-26-000170",
-   "UTHR",
-   "2026-10-22",
-   "S",
-   "D",
-   360
-  ],
-  [
-   "0001106578-26-000170",
-   "UTHR",
-   "2026-10-22",
-   "S",
-   "D",
-   400
-  ],
-  [
-   "0001106578-26-000170",
-   "UTHR",
-   "2026-10-22",
-   "S",
-   "D",
-   760
-  ],
-  [
-   "0001106578-26-000170",
-   "UTHR",
-   "2026-10-22",
-   "S",
-   "D",
-   1200
-  ],
-  [
-   "0001106578-26-000170",
-   "UTHR",
-   "2026-10-22",
-   "S",
-   "D",
-   1756
-  ],
-  [
-   "0001106578-26-000170",
-   "UTHR",
-   "2026-10-22",
-   "S",
-   "D",
-   1280
-  ],
-  [
-   "0001106578-26-000170",
-   "UTHR",
-   "2026-10-22",
-   "S",
-   "D",
-   937
-  ],
-  [
-   "0001106578-26-000170",
-   "UTHR",
-   "2026-10-22",
-   "S",
-   "D",
-   783
-  ],
-  [
-   "0001106578-26-000170",
-   "UTHR",
-   "2026-10-22",
-   "S",
-   "D",
-   240
-  ],
-  [
-   "0001106578-26-000170",
-   "UTHR",
-   "2026-10-22",
-   "S",
-   "D",
-   160
-  ],
-  [
-   "0001834046-26-000012",
-   "VLTO",
-   "2026-10-23",
-   "M",
-   "A",
-   7098
-  ],
-  [
-   "0001834046-26-000012",
-   "VLTO",
-   "2026-10-23",
-   "S",
-   "D",
-   7098
-  ],
-  [
-   "0001267655-26-000019",
-   "WTFC",
-   "2026-10-22",
-   "S",
-   "D",
-   7136
-  ],
-  [
-   "0001761880-26-000007",
-   "WINA",
-   "2026-10-22",
-   "M",
-   "A",
-   2500
-  ],
-  [
-   "0001761880-26-000007",
-   "WINA",
-   "2026-10-22",
-   "S",
-   "D",
-   421
-  ],
-  [
-   "0001761880-26-000007",
-   "WINA",
-   "2026-10-22",
-   "S",
-   "D",
-   209
-  ],
-  [
-   "0001761880-26-000007",
-   "WINA",
-   "2026-10-22",
-   "S",
-   "D",
-   1245
-  ],
-  [
-   "0001455134-26-000023",
-   "ACN",
-   "2026-10-22",
-   "S",
-   "D",
-   811
-  ],
-  [
-   "0002030833-26-000004",
-   "ACN",
-   "2026-10-22",
-   "S",
-   "D",
-   4742
-  ],
-  [
-   "0002030833-26-000004",
-   "ACN",
-   "2026-10-22",
-   "S",
-   "D",
-   1102
-  ],
-  [
-   "0002128771-26-000004",
-   "BKE",
-   "2026-10-22",
-   "S",
-   "D",
-   2500
-  ],
-  [
-   "0001212813-26-000005",
-   "CME",
-   "2026-10-22",
-   "S",
-   "D",
-   400
-  ],
-  [
-   "0001855880-26-000022",
-   "PENG",
-   "2026-10-22",
-   "S",
-   "D",
-   738
-  ],
   [
    "0001899977-26-000010",
    "ACAD",
@@ -6128,54 +4602,6 @@
    "S",
    "D",
    3321
-  ],
-  [
-   "0001193485-26-000006",
-   "AYI",
-   "2026-10-28",
-   "S",
-   "D",
-   707
-  ],
-  [
-   "0001193485-26-000006",
-   "AYI",
-   "2026-10-28",
-   "S",
-   "D",
-   5286
-  ],
-  [
-   "0001193485-26-000006",
-   "AYI",
-   "2026-10-28",
-   "S",
-   "D",
-   6544
-  ],
-  [
-   "0001193485-26-000006",
-   "AYI",
-   "2026-10-28",
-   "S",
-   "D",
-   7295
-  ],
-  [
-   "0001193485-26-000006",
-   "AYI",
-   "2026-10-28",
-   "S",
-   "D",
-   1948
-  ],
-  [
-   "0001193485-26-000006",
-   "AYI",
-   "2026-10-28",
-   "S",
-   "D",
-   280
   ],
   [
    "0001193485-26-000006",
@@ -6268,14 +4694,6 @@
   [
    "0001053507-26-000159",
    "AMT",
-   "2026-10-28",
-   "S",
-   "D",
-   626
-  ],
-  [
-   "0001053507-26-000159",
-   "AMT",
    "2026-10-29",
    "S",
    "D",
@@ -6304,22 +4722,6 @@
    "G",
    "D",
    6026
-  ],
-  [
-   "0001614143-26-000006",
-   "BFH",
-   "2026-10-28",
-   "P",
-   "A",
-   3000
-  ],
-  [
-   "0001614143-26-000006",
-   "BFH",
-   "2026-10-28",
-   "P",
-   "A",
-   2000
   ],
   [
    "0001193125-26-441698",
@@ -6360,22 +4762,6 @@
    "G",
    "A",
    2000
-  ],
-  [
-   "0002115826-26-000010",
-   "BAH",
-   "2026-10-28",
-   "S",
-   "D",
-   1500
-  ],
-  [
-   "0002132897-26-000008",
-   "BAH",
-   "2026-10-28",
-   "S",
-   "D",
-   2105
   ],
   [
    "0001193532-26-000012",
@@ -6474,108 +4860,12 @@
    2253
   ],
   [
-   "0000815097-26-000109",
-   "CCL",
-   "2026-10-28",
-   "S",
-   "D",
-   25000
-  ],
-  [
-   "0001193125-26-441956",
-   "CRBG",
-   "2026-10-28",
-   "P",
-   "A",
-   245898
-  ],
-  [
    "0001683168-26-008205",
    "DAL",
    "2026-10-29",
    "S",
    "D",
    50000
-  ],
-  [
-   "0001561550-26-000326",
-   "DDOG",
-   "2026-10-28",
-   "C",
-   "A",
-   43224
-  ],
-  [
-   "0001561550-26-000326",
-   "DDOG",
-   "2026-10-28",
-   "S",
-   "D",
-   5670
-  ],
-  [
-   "0001561550-26-000326",
-   "DDOG",
-   "2026-10-28",
-   "S",
-   "D",
-   11430
-  ],
-  [
-   "0001561550-26-000326",
-   "DDOG",
-   "2026-10-28",
-   "S",
-   "D",
-   10324
-  ],
-  [
-   "0001561550-26-000326",
-   "DDOG",
-   "2026-10-28",
-   "S",
-   "D",
-   3480
-  ],
-  [
-   "0001561550-26-000326",
-   "DDOG",
-   "2026-10-28",
-   "S",
-   "D",
-   2874
-  ],
-  [
-   "0001561550-26-000326",
-   "DDOG",
-   "2026-10-28",
-   "S",
-   "D",
-   3529
-  ],
-  [
-   "0001561550-26-000326",
-   "DDOG",
-   "2026-10-28",
-   "S",
-   "D",
-   2717
-  ],
-  [
-   "0001561550-26-000326",
-   "DDOG",
-   "2026-10-28",
-   "S",
-   "D",
-   2700
-  ],
-  [
-   "0001561550-26-000326",
-   "DDOG",
-   "2026-10-28",
-   "S",
-   "D",
-   500
   ],
   [
    "0001866581-26-000164",
@@ -6640,22 +4930,6 @@
    "S",
    "D",
    20008
-  ],
-  [
-   "0001045957-26-000012",
-   "ELS",
-   "2026-10-28",
-   "G",
-   "D",
-   772
-  ],
-  [
-   "0001045957-26-000012",
-   "ELS",
-   "2026-10-28",
-   "G",
-   "A",
-   772
   ],
   [
    "0001048911-26-000133",
@@ -6890,126 +5164,6 @@
    1230
   ],
   [
-   "0001628280-26-068397",
-   "IDCC",
-   "2026-10-28",
-   "A",
-   "A",
-   46.6606
-  ],
-  [
-   "0001628280-26-068399",
-   "IDCC",
-   "2026-10-28",
-   "A",
-   "A",
-   2.1255
-  ],
-  [
-   "0001628280-26-068401",
-   "IDCC",
-   "2026-10-28",
-   "A",
-   "A",
-   31.3691
-  ],
-  [
-   "0001628280-26-068403",
-   "IDCC",
-   "2026-10-28",
-   "A",
-   "A",
-   34.0806
-  ],
-  [
-   "0001628280-26-068405",
-   "IDCC",
-   "2026-10-28",
-   "A",
-   "A",
-   18.9183
-  ],
-  [
-   "0001628280-26-068407",
-   "IDCC",
-   "2026-10-28",
-   "A",
-   "A",
-   68.1359
-  ],
-  [
-   "0001628280-26-068409",
-   "IDCC",
-   "2026-10-28",
-   "A",
-   "A",
-   23.2417
-  ],
-  [
-   "0001628280-26-068412",
-   "IDCC",
-   "2026-10-28",
-   "A",
-   "A",
-   7.5511
-  ],
-  [
-   "0001628280-26-068416",
-   "IDCC",
-   "2026-10-28",
-   "A",
-   "A",
-   2.1255
-  ],
-  [
-   "0001628280-26-068418",
-   "IDCC",
-   "2026-10-28",
-   "A",
-   "A",
-   49.179
-  ],
-  [
-   "0001628280-26-068420",
-   "IDCC",
-   "2026-10-28",
-   "A",
-   "A",
-   2.1255
-  ],
-  [
-   "0001628280-26-068424",
-   "IDCC",
-   "2026-10-28",
-   "A",
-   "A",
-   2.1255
-  ],
-  [
-   "0001214659-26-013568",
-   "JEF",
-   "2026-10-28",
-   "G",
-   "D",
-   331685
-  ],
-  [
-   "0001214659-26-013568",
-   "JEF",
-   "2026-10-28",
-   "G",
-   "D",
-   85584
-  ],
-  [
-   "0001214659-26-013568",
-   "JEF",
-   "2026-10-28",
-   "G",
-   "A",
-   417269
-  ],
-  [
    "0002055015-26-000019",
    "LFUS",
    "2026-10-29",
@@ -7064,54 +5218,6 @@
    "S",
    "D",
    16194
-  ],
-  [
-   "0000904454-26-000568",
-   "MTSI",
-   "2026-10-28",
-   "F",
-   "D",
-   1637
-  ],
-  [
-   "0000904454-26-000570",
-   "MTSI",
-   "2026-10-28",
-   "F",
-   "D",
-   409
-  ],
-  [
-   "0000904454-26-000572",
-   "MTSI",
-   "2026-10-28",
-   "F",
-   "D",
-   279
-  ],
-  [
-   "0000904454-26-000574",
-   "MTSI",
-   "2026-10-28",
-   "F",
-   "D",
-   229
-  ],
-  [
-   "0000904454-26-000576",
-   "MTSI",
-   "2026-10-28",
-   "F",
-   "D",
-   241
-  ],
-  [
-   "0000902664-26-004313",
-   "MRCY",
-   "2026-10-28",
-   "A",
-   "A",
-   2348
   ],
   [
    "0000711377-26-000035",
@@ -7186,132 +5292,12 @@
    5190
   ],
   [
-   "0001341767-26-000008",
-   "NXPI",
-   "2026-10-28",
-   "M",
-   "A",
-   1549
-  ],
-  [
-   "0001341767-26-000008",
-   "NXPI",
-   "2026-10-28",
-   "F",
-   "D",
-   556
-  ],
-  [
-   "0001812730-26-000008",
-   "NXPI",
-   "2026-10-28",
-   "M",
-   "A",
-   1549
-  ],
-  [
-   "0001812730-26-000008",
-   "NXPI",
-   "2026-10-28",
-   "F",
-   "D",
-   599
-  ],
-  [
-   "0001888543-26-000002",
-   "NXPI",
-   "2026-10-28",
-   "M",
-   "A",
-   1737
-  ],
-  [
-   "0001888543-26-000002",
-   "NXPI",
-   "2026-10-28",
-   "F",
-   "D",
-   423
-  ],
-  [
-   "0002054266-26-000008",
-   "NXPI",
-   "2026-10-28",
-   "M",
-   "A",
-   1080
-  ],
-  [
-   "0002054266-26-000008",
-   "NXPI",
-   "2026-10-28",
-   "F",
-   "D",
-   550
-  ],
-  [
-   "0002066642-26-000004",
-   "NXPI",
-   "2026-10-28",
-   "M",
-   "A",
-   4930
-  ],
-  [
-   "0002066642-26-000004",
-   "NXPI",
-   "2026-10-28",
-   "F",
-   "D",
-   2392
-  ],
-  [
-   "0002141713-26-000007",
-   "NXPI",
-   "2026-10-28",
-   "M",
-   "A",
-   626
-  ],
-  [
-   "0002141713-26-000007",
-   "NXPI",
-   "2026-10-28",
-   "F",
-   "D",
-   323
-  ],
-  [
-   "0001697362-26-000021",
-   "NTRA",
-   "2026-10-28",
-   "S",
-   "D",
-   313
-  ],
-  [
-   "0001697362-26-000021",
-   "NTRA",
-   "2026-10-28",
-   "S",
-   "D",
-   865
-  ],
-  [
    "0001697362-26-000021",
    "NTRA",
    "2026-10-30",
    "S",
    "D",
    1906
-  ],
-  [
-   "0002093300-26-000004",
-   "NWBI",
-   "2026-10-28",
-   "F",
-   "D",
-   1708
   ],
   [
    "0001188266-26-000006",
@@ -7328,110 +5314,6 @@
    "F",
    "D",
    1968
-  ],
-  [
-   "0001855325-26-000035",
-   "PEGA",
-   "2026-10-28",
-   "S",
-   "D",
-   7084
-  ],
-  [
-   "0001823923-26-000015",
-   "PLTR",
-   "2026-10-28",
-   "A",
-   "A",
-   211208
-  ],
-  [
-   "0001823940-26-000012",
-   "PLTR",
-   "2026-10-28",
-   "A",
-   "A",
-   211208
-  ],
-  [
-   "0001824159-26-000015",
-   "PLTR",
-   "2026-10-28",
-   "A",
-   "A",
-   564830
-  ],
-  [
-   "0000076334-26-000145",
-   "PH",
-   "2026-10-28",
-   "A",
-   "A",
-   205
-  ],
-  [
-   "0000076334-26-000147",
-   "PH",
-   "2026-10-28",
-   "A",
-   "A",
-   205
-  ],
-  [
-   "0000076334-26-000148",
-   "PH",
-   "2026-10-28",
-   "A",
-   "A",
-   205
-  ],
-  [
-   "0000076334-26-000150",
-   "PH",
-   "2026-10-28",
-   "A",
-   "A",
-   205
-  ],
-  [
-   "0000076334-26-000152",
-   "PH",
-   "2026-10-28",
-   "A",
-   "A",
-   205
-  ],
-  [
-   "0000076334-26-000154",
-   "PH",
-   "2026-10-28",
-   "A",
-   "A",
-   205
-  ],
-  [
-   "0000076334-26-000156",
-   "PH",
-   "2026-10-28",
-   "A",
-   "A",
-   205
-  ],
-  [
-   "0000076334-26-000158",
-   "PH",
-   "2026-10-28",
-   "A",
-   "A",
-   205
-  ],
-  [
-   "0002006416-26-000021",
-   "PYPL",
-   "2026-10-28",
-   "S",
-   "D",
-   732
   ],
   [
    "0002083595-26-000012",
@@ -7458,52 +5340,12 @@
    400
   ],
   [
-   "0001697820-26-000009",
-   "RCL",
-   "2026-10-28",
-   "S",
-   "D",
-   1000
-  ],
-  [
    "0001890925-26-000027",
    "RIVN",
    "2026-10-30",
    "D",
    "D",
    730292
-  ],
-  [
-   "0001635088-26-000120",
-   "ROIV",
-   "2026-10-28",
-   "S",
-   "D",
-   200000
-  ],
-  [
-   "0001785595-26-000018",
-   "SMG",
-   "2026-10-28",
-   "A",
-   "A",
-   23872
-  ],
-  [
-   "0001830165-26-000042",
-   "SMG",
-   "2026-10-28",
-   "A",
-   "A",
-   2163
-  ],
-  [
-   "0001956982-26-000007",
-   "SMG",
-   "2026-10-28",
-   "A",
-   "A",
-   9947
   ],
   [
    "0000087347-26-000130",
@@ -7586,52 +5428,12 @@
    6065
   ],
   [
-   "0000097745-26-000182",
-   "TMO",
-   "2026-10-28",
-   "S",
-   "D",
-   2831
-  ],
-  [
-   "0000097745-26-000183",
-   "TMO",
-   "2026-10-28",
-   "G",
-   "D",
-   3490
-  ],
-  [
-   "0001371285-26-000207",
-   "TRUP",
-   "2026-10-28",
-   "S",
-   "D",
-   431
-  ],
-  [
-   "0001193125-26-441691",
-   "TMDX",
-   "2026-10-28",
-   "A",
-   "A",
-   22969
-  ],
-  [
    "0000101382-26-000186",
    "UMBF",
    "2026-10-30",
    "S",
    "D",
    370
-  ],
-  [
-   "0001225208-26-008572",
-   "UPS",
-   "2026-10-28",
-   "S",
-   "D",
-   8317.9409
   ],
   [
    "0001106578-26-000175",
@@ -7714,30 +5516,6 @@
    40
   ],
   [
-   "0001292814-26-005078",
-   "VALE",
-   "2026-10-22",
-   "P",
-   "A",
-   240
-  ],
-  [
-   "0001292814-26-005078",
-   "VALE",
-   "2026-10-26",
-   "P",
-   "A",
-   7
-  ],
-  [
-   "0001104659-26-120643",
-   "WRLD",
-   "2026-10-28",
-   "S",
-   "D",
-   88324
-  ],
-  [
    "0001255007-26-000002",
    "WRLD",
    "2026-10-29",
@@ -7768,486 +5546,6 @@
    "S",
    "D",
    4341
-  ],
-  [
-   "0001140361-26-041201",
-   "AAPL",
-   "2026-10-27",
-   "S",
-   "D",
-   2399
-  ],
-  [
-   "0001628280-26-068056",
-   "BBT",
-   "2026-10-28",
-   "P",
-   "A",
-   3200
-  ],
-  [
-   "0001238032-26-000010",
-   "COF",
-   "2026-10-27",
-   "M",
-   "A",
-   40743
-  ],
-  [
-   "0001238032-26-000010",
-   "COF",
-   "2026-10-27",
-   "S",
-   "D",
-   46845
-  ],
-  [
-   "0001238032-26-000010",
-   "COF",
-   "2026-10-27",
-   "S",
-   "D",
-   37025
-  ],
-  [
-   "0001238032-26-000010",
-   "COF",
-   "2026-10-27",
-   "S",
-   "D",
-   6873
-  ],
-  [
-   "0000950103-26-016443",
-   "CTAS",
-   "2026-10-28",
-   "A",
-   "A",
-   459
-  ],
-  [
-   "0000950103-26-016445",
-   "CTAS",
-   "2026-10-28",
-   "A",
-   "A",
-   459
-  ],
-  [
-   "0000950103-26-016446",
-   "CTAS",
-   "2026-10-28",
-   "A",
-   "A",
-   459
-  ],
-  [
-   "0000950103-26-016447",
-   "CTAS",
-   "2026-10-28",
-   "A",
-   "A",
-   459
-  ],
-  [
-   "0000950103-26-016448",
-   "CTAS",
-   "2026-10-28",
-   "A",
-   "A",
-   459
-  ],
-  [
-   "0000950103-26-016449",
-   "CTAS",
-   "2026-10-28",
-   "A",
-   "A",
-   459
-  ],
-  [
-   "0001437749-26-033961",
-   "CCK",
-   "2026-10-28",
-   "A",
-   "A",
-   353
-  ],
-  [
-   "0001437749-26-033967",
-   "CCK",
-   "2026-10-28",
-   "A",
-   "A",
-   353
-  ],
-  [
-   "0001437749-26-033977",
-   "CCK",
-   "2026-10-28",
-   "A",
-   "A",
-   353
-  ],
-  [
-   "0001437749-26-033984",
-   "CCK",
-   "2026-10-28",
-   "A",
-   "A",
-   353
-  ],
-  [
-   "0001437749-26-033991",
-   "CCK",
-   "2026-10-28",
-   "A",
-   "A",
-   353
-  ],
-  [
-   "0001437749-26-033993",
-   "CCK",
-   "2026-10-28",
-   "A",
-   "A",
-   353
-  ],
-  [
-   "0001437749-26-033996",
-   "CCK",
-   "2026-10-28",
-   "A",
-   "A",
-   353
-  ],
-  [
-   "0002007678-26-000002",
-   "CNXC",
-   "2026-10-27",
-   "F",
-   "D",
-   1403
-  ],
-  [
-   "0001193125-26-437931",
-   "CRBG",
-   "2026-10-27",
-   "P",
-   "A",
-   178129
-  ],
-  [
-   "0001778564-26-000195",
-   "CRWD",
-   "2026-10-27",
-   "S",
-   "D",
-   156
-  ],
-  [
-   "0001778564-26-000195",
-   "CRWD",
-   "2026-10-27",
-   "S",
-   "D",
-   170
-  ],
-  [
-   "0001778564-26-000195",
-   "CRWD",
-   "2026-10-27",
-   "S",
-   "D",
-   760
-  ],
-  [
-   "0001778564-26-000195",
-   "CRWD",
-   "2026-10-27",
-   "S",
-   "D",
-   960
-  ],
-  [
-   "0001778564-26-000195",
-   "CRWD",
-   "2026-10-27",
-   "S",
-   "D",
-   1326
-  ],
-  [
-   "0001778564-26-000195",
-   "CRWD",
-   "2026-10-27",
-   "S",
-   "D",
-   1304
-  ],
-  [
-   "0001778564-26-000195",
-   "CRWD",
-   "2026-10-27",
-   "S",
-   "D",
-   4224
-  ],
-  [
-   "0001778564-26-000195",
-   "CRWD",
-   "2026-10-27",
-   "S",
-   "D",
-   937
-  ],
-  [
-   "0001778564-26-000195",
-   "CRWD",
-   "2026-10-27",
-   "S",
-   "D",
-   163
-  ],
-  [
-   "0001778564-26-000195",
-   "CRWD",
-   "2026-10-28",
-   "S",
-   "D",
-   945
-  ],
-  [
-   "0001778564-26-000195",
-   "CRWD",
-   "2026-10-28",
-   "S",
-   "D",
-   3525
-  ],
-  [
-   "0001778564-26-000195",
-   "CRWD",
-   "2026-10-28",
-   "S",
-   "D",
-   1467
-  ],
-  [
-   "0001778564-26-000195",
-   "CRWD",
-   "2026-10-28",
-   "S",
-   "D",
-   965
-  ],
-  [
-   "0001778564-26-000195",
-   "CRWD",
-   "2026-10-28",
-   "S",
-   "D",
-   1523
-  ],
-  [
-   "0001778564-26-000195",
-   "CRWD",
-   "2026-10-28",
-   "S",
-   "D",
-   1036
-  ],
-  [
-   "0001778564-26-000195",
-   "CRWD",
-   "2026-10-28",
-   "S",
-   "D",
-   405
-  ],
-  [
-   "0001778564-26-000195",
-   "CRWD",
-   "2026-10-28",
-   "S",
-   "D",
-   134
-  ],
-  [
-   "0000313616-26-000204",
-   "DHR",
-   "2026-10-28",
-   "S",
-   "D",
-   14151
-  ],
-  [
-   "0000313616-26-000204",
-   "DHR",
-   "2026-10-28",
-   "M",
-   "A",
-   15603
-  ],
-  [
-   "0000313616-26-000204",
-   "DHR",
-   "2026-10-28",
-   "S",
-   "D",
-   15603
-  ],
-  [
-   "0000313616-26-000205",
-   "DHR",
-   "2026-10-28",
-   "M",
-   "A",
-   4345
-  ],
-  [
-   "0000313616-26-000205",
-   "DHR",
-   "2026-10-28",
-   "S",
-   "D",
-   4345
-  ],
-  [
-   "0000313616-26-000205",
-   "DHR",
-   "2026-10-28",
-   "M",
-   "A",
-   3253
-  ],
-  [
-   "0000313616-26-000205",
-   "DHR",
-   "2026-10-28",
-   "S",
-   "D",
-   3253
-  ],
-  [
-   "0000944269-26-000006",
-   "DKS",
-   "2026-10-27",
-   "G",
-   "D",
-   2000
-  ],
-  [
-   "0000935703-26-000122",
-   "DLTR",
-   "2026-10-27",
-   "F",
-   "D",
-   620
-  ],
-  [
-   "0000935703-26-000122",
-   "DLTR",
-   "2026-10-27",
-   "A",
-   "A",
-   147
-  ],
-  [
-   "0000935703-26-000124",
-   "DLTR",
-   "2026-10-27",
-   "F",
-   "D",
-   1508
-  ],
-  [
-   "0000935703-26-000124",
-   "DLTR",
-   "2026-10-27",
-   "A",
-   "A",
-   1033
-  ],
-  [
-   "0000899140-26-001161",
-   "DCOM",
-   "2026-10-27",
-   "S",
-   "D",
-   12926
-  ],
-  [
-   "0000899140-26-001161",
-   "DCOM",
-   "2026-10-27",
-   "S",
-   "D",
-   496
-  ],
-  [
-   "0000899140-26-001161",
-   "DCOM",
-   "2026-10-27",
-   "S",
-   "D",
-   2841
-  ],
-  [
-   "0000899140-26-001161",
-   "DCOM",
-   "2026-10-27",
-   "S",
-   "D",
-   133
-  ],
-  [
-   "0000899140-26-001161",
-   "DCOM",
-   "2026-10-27",
-   "S",
-   "D",
-   7142
-  ],
-  [
-   "0000899140-26-001161",
-   "DCOM",
-   "2026-10-28",
-   "S",
-   "D",
-   2834
-  ],
-  [
-   "0000899140-26-001161",
-   "DCOM",
-   "2026-10-28",
-   "S",
-   "D",
-   109
-  ],
-  [
-   "0000899140-26-001161",
-   "DCOM",
-   "2026-10-28",
-   "S",
-   "D",
-   623
-  ],
-  [
-   "0000899140-26-001161",
-   "DCOM",
-   "2026-10-28",
-   "S",
-   "D",
-   29
-  ],
-  [
-   "0000899140-26-001161",
-   "DCOM",
-   "2026-10-28",
-   "S",
-   "D",
-   1565
   ],
   [
    "0000899140-26-001161",
@@ -8290,86 +5588,6 @@
    799
   ],
   [
-   "0001193125-26-438273",
-   "ENVA",
-   "2026-10-27",
-   "M",
-   "A",
-   13200
-  ],
-  [
-   "0001193125-26-438273",
-   "ENVA",
-   "2026-10-27",
-   "S",
-   "D",
-   13200
-  ],
-  [
-   "0001193125-26-438273",
-   "ENVA",
-   "2026-10-28",
-   "M",
-   "A",
-   9957
-  ],
-  [
-   "0001193125-26-438273",
-   "ENVA",
-   "2026-10-28",
-   "S",
-   "D",
-   9957
-  ],
-  [
-   "0001193125-26-438274",
-   "ENVA",
-   "2026-10-27",
-   "S",
-   "D",
-   27977
-  ],
-  [
-   "0001193125-26-438275",
-   "ENVA",
-   "2026-10-27",
-   "M",
-   "A",
-   7391
-  ],
-  [
-   "0001193125-26-438275",
-   "ENVA",
-   "2026-10-27",
-   "S",
-   "D",
-   7391
-  ],
-  [
-   "0001193125-26-438275",
-   "ENVA",
-   "2026-10-27",
-   "M",
-   "A",
-   3758
-  ],
-  [
-   "0001193125-26-438275",
-   "ENVA",
-   "2026-10-27",
-   "S",
-   "D",
-   3758
-  ],
-  [
-   "0001193125-26-438275",
-   "ENVA",
-   "2026-10-27",
-   "S",
-   "D",
-   4156
-  ],
-  [
    "0001628280-26-068258",
    "FLS",
    "2026-10-29",
@@ -8384,46 +5602,6 @@
    "F",
    "D",
    1794
-  ],
-  [
-   "0001910388-26-000015",
-   "GS",
-   "2026-10-27",
-   "S",
-   "D",
-   40
-  ],
-  [
-   "0001910388-26-000015",
-   "GS",
-   "2026-10-27",
-   "S",
-   "D",
-   52
-  ],
-  [
-   "0001910388-26-000015",
-   "GS",
-   "2026-10-27",
-   "S",
-   "D",
-   58
-  ],
-  [
-   "0001910388-26-000015",
-   "GS",
-   "2026-10-28",
-   "S",
-   "D",
-   100
-  ],
-  [
-   "0000923120-26-000033",
-   "GBX",
-   "2026-10-27",
-   "A",
-   "A",
-   662
   ],
   [
    "0001031203-26-000145",
@@ -8570,78 +5748,6 @@
    10000
   ],
   [
-   "0001837817-26-000021",
-   "HIMS",
-   "2026-10-28",
-   "S",
-   "D",
-   3462
-  ],
-  [
-   "0001381197-26-000156",
-   "IBKR",
-   "2026-10-28",
-   "S",
-   "D",
-   25000
-  ],
-  [
-   "0001049521-26-000086",
-   "MRCY",
-   "2026-10-28",
-   "A",
-   "A",
-   2348
-  ],
-  [
-   "0001049521-26-000087",
-   "MRCY",
-   "2026-10-28",
-   "A",
-   "A",
-   2348
-  ],
-  [
-   "0001049521-26-000088",
-   "MRCY",
-   "2026-10-28",
-   "A",
-   "A",
-   2348
-  ],
-  [
-   "0001049521-26-000089",
-   "MRCY",
-   "2026-10-28",
-   "A",
-   "A",
-   2348
-  ],
-  [
-   "0001049521-26-000090",
-   "MRCY",
-   "2026-10-28",
-   "A",
-   "A",
-   2348
-  ],
-  [
-   "0001049521-26-000091",
-   "MRCY",
-   "2026-10-28",
-   "A",
-   "A",
-   2348
-  ],
-  [
-   "0001049521-26-000092",
-   "MRCY",
-   "2026-10-28",
-   "A",
-   "A",
-   2348
-  ],
-  [
    "0001225208-26-008557",
    "MATX",
    "2026-10-29",
@@ -8682,334 +5788,6 @@
    3550
   ],
   [
-   "0001583109-26-000004",
-   "NFLX",
-   "2026-10-28",
-   "G",
-   "D",
-   1519
-  ],
-  [
-   "0001646382-26-000026",
-   "NTRA",
-   "2026-10-27",
-   "S",
-   "D",
-   1718
-  ],
-  [
-   "0001646649-26-000040",
-   "NTRA",
-   "2026-10-27",
-   "S",
-   "D",
-   291
-  ],
-  [
-   "0001646649-26-000040",
-   "NTRA",
-   "2026-10-28",
-   "S",
-   "D",
-   187
-  ],
-  [
-   "0001697362-26-000020",
-   "NTRA",
-   "2026-10-27",
-   "S",
-   "D",
-   781
-  ],
-  [
-   "0001697362-26-000020",
-   "NTRA",
-   "2026-10-28",
-   "S",
-   "D",
-   1198
-  ],
-  [
-   "0001711968-26-000027",
-   "NTRA",
-   "2026-10-27",
-   "S",
-   "D",
-   2264
-  ],
-  [
-   "0001711968-26-000027",
-   "NTRA",
-   "2026-10-28",
-   "S",
-   "D",
-   3430
-  ],
-  [
-   "0001857843-26-000030",
-   "NTRA",
-   "2026-10-27",
-   "S",
-   "D",
-   884
-  ],
-  [
-   "0001857843-26-000030",
-   "NTRA",
-   "2026-10-28",
-   "S",
-   "D",
-   968
-  ],
-  [
-   "0002010019-26-000035",
-   "NTRA",
-   "2026-10-27",
-   "S",
-   "D",
-   1010
-  ],
-  [
-   "0002010019-26-000035",
-   "NTRA",
-   "2026-10-28",
-   "S",
-   "D",
-   1162
-  ],
-  [
-   "0002010135-26-000025",
-   "NTRA",
-   "2026-10-27",
-   "S",
-   "D",
-   781
-  ],
-  [
-   "0002010135-26-000025",
-   "NTRA",
-   "2026-10-28",
-   "S",
-   "D",
-   898
-  ],
-  [
-   "0001193125-26-437973",
-   "PBF",
-   "2026-10-27",
-   "F",
-   "D",
-   3370
-  ],
-  [
-   "0001193125-26-437982",
-   "PBF",
-   "2026-10-27",
-   "F",
-   "D",
-   398
-  ],
-  [
-   "0001193125-26-437982",
-   "PBF",
-   "2026-10-27",
-   "A",
-   "A",
-   2725
-  ],
-  [
-   "0001193125-26-437982",
-   "PBF",
-   "2026-10-28",
-   "F",
-   "D",
-   560
-  ],
-  [
-   "0001193125-26-437989",
-   "PBF",
-   "2026-10-27",
-   "F",
-   "D",
-   394
-  ],
-  [
-   "0001193125-26-437989",
-   "PBF",
-   "2026-10-27",
-   "A",
-   "A",
-   13581
-  ],
-  [
-   "0001193125-26-437989",
-   "PBF",
-   "2026-10-28",
-   "F",
-   "D",
-   3754
-  ],
-  [
-   "0001193125-26-437996",
-   "PBF",
-   "2026-10-27",
-   "A",
-   "A",
-   13907
-  ],
-  [
-   "0001193125-26-437996",
-   "PBF",
-   "2026-10-28",
-   "F",
-   "D",
-   2782
-  ],
-  [
-   "0001193125-26-438003",
-   "PBF",
-   "2026-10-27",
-   "F",
-   "D",
-   2973
-  ],
-  [
-   "0001193125-26-438003",
-   "PBF",
-   "2026-10-27",
-   "A",
-   "A",
-   13581
-  ],
-  [
-   "0001193125-26-438003",
-   "PBF",
-   "2026-10-28",
-   "F",
-   "D",
-   5234
-  ],
-  [
-   "0001193125-26-438010",
-   "PBF",
-   "2026-10-27",
-   "F",
-   "D",
-   2443
-  ],
-  [
-   "0001193125-26-438010",
-   "PBF",
-   "2026-10-27",
-   "A",
-   "A",
-   13581
-  ],
-  [
-   "0001193125-26-438010",
-   "PBF",
-   "2026-10-28",
-   "F",
-   "D",
-   4300
-  ],
-  [
-   "0001193125-26-438051",
-   "PBF",
-   "2026-10-27",
-   "F",
-   "D",
-   11593
-  ],
-  [
-   "0001193125-26-438051",
-   "PBF",
-   "2026-10-27",
-   "A",
-   "A",
-   46094
-  ],
-  [
-   "0001193125-26-438051",
-   "PBF",
-   "2026-10-28",
-   "F",
-   "D",
-   11999
-  ],
-  [
-   "0001193125-26-438080",
-   "PBF",
-   "2026-10-27",
-   "F",
-   "D",
-   3056
-  ],
-  [
-   "0001193125-26-438080",
-   "PBF",
-   "2026-10-27",
-   "A",
-   "A",
-   13581
-  ],
-  [
-   "0001193125-26-438080",
-   "PBF",
-   "2026-10-28",
-   "F",
-   "D",
-   5378
-  ],
-  [
-   "0001193125-26-438085",
-   "PBF",
-   "2026-10-27",
-   "F",
-   "D",
-   2941
-  ],
-  [
-   "0001193125-26-438085",
-   "PBF",
-   "2026-10-27",
-   "A",
-   "A",
-   13581
-  ],
-  [
-   "0001193125-26-438085",
-   "PBF",
-   "2026-10-28",
-   "F",
-   "D",
-   5176
-  ],
-  [
-   "0001597870-26-000029",
-   "PCTY",
-   "2026-10-28",
-   "S",
-   "D",
-   100
-  ],
-  [
-   "0001219004-26-000004",
-   "PNFP",
-   "2026-10-28",
-   "P",
-   "A",
-   10000
-  ],
-  [
-   "0000923738-26-000048",
-   "SCHW",
-   "2026-10-28",
-   "S",
-   "D",
-   66750
-  ],
-  [
    "0000923738-26-000048",
    "SCHW",
    "2026-10-29",
@@ -9026,174 +5804,6 @@
    10047
   ],
   [
-   "0001213900-26-113987",
-   "LRN",
-   "2026-10-27",
-   "P",
-   "A",
-   792
-  ],
-  [
-   "0001140361-26-041180",
-   "TALO",
-   "2026-10-27",
-   "S",
-   "D",
-   308586
-  ],
-  [
-   "0001140361-26-041180",
-   "TALO",
-   "2026-10-28",
-   "S",
-   "D",
-   1200000
-  ],
-  [
-   "0001438133-26-000136",
-   "TNDM",
-   "2026-10-27",
-   "M",
-   "A",
-   1700
-  ],
-  [
-   "0001438133-26-000136",
-   "TNDM",
-   "2026-10-27",
-   "S",
-   "D",
-   1700
-  ],
-  [
-   "0000097476-26-000172",
-   "TXN",
-   "2026-10-27",
-   "M",
-   "A",
-   6065
-  ],
-  [
-   "0000097476-26-000172",
-   "TXN",
-   "2026-10-27",
-   "S",
-   "D",
-   5588
-  ],
-  [
-   "0000097476-26-000172",
-   "TXN",
-   "2026-10-27",
-   "S",
-   "D",
-   477
-  ],
-  [
-   "0000097476-26-000174",
-   "TXN",
-   "2026-10-27",
-   "M",
-   "A",
-   4532
-  ],
-  [
-   "0000097476-26-000174",
-   "TXN",
-   "2026-10-27",
-   "S",
-   "D",
-   4532
-  ],
-  [
-   "0000097476-26-000176",
-   "TXN",
-   "2026-10-27",
-   "M",
-   "A",
-   4306
-  ],
-  [
-   "0000097476-26-000176",
-   "TXN",
-   "2026-10-27",
-   "S",
-   "D",
-   3956
-  ],
-  [
-   "0000097476-26-000176",
-   "TXN",
-   "2026-10-27",
-   "S",
-   "D",
-   350
-  ],
-  [
-   "0000086312-26-000194",
-   "TRV",
-   "2026-10-28",
-   "S",
-   "D",
-   2999.709
-  ],
-  [
-   "0000086312-26-000194",
-   "TRV",
-   "2026-10-28",
-   "G",
-   "D",
-   25
-  ],
-  [
-   "0001628280-26-068306",
-   "FTI",
-   "2026-10-26",
-   "A",
-   "A",
-   165984
-  ],
-  [
-   "0001628280-26-068306",
-   "FTI",
-   "2026-10-27",
-   "F",
-   "D",
-   65314
-  ],
-  [
-   "0001628280-26-068308",
-   "FTI",
-   "2026-10-26",
-   "A",
-   "A",
-   165984
-  ],
-  [
-   "0001628280-26-068308",
-   "FTI",
-   "2026-10-27",
-   "F",
-   "D",
-   65314
-  ],
-  [
-   "0001628280-26-068309",
-   "FTI",
-   "2026-10-26",
-   "A",
-   "A",
-   893760
-  ],
-  [
-   "0001628280-26-068309",
-   "FTI",
-   "2026-10-27",
-   "F",
-   "D",
-   351694
-  ],
-  [
    "0001608560-26-000016",
    "UCB",
    "2026-10-29",
@@ -9202,5276 +5812,12 @@
    395
   ],
   [
-   "0001106578-26-000174",
-   "UTHR",
-   "2026-10-28",
-   "M",
-   "A",
-   9500
-  ],
-  [
-   "0001106578-26-000174",
-   "UTHR",
-   "2026-10-28",
-   "S",
-   "D",
-   821
-  ],
-  [
-   "0001106578-26-000174",
-   "UTHR",
-   "2026-10-28",
-   "S",
-   "D",
-   2625
-  ],
-  [
-   "0001106578-26-000174",
-   "UTHR",
-   "2026-10-28",
-   "S",
-   "D",
-   1902
-  ],
-  [
-   "0001106578-26-000174",
-   "UTHR",
-   "2026-10-28",
-   "S",
-   "D",
-   3086
-  ],
-  [
-   "0001106578-26-000174",
-   "UTHR",
-   "2026-10-28",
-   "S",
-   "D",
-   986
-  ],
-  [
-   "0001106578-26-000174",
-   "UTHR",
-   "2026-10-28",
-   "S",
-   "D",
-   80
-  ],
-  [
-   "0001193125-26-437864",
-   "UPBD",
-   "2026-10-27",
-   "P",
-   "A",
-   547
-  ],
-  [
-   "0001193125-26-437864",
-   "UPBD",
-   "2026-10-27",
-   "P",
-   "A",
-   2217
-  ],
-  [
-   "0001584145-26-000011",
-   "VCYT",
-   "2026-10-28",
-   "F",
-   "D",
-   1306
-  ],
-  [
-   "0001999371-26-023803",
-   "VCTR",
-   "2026-10-28",
-   "D",
-   "D",
-   100000
-  ],
-  [
    "0001524472-26-000150",
    "XYL",
    "2026-10-29",
    "P",
    "A",
    11000
-  ],
-  [
-   "0000001750-26-000106",
-   "AIR",
-   "2026-10-26",
-   "S",
-   "D",
-   35000
-  ],
-  [
-   "0002085067-26-000010",
-   "APOG",
-   "2026-10-27",
-   "S",
-   "D",
-   1200
-  ],
-  [
-   "0001369240-26-000014",
-   "ACN",
-   "2026-10-26",
-   "P",
-   "A",
-   800
-  ],
-  [
-   "0001487630-26-000022",
-   "ACN",
-   "2026-10-26",
-   "P",
-   "A",
-   2100
-  ],
-  [
-   "0001487630-26-000022",
-   "ACN",
-   "2026-10-26",
-   "P",
-   "A",
-   10100
-  ],
-  [
-   "0001193125-26-436212",
-   "ABNB",
-   "2026-10-26",
-   "C",
-   "A",
-   17692
-  ],
-  [
-   "0001193125-26-436212",
-   "ABNB",
-   "2026-10-26",
-   "G",
-   "D",
-   4077
-  ],
-  [
-   "0001193125-26-436212",
-   "ABNB",
-   "2026-10-26",
-   "S",
-   "D",
-   2500
-  ],
-  [
-   "0001193125-26-436212",
-   "ABNB",
-   "2026-10-26",
-   "S",
-   "D",
-   5401
-  ],
-  [
-   "0001193125-26-436212",
-   "ABNB",
-   "2026-10-26",
-   "S",
-   "D",
-   5614
-  ],
-  [
-   "0001193125-26-436212",
-   "ABNB",
-   "2026-10-26",
-   "S",
-   "D",
-   100
-  ],
-  [
-   "0002157325-26-000004",
-   "BCC",
-   "2026-10-26",
-   "A",
-   "A",
-   626
-  ],
-  [
-   "0001008079-26-000004",
-   "SAM",
-   "2026-10-28",
-   "M",
-   "A",
-   2745
-  ],
-  [
-   "0001008079-26-000004",
-   "SAM",
-   "2026-10-28",
-   "M",
-   "A",
-   1511
-  ],
-  [
-   "0002159611-26-000002",
-   "SAM",
-   "2026-10-28",
-   "A",
-   "A",
-   4993
-  ],
-  [
-   "0001628280-26-067740",
-   "BBT",
-   "2026-10-27",
-   "P",
-   "A",
-   329
-  ],
-  [
-   "0001628280-26-067904",
-   "BBT",
-   "2026-10-28",
-   "P",
-   "A",
-   700
-  ],
-  [
-   "0001628280-26-067923",
-   "BBT",
-   "2026-10-26",
-   "P",
-   "A",
-   1000
-  ],
-  [
-   "0002012383-26-003952",
-   "BLK",
-   "2026-10-27",
-   "G",
-   "D",
-   900
-  ],
-  [
-   "0002160550-26-000005",
-   "CRS",
-   "2026-10-26",
-   "G",
-   "D",
-   470
-  ],
-  [
-   "0001437749-26-033821",
-   "CATY",
-   "2026-10-26",
-   "S",
-   "D",
-   960
-  ],
-  [
-   "0001193125-26-436168",
-   "CSX",
-   "2026-10-26",
-   "S",
-   "D",
-   19500
-  ],
-  [
-   "0001193125-26-436146",
-   "CB",
-   "2026-10-26",
-   "M",
-   "A",
-   13596
-  ],
-  [
-   "0001193125-26-436146",
-   "CB",
-   "2026-10-26",
-   "S",
-   "D",
-   12930
-  ],
-  [
-   "0001193125-26-436146",
-   "CB",
-   "2026-10-26",
-   "S",
-   "D",
-   666
-  ],
-  [
-   "0001193125-26-436365",
-   "CRBG",
-   "2026-10-26",
-   "P",
-   "A",
-   182826
-  ],
-  [
-   "0001093557-26-000187",
-   "DXCM",
-   "2026-10-27",
-   "S",
-   "D",
-   2565
-  ],
-  [
-   "0001338943-26-000007",
-   "DCOM",
-   "2026-10-28",
-   "S",
-   "D",
-   3000
-  ],
-  [
-   "0001338943-26-000007",
-   "DCOM",
-   "2026-10-28",
-   "G",
-   "A",
-   194
-  ],
-  [
-   "0001767612-26-000006",
-   "DCOM",
-   "2026-10-22",
-   "S",
-   "D",
-   2355
-  ],
-  [
-   "0002026271-26-000004",
-   "DCOM",
-   "2026-10-28",
-   "S",
-   "D",
-   887
-  ],
-  [
-   "0000708955-26-000202",
-   "FFBC",
-   "2026-10-27",
-   "A",
-   "A",
-   1300
-  ],
-  [
-   "0000036966-26-000189",
-   "FHN",
-   "2026-10-26",
-   "F",
-   "D",
-   3909
-  ],
-  [
-   "0000036966-26-000191",
-   "FHN",
-   "2026-10-26",
-   "F",
-   "D",
-   9028
-  ],
-  [
-   "0001649471-26-000006",
-   "FLG",
-   "2026-10-27",
-   "P",
-   "A",
-   10000
-  ],
-  [
-   "0001178913-26-004892",
-   "FVRR",
-   "2026-10-26",
-   "S",
-   "D",
-   1138
-  ],
-  [
-   "0000042888-26-000147",
-   "GGG",
-   "2026-10-26",
-   "M",
-   "A",
-   12870
-  ],
-  [
-   "0000042888-26-000147",
-   "GGG",
-   "2026-10-26",
-   "M",
-   "A",
-   9130
-  ],
-  [
-   "0000042888-26-000147",
-   "GGG",
-   "2026-10-26",
-   "M",
-   "A",
-   9470
-  ],
-  [
-   "0000042888-26-000147",
-   "GGG",
-   "2026-10-26",
-   "M",
-   "A",
-   13770
-  ],
-  [
-   "0001104659-26-119719",
-   "GOLD",
-   "2026-10-26",
-   "P",
-   "A",
-   32675
-  ],
-  [
-   "0001104659-26-119719",
-   "GOLD",
-   "2026-10-27",
-   "P",
-   "A",
-   39692
-  ],
-  [
-   "0001104659-26-119719",
-   "GOLD",
-   "2026-10-28",
-   "P",
-   "A",
-   27633
-  ],
-  [
-   "0000950142-26-002875",
-   "HSY",
-   "2026-10-26",
-   "S",
-   "D",
-   230
-  ],
-  [
-   "0000950142-26-002875",
-   "HSY",
-   "2026-10-26",
-   "S",
-   "D",
-   1370
-  ],
-  [
-   "0000950142-26-002875",
-   "HSY",
-   "2026-10-26",
-   "S",
-   "D",
-   6032
-  ],
-  [
-   "0000950142-26-002875",
-   "HSY",
-   "2026-10-26",
-   "S",
-   "D",
-   2368
-  ],
-  [
-   "0000950142-26-002875",
-   "HSY",
-   "2026-10-27",
-   "S",
-   "D",
-   2299
-  ],
-  [
-   "0000950142-26-002875",
-   "HSY",
-   "2026-10-27",
-   "S",
-   "D",
-   5409
-  ],
-  [
-   "0000950142-26-002875",
-   "HSY",
-   "2026-10-27",
-   "S",
-   "D",
-   2189
-  ],
-  [
-   "0000950142-26-002875",
-   "HSY",
-   "2026-10-27",
-   "S",
-   "D",
-   103
-  ],
-  [
-   "0000950142-26-002875",
-   "HSY",
-   "2026-10-28",
-   "S",
-   "D",
-   1737
-  ],
-  [
-   "0000950142-26-002875",
-   "HSY",
-   "2026-10-28",
-   "S",
-   "D",
-   7547
-  ],
-  [
-   "0000950142-26-002875",
-   "HSY",
-   "2026-10-28",
-   "S",
-   "D",
-   716
-  ],
-  [
-   "0001193125-26-436418",
-   "HXL",
-   "2026-10-26",
-   "P",
-   "A",
-   3000
-  ],
-  [
-   "0002010300-26-000035",
-   "ISRG",
-   "2026-10-26",
-   "S",
-   "D",
-   61
-  ],
-  [
-   "0002010300-26-000035",
-   "ISRG",
-   "2026-10-27",
-   "S",
-   "D",
-   61
-  ],
-  [
-   "0002010300-26-000035",
-   "ISRG",
-   "2026-10-28",
-   "S",
-   "D",
-   61
-  ],
-  [
-   "0001193125-26-436131",
-   "NTLA",
-   "2026-10-26",
-   "A",
-   "A",
-   199822
-  ],
-  [
-   "0001628280-26-067986",
-   "KRC",
-   "2026-10-27",
-   "S",
-   "D",
-   17163
-  ],
-  [
-   "0001094718-26-000011",
-   "KTOS",
-   "2026-10-26",
-   "S",
-   "D",
-   7000
-  ],
-  [
-   "0001193125-26-435148",
-   "LNN",
-   "2026-10-26",
-   "A",
-   "A",
-   7079
-  ],
-  [
-   "0001193125-26-435149",
-   "LNN",
-   "2026-10-26",
-   "A",
-   "A",
-   1061
-  ],
-  [
-   "0001193125-26-435150",
-   "LNN",
-   "2026-10-26",
-   "A",
-   "A",
-   519
-  ],
-  [
-   "0001193125-26-435151",
-   "LNN",
-   "2026-10-26",
-   "A",
-   "A",
-   1415
-  ],
-  [
-   "0001628280-26-067906",
-   "LBRT",
-   "2026-10-26",
-   "P",
-   "A",
-   14500
-  ],
-  [
-   "0001104659-26-119651",
-   "LQDA",
-   "2026-10-26",
-   "S",
-   "D",
-   688
-  ],
-  [
-   "0001104659-26-119656",
-   "LQDA",
-   "2026-10-26",
-   "S",
-   "D",
-   1581
-  ],
-  [
-   "0001677418-26-000018",
-   "MEDP",
-   "2026-10-26",
-   "S",
-   "D",
-   16060
-  ],
-  [
-   "0001677418-26-000018",
-   "MEDP",
-   "2026-10-26",
-   "M",
-   "A",
-   328
-  ],
-  [
-   "0001677418-26-000018",
-   "MEDP",
-   "2026-10-27",
-   "S",
-   "D",
-   3940
-  ],
-  [
-   "0000950103-26-016313",
-   "META",
-   "2026-10-26",
-   "S",
-   "D",
-   946
-  ],
-  [
-   "0000950103-26-016313",
-   "META",
-   "2026-10-26",
-   "S",
-   "D",
-   82
-  ],
-  [
-   "0000950103-26-016313",
-   "META",
-   "2026-10-26",
-   "S",
-   "D",
-   57
-  ],
-  [
-   "0000950103-26-016313",
-   "META",
-   "2026-10-26",
-   "S",
-   "D",
-   82
-  ],
-  [
-   "0000950103-26-016313",
-   "META",
-   "2026-10-26",
-   "S",
-   "D",
-   408
-  ],
-  [
-   "0000950103-26-016314",
-   "META",
-   "2026-10-26",
-   "S",
-   "D",
-   390
-  ],
-  [
-   "0002128038-26-000006",
-   "NEM",
-   "2026-10-26",
-   "A",
-   "A",
-   2264
-  ],
-  [
-   "0001370946-26-000219",
-   "OC",
-   "2026-10-26",
-   "F",
-   "D",
-   858
-  ],
-  [
-   "0001193125-26-436269",
-   "PB",
-   "2026-10-28",
-   "S",
-   "D",
-   295
-  ],
-  [
-   "0001193125-26-436269",
-   "PB",
-   "2026-10-28",
-   "S",
-   "D",
-   205
-  ],
-  [
-   "0001193125-26-436269",
-   "PB",
-   "2026-10-28",
-   "S",
-   "D",
-   319
-  ],
-  [
-   "0001193125-26-436269",
-   "PB",
-   "2026-10-28",
-   "S",
-   "D",
-   181
-  ],
-  [
-   "0001193125-26-436269",
-   "PB",
-   "2026-10-28",
-   "S",
-   "D",
-   45
-  ],
-  [
-   "0001193125-26-436269",
-   "PB",
-   "2026-10-28",
-   "S",
-   "D",
-   55
-  ],
-  [
-   "0001597870-26-000027",
-   "PCTY",
-   "2026-10-27",
-   "S",
-   "D",
-   4500
-  ],
-  [
-   "0001597870-26-000027",
-   "PCTY",
-   "2026-10-27",
-   "S",
-   "D",
-   2600
-  ],
-  [
-   "0001597870-26-000027",
-   "PCTY",
-   "2026-10-27",
-   "S",
-   "D",
-   1200
-  ],
-  [
-   "0001597870-26-000027",
-   "PCTY",
-   "2026-10-27",
-   "S",
-   "D",
-   500
-  ],
-  [
-   "0001597870-26-000027",
-   "PCTY",
-   "2026-10-27",
-   "S",
-   "D",
-   100
-  ],
-  [
-   "0001123292-26-001445",
-   "RS",
-   "2026-10-27",
-   "S",
-   "D",
-   4194
-  ],
-  [
-   "0001123292-26-001445",
-   "RS",
-   "2026-10-27",
-   "S",
-   "D",
-   3136
-  ],
-  [
-   "0001123292-26-001445",
-   "RS",
-   "2026-10-27",
-   "S",
-   "D",
-   1004
-  ],
-  [
-   "0001216931-26-000014",
-   "R",
-   "2026-10-26",
-   "M",
-   "A",
-   77407
-  ],
-  [
-   "0001216931-26-000014",
-   "R",
-   "2026-10-26",
-   "F",
-   "D",
-   42793
-  ],
-  [
-   "0001216931-26-000014",
-   "R",
-   "2026-10-26",
-   "S",
-   "D",
-   6611
-  ],
-  [
-   "0001216931-26-000014",
-   "R",
-   "2026-10-27",
-   "S",
-   "D",
-   4950
-  ],
-  [
-   "0001216931-26-000014",
-   "R",
-   "2026-10-27",
-   "S",
-   "D",
-   13326
-  ],
-  [
-   "0001216931-26-000014",
-   "R",
-   "2026-10-27",
-   "S",
-   "D",
-   6535
-  ],
-  [
-   "0001216931-26-000014",
-   "R",
-   "2026-10-27",
-   "S",
-   "D",
-   1539
-  ],
-  [
-   "0001216931-26-000014",
-   "R",
-   "2026-10-28",
-   "S",
-   "D",
-   1653
-  ],
-  [
-   "0000087347-26-000126",
-   "SLB",
-   "2026-10-27",
-   "S",
-   "D",
-   25000
-  ],
-  [
-   "0000093751-26-000599",
-   "STT",
-   "2026-10-26",
-   "S",
-   "D",
-   7099
-  ],
-  [
-   "0001505300-26-000016",
-   "SYM",
-   "2026-10-28",
-   "S",
-   "D",
-   7224
-  ],
-  [
-   "0001654009-26-000017",
-   "SYM",
-   "2026-10-26",
-   "S",
-   "D",
-   9225
-  ],
-  [
-   "0001654009-26-000017",
-   "SYM",
-   "2026-10-27",
-   "S",
-   "D",
-   89
-  ],
-  [
-   "0001807561-26-000026",
-   "SYM",
-   "2026-10-26",
-   "S",
-   "D",
-   2265
-  ],
-  [
-   "0001807561-26-000026",
-   "SYM",
-   "2026-10-27",
-   "S",
-   "D",
-   23
-  ],
-  [
-   "0001877346-26-000027",
-   "SYM",
-   "2026-10-26",
-   "S",
-   "D",
-   19201
-  ],
-  [
-   "0001877346-26-000027",
-   "SYM",
-   "2026-10-27",
-   "S",
-   "D",
-   198
-  ],
-  [
-   "0001193125-26-436253",
-   "TALO",
-   "2026-10-26",
-   "M",
-   "A",
-   88790
-  ],
-  [
-   "0001193125-26-436253",
-   "TALO",
-   "2026-10-28",
-   "F",
-   "D",
-   34939
-  ],
-  [
-   "0000086312-26-000192",
-   "TRV",
-   "2026-10-27",
-   "M",
-   "A",
-   11000
-  ],
-  [
-   "0000086312-26-000192",
-   "TRV",
-   "2026-10-27",
-   "S",
-   "D",
-   11000
-  ],
-  [
-   "0001193125-26-436557",
-   "TTMI",
-   "2026-10-28",
-   "P",
-   "A",
-   5000
-  ],
-  [
-   "0001193125-26-436557",
-   "TTMI",
-   "2026-10-28",
-   "P",
-   "A",
-   5000
-  ],
-  [
-   "0001193125-26-436562",
-   "TTMI",
-   "2026-10-28",
-   "P",
-   "A",
-   5000
-  ],
-  [
-   "0001106578-26-000173",
-   "UTHR",
-   "2026-10-27",
-   "M",
-   "A",
-   9500
-  ],
-  [
-   "0001106578-26-000173",
-   "UTHR",
-   "2026-10-27",
-   "S",
-   "D",
-   89
-  ],
-  [
-   "0001106578-26-000173",
-   "UTHR",
-   "2026-10-27",
-   "S",
-   "D",
-   807
-  ],
-  [
-   "0001106578-26-000173",
-   "UTHR",
-   "2026-10-27",
-   "S",
-   "D",
-   1417
-  ],
-  [
-   "0001106578-26-000173",
-   "UTHR",
-   "2026-10-27",
-   "S",
-   "D",
-   470
-  ],
-  [
-   "0001106578-26-000173",
-   "UTHR",
-   "2026-10-27",
-   "S",
-   "D",
-   1417
-  ],
-  [
-   "0001106578-26-000173",
-   "UTHR",
-   "2026-10-27",
-   "S",
-   "D",
-   1320
-  ],
-  [
-   "0001106578-26-000173",
-   "UTHR",
-   "2026-10-27",
-   "S",
-   "D",
-   1597
-  ],
-  [
-   "0001106578-26-000173",
-   "UTHR",
-   "2026-10-27",
-   "S",
-   "D",
-   1003
-  ],
-  [
-   "0001106578-26-000173",
-   "UTHR",
-   "2026-10-27",
-   "S",
-   "D",
-   700
-  ],
-  [
-   "0001106578-26-000173",
-   "UTHR",
-   "2026-10-27",
-   "S",
-   "D",
-   600
-  ],
-  [
-   "0001106578-26-000173",
-   "UTHR",
-   "2026-10-27",
-   "S",
-   "D",
-   80
-  ],
-  [
-   "0001231845-26-000008",
-   "VCYT",
-   "2026-10-27",
-   "M",
-   "A",
-   10000
-  ],
-  [
-   "0001231845-26-000008",
-   "VCYT",
-   "2026-10-27",
-   "S",
-   "D",
-   14850
-  ],
-  [
-   "0001819880-26-000006",
-   "VCYT",
-   "2026-10-27",
-   "M",
-   "A",
-   7500
-  ],
-  [
-   "0001819880-26-000006",
-   "VCYT",
-   "2026-10-27",
-   "S",
-   "D",
-   7500
-  ],
-  [
-   "0001760581-26-000075",
-   "VZ",
-   "2026-10-27",
-   "S",
-   "D",
-   1100
-  ],
-  [
-   "0001628280-26-067824",
-   "VIR",
-   "2026-10-27",
-   "A",
-   "A",
-   8000
-  ],
-  [
-   "0001628280-26-067824",
-   "VIR",
-   "2026-10-27",
-   "A",
-   "A",
-   4731
-  ],
-  [
-   "0001535929-26-000181",
-   "VOYA",
-   "2026-10-26",
-   "S",
-   "D",
-   2093
-  ],
-  [
-   "0001193125-26-436257",
-   "WS",
-   "2026-10-26",
-   "F",
-   "D",
-   1441
-  ],
-  [
-   "0001193485-26-000004",
-   "AYI",
-   "2026-10-23",
-   "F",
-   "D",
-   661
-  ],
-  [
-   "0001193485-26-000004",
-   "AYI",
-   "2026-10-24",
-   "A",
-   "A",
-   55452
-  ],
-  [
-   "0001193485-26-000004",
-   "AYI",
-   "2026-10-24",
-   "F",
-   "D",
-   26749
-  ],
-  [
-   "0001302261-26-000012",
-   "AYI",
-   "2026-10-23",
-   "F",
-   "D",
-   225
-  ],
-  [
-   "0001302261-26-000012",
-   "AYI",
-   "2026-10-24",
-   "A",
-   "A",
-   12200
-  ],
-  [
-   "0001302261-26-000012",
-   "AYI",
-   "2026-10-24",
-   "F",
-   "D",
-   6066
-  ],
-  [
-   "0001790061-26-000006",
-   "AYI",
-   "2026-10-23",
-   "F",
-   "D",
-   128
-  ],
-  [
-   "0001790061-26-000006",
-   "AYI",
-   "2026-10-24",
-   "A",
-   "A",
-   7394
-  ],
-  [
-   "0001790061-26-000006",
-   "AYI",
-   "2026-10-24",
-   "F",
-   "D",
-   3476
-  ],
-  [
-   "0001790061-26-000006",
-   "AYI",
-   "2026-10-27",
-   "S",
-   "D",
-   3800
-  ],
-  [
-   "0002006945-26-000009",
-   "AYI",
-   "2026-10-23",
-   "F",
-   "D",
-   103
-  ],
-  [
-   "0001193125-26-434173",
-   "AAP",
-   "2026-10-23",
-   "A",
-   "A",
-   32.296
-  ],
-  [
-   "0001193125-26-434173",
-   "AAP",
-   "2026-10-23",
-   "A",
-   "A",
-   53.352
-  ],
-  [
-   "0001193125-26-434177",
-   "AAP",
-   "2026-10-23",
-   "A",
-   "A",
-   141.699
-  ],
-  [
-   "0001193125-26-434181",
-   "AAP",
-   "2026-10-23",
-   "A",
-   "A",
-   69.251
-  ],
-  [
-   "0001193125-26-434184",
-   "AAP",
-   "2026-10-23",
-   "A",
-   "A",
-   51.789
-  ],
-  [
-   "0001193125-26-434187",
-   "AAP",
-   "2026-10-23",
-   "A",
-   "A",
-   463.941
-  ],
-  [
-   "0001193125-26-434190",
-   "AAP",
-   "2026-10-23",
-   "A",
-   "A",
-   51.789
-  ],
-  [
-   "0001193125-26-434202",
-   "AAP",
-   "2026-10-23",
-   "A",
-   "A",
-   19.728
-  ],
-  [
-   "0001193125-26-434206",
-   "AAP",
-   "2026-10-23",
-   "A",
-   "A",
-   22.281
-  ],
-  [
-   "0001193125-26-434207",
-   "AAP",
-   "2026-10-23",
-   "A",
-   "A",
-   77.912
-  ],
-  [
-   "0001193125-26-434831",
-   "GOOGL",
-   "2026-10-25",
-   "C",
-   "D",
-   3671
-  ],
-  [
-   "0001193125-26-434831",
-   "GOOGL",
-   "2026-10-25",
-   "F",
-   "D",
-   3705
-  ],
-  [
-   "0001193125-26-434831",
-   "GOOGL",
-   "2026-10-25",
-   "C",
-   "A",
-   3671
-  ],
-  [
-   "0001193125-26-434837",
-   "GOOGL",
-   "2026-10-25",
-   "C",
-   "D",
-   1766
-  ],
-  [
-   "0001193125-26-434837",
-   "GOOGL",
-   "2026-10-25",
-   "F",
-   "D",
-   1782
-  ],
-  [
-   "0001193125-26-434837",
-   "GOOGL",
-   "2026-10-25",
-   "C",
-   "A",
-   1766
-  ],
-  [
-   "0001193125-26-434839",
-   "GOOGL",
-   "2026-10-25",
-   "C",
-   "D",
-   1626
-  ],
-  [
-   "0001193125-26-434839",
-   "GOOGL",
-   "2026-10-25",
-   "F",
-   "D",
-   1641
-  ],
-  [
-   "0001193125-26-434839",
-   "GOOGL",
-   "2026-10-25",
-   "C",
-   "A",
-   1626
-  ],
-  [
-   "0001193125-26-434840",
-   "GOOGL",
-   "2026-10-25",
-   "C",
-   "D",
-   1998
-  ],
-  [
-   "0001193125-26-434840",
-   "GOOGL",
-   "2026-10-25",
-   "F",
-   "D",
-   2016
-  ],
-  [
-   "0001193125-26-434840",
-   "GOOGL",
-   "2026-10-25",
-   "C",
-   "A",
-   1998
-  ],
-  [
-   "0001193125-26-434841",
-   "GOOGL",
-   "2026-10-25",
-   "C",
-   "D",
-   1626
-  ],
-  [
-   "0001193125-26-434841",
-   "GOOGL",
-   "2026-10-25",
-   "F",
-   "D",
-   1641
-  ],
-  [
-   "0001193125-26-434841",
-   "GOOGL",
-   "2026-10-25",
-   "C",
-   "A",
-   1626
-  ],
-  [
-   "0001193125-26-434846",
-   "GOOGL",
-   "2026-10-25",
-   "C",
-   "D",
-   121
-  ],
-  [
-   "0001193125-26-434846",
-   "GOOGL",
-   "2026-10-25",
-   "F",
-   "D",
-   122
-  ],
-  [
-   "0001193125-26-434846",
-   "GOOGL",
-   "2026-10-25",
-   "C",
-   "D",
-   101
-  ],
-  [
-   "0001193125-26-434846",
-   "GOOGL",
-   "2026-10-25",
-   "F",
-   "D",
-   102
-  ],
-  [
-   "0001193125-26-434846",
-   "GOOGL",
-   "2026-10-25",
-   "C",
-   "D",
-   69
-  ],
-  [
-   "0001193125-26-434846",
-   "GOOGL",
-   "2026-10-25",
-   "F",
-   "D",
-   69
-  ],
-  [
-   "0001193125-26-434846",
-   "GOOGL",
-   "2026-10-25",
-   "C",
-   "D",
-   106
-  ],
-  [
-   "0001193125-26-434846",
-   "GOOGL",
-   "2026-10-25",
-   "F",
-   "D",
-   107
-  ],
-  [
-   "0001193125-26-434846",
-   "GOOGL",
-   "2026-10-25",
-   "C",
-   "D",
-   27
-  ],
-  [
-   "0001193125-26-434846",
-   "GOOGL",
-   "2026-10-25",
-   "F",
-   "D",
-   27
-  ],
-  [
-   "0001193125-26-434846",
-   "GOOGL",
-   "2026-10-25",
-   "C",
-   "D",
-   26
-  ],
-  [
-   "0001193125-26-434846",
-   "GOOGL",
-   "2026-10-25",
-   "F",
-   "D",
-   27
-  ],
-  [
-   "0001193125-26-434846",
-   "GOOGL",
-   "2026-10-25",
-   "F",
-   "D",
-   20
-  ],
-  [
-   "0001193125-26-434846",
-   "GOOGL",
-   "2026-10-25",
-   "C",
-   "D",
-   19
-  ],
-  [
-   "0001193125-26-434846",
-   "GOOGL",
-   "2026-10-25",
-   "F",
-   "D",
-   20
-  ],
-  [
-   "0001193125-26-434846",
-   "GOOGL",
-   "2026-10-25",
-   "C",
-   "A",
-   489
-  ],
-  [
-   "0001104659-26-119159",
-   "BSY",
-   "2026-10-23",
-   "S",
-   "D",
-   16662
-  ],
-  [
-   "0001104659-26-119159",
-   "BSY",
-   "2026-10-26",
-   "S",
-   "D",
-   139135
-  ],
-  [
-   "0001104659-26-119162",
-   "BSY",
-   "2026-10-25",
-   "F",
-   "D",
-   74
-  ],
-  [
-   "0000012208-26-000050",
-   "BIO",
-   "2026-10-24",
-   "M",
-   "A",
-   1869
-  ],
-  [
-   "0000012208-26-000050",
-   "BIO",
-   "2026-10-24",
-   "F",
-   "D",
-   951
-  ],
-  [
-   "0001628280-26-067469",
-   "BBT",
-   "2026-10-26",
-   "A",
-   "A",
-   8912
-  ],
-  [
-   "0000908834-26-000501",
-   "BTSG",
-   "2026-10-25",
-   "F",
-   "D",
-   36355
-  ],
-  [
-   "0001619400-26-000005",
-   "CME",
-   "2026-10-27",
-   "S",
-   "D",
-   5000
-  ],
-  [
-   "0000909832-26-000127",
-   "COST",
-   "2026-10-22",
-   "A",
-   "A",
-   4129
-  ],
-  [
-   "0000909832-26-000127",
-   "COST",
-   "2026-10-22",
-   "F",
-   "D",
-   390.872
-  ],
-  [
-   "0000909832-26-000127",
-   "COST",
-   "2026-10-22",
-   "F",
-   "D",
-   294.297
-  ],
-  [
-   "0000909832-26-000127",
-   "COST",
-   "2026-10-22",
-   "F",
-   "D",
-   337.01
-  ],
-  [
-   "0000909832-26-000127",
-   "COST",
-   "2026-10-22",
-   "F",
-   "D",
-   549.437
-  ],
-  [
-   "0000909832-26-000129",
-   "COST",
-   "2026-10-22",
-   "F",
-   "D",
-   61.663
-  ],
-  [
-   "0000909832-26-000129",
-   "COST",
-   "2026-10-22",
-   "F",
-   "D",
-   64.211
-  ],
-  [
-   "0000909832-26-000129",
-   "COST",
-   "2026-10-22",
-   "F",
-   "D",
-   57.332
-  ],
-  [
-   "0000909832-26-000129",
-   "COST",
-   "2026-10-22",
-   "F",
-   "D",
-   36.044
-  ],
-  [
-   "0000909832-26-000129",
-   "COST",
-   "2026-10-22",
-   "F",
-   "D",
-   40.517
-  ],
-  [
-   "0000909832-26-000131",
-   "COST",
-   "2026-10-22",
-   "A",
-   "A",
-   4552
-  ],
-  [
-   "0000909832-26-000131",
-   "COST",
-   "2026-10-22",
-   "F",
-   "D",
-   572.834
-  ],
-  [
-   "0000909832-26-000131",
-   "COST",
-   "2026-10-22",
-   "F",
-   "D",
-   647.297
-  ],
-  [
-   "0000909832-26-000131",
-   "COST",
-   "2026-10-22",
-   "F",
-   "D",
-   975.02
-  ],
-  [
-   "0000909832-26-000131",
-   "COST",
-   "2026-10-22",
-   "F",
-   "D",
-   732.304
-  ],
-  [
-   "0000909832-26-000131",
-   "COST",
-   "2026-10-22",
-   "F",
-   "D",
-   835.794
-  ],
-  [
-   "0001437749-26-033624",
-   "CCK",
-   "2026-10-26",
-   "F",
-   "D",
-   293
-  ],
-  [
-   "0001193125-26-434287",
-   "CRBG",
-   "2026-10-23",
-   "P",
-   "A",
-   411516
-  ],
-  [
-   "0001193125-26-434287",
-   "CRBG",
-   "2026-10-23",
-   "P",
-   "A",
-   184093
-  ],
-  [
-   "0001778564-26-000193",
-   "CRWD",
-   "2026-10-23",
-   "S",
-   "D",
-   160
-  ],
-  [
-   "0001778564-26-000193",
-   "CRWD",
-   "2026-10-23",
-   "S",
-   "D",
-   280
-  ],
-  [
-   "0001778564-26-000193",
-   "CRWD",
-   "2026-10-23",
-   "S",
-   "D",
-   240
-  ],
-  [
-   "0001778564-26-000193",
-   "CRWD",
-   "2026-10-23",
-   "S",
-   "D",
-   240
-  ],
-  [
-   "0001778564-26-000193",
-   "CRWD",
-   "2026-10-23",
-   "S",
-   "D",
-   80
-  ],
-  [
-   "0001778564-26-000193",
-   "CRWD",
-   "2026-10-23",
-   "S",
-   "D",
-   240
-  ],
-  [
-   "0001778564-26-000193",
-   "CRWD",
-   "2026-10-23",
-   "S",
-   "D",
-   280
-  ],
-  [
-   "0001778564-26-000193",
-   "CRWD",
-   "2026-10-23",
-   "S",
-   "D",
-   120
-  ],
-  [
-   "0001778564-26-000193",
-   "CRWD",
-   "2026-10-23",
-   "S",
-   "D",
-   320
-  ],
-  [
-   "0001778564-26-000193",
-   "CRWD",
-   "2026-10-23",
-   "S",
-   "D",
-   520
-  ],
-  [
-   "0001778564-26-000193",
-   "CRWD",
-   "2026-10-23",
-   "S",
-   "D",
-   400
-  ],
-  [
-   "0001778564-26-000193",
-   "CRWD",
-   "2026-10-23",
-   "S",
-   "D",
-   280
-  ],
-  [
-   "0001778564-26-000193",
-   "CRWD",
-   "2026-10-23",
-   "S",
-   "D",
-   880
-  ],
-  [
-   "0001778564-26-000193",
-   "CRWD",
-   "2026-10-23",
-   "S",
-   "D",
-   1480
-  ],
-  [
-   "0001778564-26-000193",
-   "CRWD",
-   "2026-10-23",
-   "S",
-   "D",
-   957
-  ],
-  [
-   "0001778564-26-000193",
-   "CRWD",
-   "2026-10-23",
-   "S",
-   "D",
-   760
-  ],
-  [
-   "0001778564-26-000193",
-   "CRWD",
-   "2026-10-23",
-   "S",
-   "D",
-   920
-  ],
-  [
-   "0001778564-26-000193",
-   "CRWD",
-   "2026-10-23",
-   "S",
-   "D",
-   400
-  ],
-  [
-   "0001778564-26-000193",
-   "CRWD",
-   "2026-10-23",
-   "S",
-   "D",
-   960
-  ],
-  [
-   "0001778564-26-000193",
-   "CRWD",
-   "2026-10-23",
-   "S",
-   "D",
-   483
-  ],
-  [
-   "0001778564-26-000193",
-   "CRWD",
-   "2026-10-26",
-   "S",
-   "D",
-   280
-  ],
-  [
-   "0001778564-26-000193",
-   "CRWD",
-   "2026-10-26",
-   "S",
-   "D",
-   560
-  ],
-  [
-   "0001778564-26-000193",
-   "CRWD",
-   "2026-10-26",
-   "S",
-   "D",
-   400
-  ],
-  [
-   "0001778564-26-000193",
-   "CRWD",
-   "2026-10-26",
-   "S",
-   "D",
-   930
-  ],
-  [
-   "0001778564-26-000193",
-   "CRWD",
-   "2026-10-26",
-   "S",
-   "D",
-   510
-  ],
-  [
-   "0001778564-26-000193",
-   "CRWD",
-   "2026-10-26",
-   "S",
-   "D",
-   1960
-  ],
-  [
-   "0001778564-26-000193",
-   "CRWD",
-   "2026-10-26",
-   "S",
-   "D",
-   2190
-  ],
-  [
-   "0001778564-26-000193",
-   "CRWD",
-   "2026-10-26",
-   "S",
-   "D",
-   2450
-  ],
-  [
-   "0001778564-26-000193",
-   "CRWD",
-   "2026-10-26",
-   "S",
-   "D",
-   720
-  ],
-  [
-   "0000899140-26-001154",
-   "DCOM",
-   "2026-10-23",
-   "S",
-   "D",
-   31146
-  ],
-  [
-   "0000899140-26-001154",
-   "DCOM",
-   "2026-10-23",
-   "S",
-   "D",
-   8571
-  ],
-  [
-   "0000899140-26-001154",
-   "DCOM",
-   "2026-10-23",
-   "S",
-   "D",
-   14032
-  ],
-  [
-   "0000899140-26-001154",
-   "DCOM",
-   "2026-10-23",
-   "S",
-   "D",
-   688
-  ],
-  [
-   "0000899140-26-001154",
-   "DCOM",
-   "2026-10-23",
-   "S",
-   "D",
-   35563
-  ],
-  [
-   "0000899140-26-001154",
-   "DCOM",
-   "2026-10-26",
-   "S",
-   "D",
-   7648
-  ],
-  [
-   "0000899140-26-001154",
-   "DCOM",
-   "2026-10-26",
-   "S",
-   "D",
-   807
-  ],
-  [
-   "0000899140-26-001154",
-   "DCOM",
-   "2026-10-26",
-   "S",
-   "D",
-   2165
-  ],
-  [
-   "0000899140-26-001154",
-   "DCOM",
-   "2026-10-26",
-   "S",
-   "D",
-   101
-  ],
-  [
-   "0000899140-26-001154",
-   "DCOM",
-   "2026-10-26",
-   "S",
-   "D",
-   5438
-  ],
-  [
-   "0000006955-26-000093",
-   "EPAC",
-   "2026-10-23",
-   "F",
-   "D",
-   375
-  ],
-  [
-   "0000006955-26-000095",
-   "EPAC",
-   "2026-10-23",
-   "F",
-   "D",
-   350
-  ],
-  [
-   "0000006955-26-000097",
-   "EPAC",
-   "2026-10-23",
-   "F",
-   "D",
-   495
-  ],
-  [
-   "0000006955-26-000099",
-   "EPAC",
-   "2026-10-23",
-   "F",
-   "D",
-   971
-  ],
-  [
-   "0000006955-26-000101",
-   "EPAC",
-   "2026-10-23",
-   "F",
-   "D",
-   508
-  ],
-  [
-   "0000006955-26-000103",
-   "EPAC",
-   "2026-10-23",
-   "F",
-   "D",
-   6645
-  ],
-  [
-   "0000006955-26-000105",
-   "EPAC",
-   "2026-10-23",
-   "F",
-   "D",
-   831
-  ],
-  [
-   "0001193125-26-433039",
-   "FFIN",
-   "2026-10-23",
-   "P",
-   "A",
-   820
-  ],
-  [
-   "0001517277-26-000008",
-   "GS",
-   "2026-10-23",
-   "M",
-   "A",
-   36633
-  ],
-  [
-   "0001517277-26-000008",
-   "GS",
-   "2026-10-23",
-   "F",
-   "D",
-   18562
-  ],
-  [
-   "0001693709-26-000011",
-   "GS",
-   "2026-10-23",
-   "M",
-   "A",
-   109896
-  ],
-  [
-   "0001693709-26-000011",
-   "GS",
-   "2026-10-23",
-   "F",
-   "D",
-   60773
-  ],
-  [
-   "0001693709-26-000011",
-   "GS",
-   "2026-10-27",
-   "S",
-   "D",
-   9181
-  ],
-  [
-   "0001693709-26-000011",
-   "GS",
-   "2026-10-27",
-   "S",
-   "D",
-   2382
-  ],
-  [
-   "0001693709-26-000011",
-   "GS",
-   "2026-10-27",
-   "S",
-   "D",
-   437
-  ],
-  [
-   "0001754399-26-000005",
-   "GS",
-   "2026-10-23",
-   "M",
-   "A",
-   73265
-  ],
-  [
-   "0001754399-26-000005",
-   "GS",
-   "2026-10-23",
-   "F",
-   "D",
-   40516
-  ],
-  [
-   "0001792653-26-000014",
-   "GS",
-   "2026-10-23",
-   "M",
-   "A",
-   18317
-  ],
-  [
-   "0001792653-26-000014",
-   "GS",
-   "2026-10-23",
-   "F",
-   "D",
-   10130
-  ],
-  [
-   "0001900188-26-000017",
-   "GS",
-   "2026-10-23",
-   "M",
-   "A",
-   36633
-  ],
-  [
-   "0001900188-26-000017",
-   "GS",
-   "2026-10-23",
-   "F",
-   "D",
-   20259
-  ],
-  [
-   "0001917389-26-000026",
-   "GWRE",
-   "2026-10-26",
-   "S",
-   "D",
-   1800
-  ],
-  [
-   "0001193125-26-434208",
-   "HCI",
-   "2026-10-23",
-   "F",
-   "D",
-   82
-  ],
-  [
-   "0001193125-26-434215",
-   "HCI",
-   "2026-10-23",
-   "F",
-   "D",
-   165
-  ],
-  [
-   "0001193125-26-434217",
-   "HCI",
-   "2026-10-23",
-   "F",
-   "D",
-   165
-  ],
-  [
-   "0001193125-26-434235",
-   "HCI",
-   "2026-10-23",
-   "F",
-   "D",
-   165
-  ],
-  [
-   "0001594748-26-000007",
-   "HCSG",
-   "2026-10-26",
-   "S",
-   "D",
-   18239
-  ],
-  [
-   "0001742938-26-000009",
-   "HON",
-   "2026-10-26",
-   "M",
-   "A",
-   8684
-  ],
-  [
-   "0001742938-26-000009",
-   "HON",
-   "2026-10-26",
-   "S",
-   "D",
-   6459
-  ],
-  [
-   "0001748614-26-000010",
-   "HON",
-   "2026-10-26",
-   "M",
-   "A",
-   4033
-  ],
-  [
-   "0001748614-26-000010",
-   "HON",
-   "2026-10-26",
-   "S",
-   "D",
-   2943
-  ],
-  [
-   "0001193125-26-434286",
-   "HUBG",
-   "2026-10-24",
-   "F",
-   "D",
-   232
-  ],
-  [
-   "0001193125-26-434289",
-   "HUBG",
-   "2026-10-24",
-   "F",
-   "D",
-   220
-  ],
-  [
-   "0001768695-26-000009",
-   "TILE",
-   "2026-10-26",
-   "S",
-   "D",
-   7000
-  ],
-  [
-   "0001437749-26-033559",
-   "JAKK",
-   "2026-10-25",
-   "M",
-   "A",
-   20994
-  ],
-  [
-   "0001437749-26-033559",
-   "JAKK",
-   "2026-10-25",
-   "F",
-   "D",
-   11306
-  ],
-  [
-   "0001437749-26-033560",
-   "JAKK",
-   "2026-10-25",
-   "M",
-   "A",
-   91874
-  ],
-  [
-   "0001437749-26-033560",
-   "JAKK",
-   "2026-10-25",
-   "F",
-   "D",
-   49475
-  ],
-  [
-   "0001225208-26-008537",
-   "LMT",
-   "2026-10-23",
-   "S",
-   "D",
-   720
-  ],
-  [
-   "0001225208-26-008537",
-   "LMT",
-   "2026-10-23",
-   "S",
-   "D",
-   1160
-  ],
-  [
-   "0001225208-26-008537",
-   "LMT",
-   "2026-10-23",
-   "S",
-   "D",
-   2019
-  ],
-  [
-   "0001225208-26-008538",
-   "LMT",
-   "2026-10-23",
-   "G",
-   "A",
-   1796
-  ],
-  [
-   "0001225208-26-008538",
-   "LMT",
-   "2026-10-23",
-   "G",
-   "D",
-   1796
-  ],
-  [
-   "0000904454-26-000547",
-   "MTSI",
-   "2026-10-23",
-   "F",
-   "D",
-   1556
-  ],
-  [
-   "0000904454-26-000549",
-   "MTSI",
-   "2026-10-23",
-   "F",
-   "D",
-   428
-  ],
-  [
-   "0000904454-26-000549",
-   "MTSI",
-   "2026-10-26",
-   "S",
-   "D",
-   1027
-  ],
-  [
-   "0000904454-26-000551",
-   "MTSI",
-   "2026-10-23",
-   "F",
-   "D",
-   246
-  ],
-  [
-   "0000904454-26-000553",
-   "MTSI",
-   "2026-10-23",
-   "F",
-   "D",
-   260
-  ],
-  [
-   "0000904454-26-000555",
-   "MTSI",
-   "2026-10-23",
-   "F",
-   "D",
-   301
-  ],
-  [
-   "0000950142-26-002870",
-   "MSM",
-   "2026-10-23",
-   "P",
-   "A",
-   60951
-  ],
-  [
-   "0000950142-26-002870",
-   "MSM",
-   "2026-10-23",
-   "P",
-   "A",
-   134662
-  ],
-  [
-   "0000950142-26-002870",
-   "MSM",
-   "2026-10-23",
-   "P",
-   "A",
-   54387
-  ],
-  [
-   "0000950142-26-002870",
-   "MSM",
-   "2026-10-23",
-   "G",
-   "D",
-   8200
-  ],
-  [
-   "0002082930-26-000020",
-   "CART",
-   "2026-10-26",
-   "S",
-   "D",
-   24665
-  ],
-  [
-   "0001193119-26-000003",
-   "NFLX",
-   "2026-10-26",
-   "M",
-   "A",
-   4900
-  ],
-  [
-   "0001193119-26-000003",
-   "NFLX",
-   "2026-10-26",
-   "M",
-   "A",
-   4440
-  ],
-  [
-   "0001193119-26-000003",
-   "NFLX",
-   "2026-10-26",
-   "M",
-   "A",
-   4380
-  ],
-  [
-   "0001193119-26-000003",
-   "NFLX",
-   "2026-10-26",
-   "M",
-   "A",
-   4260
-  ],
-  [
-   "0001193119-26-000003",
-   "NFLX",
-   "2026-10-26",
-   "S",
-   "D",
-   11980
-  ],
-  [
-   "0001193119-26-000003",
-   "NFLX",
-   "2026-10-26",
-   "S",
-   "D",
-   1800
-  ],
-  [
-   "0001193119-26-000003",
-   "NFLX",
-   "2026-10-26",
-   "S",
-   "D",
-   4200
-  ],
-  [
-   "0001078075-26-000146",
-   "NTCT",
-   "2026-10-26",
-   "M",
-   "A",
-   6750
-  ],
-  [
-   "0001078075-26-000146",
-   "NTCT",
-   "2026-10-26",
-   "F",
-   "D",
-   3218
-  ],
-  [
-   "0001078075-26-000147",
-   "NTCT",
-   "2026-10-26",
-   "M",
-   "A",
-   13500
-  ],
-  [
-   "0001078075-26-000147",
-   "NTCT",
-   "2026-10-26",
-   "F",
-   "D",
-   6485
-  ],
-  [
-   "0001174850-26-000174",
-   "NIC",
-   "2026-10-23",
-   "M",
-   "A",
-   10000
-  ],
-  [
-   "0001174850-26-000174",
-   "NIC",
-   "2026-10-23",
-   "F",
-   "D",
-   6444
-  ],
-  [
-   "0001174850-26-000174",
-   "NIC",
-   "2026-10-23",
-   "S",
-   "D",
-   3556
-  ],
-  [
-   "0000950103-26-016254",
-   "NU",
-   "2026-10-23",
-   "F",
-   "D",
-   491141
-  ],
-  [
-   "0000950103-26-016255",
-   "NU",
-   "2026-10-23",
-   "F",
-   "D",
-   45690
-  ],
-  [
-   "0000950103-26-016256",
-   "NU",
-   "2026-10-23",
-   "F",
-   "D",
-   13118
-  ],
-  [
-   "0000950103-26-016257",
-   "NU",
-   "2026-10-23",
-   "F",
-   "D",
-   8048
-  ],
-  [
-   "0001341439-26-000119",
-   "ORCL",
-   "2026-10-23",
-   "M",
-   "A",
-   12497
-  ],
-  [
-   "0001341439-26-000119",
-   "ORCL",
-   "2026-10-23",
-   "F",
-   "D",
-   6130
-  ],
-  [
-   "0001341439-26-000121",
-   "ORCL",
-   "2026-10-23",
-   "M",
-   "A",
-   8033
-  ],
-  [
-   "0001341439-26-000121",
-   "ORCL",
-   "2026-10-23",
-   "F",
-   "D",
-   2550
-  ],
-  [
-   "0001341439-26-000123",
-   "ORCL",
-   "2026-10-23",
-   "M",
-   "A",
-   8033
-  ],
-  [
-   "0001341439-26-000123",
-   "ORCL",
-   "2026-10-23",
-   "F",
-   "D",
-   3529
-  ],
-  [
-   "0001341439-26-000125",
-   "ORCL",
-   "2026-10-23",
-   "M",
-   "A",
-   8926
-  ],
-  [
-   "0001341439-26-000125",
-   "ORCL",
-   "2026-10-23",
-   "F",
-   "D",
-   4673
-  ],
-  [
-   "0001012804-26-000002",
-   "PRK",
-   "2026-10-26",
-   "A",
-   "A",
-   301
-  ],
-  [
-   "0001267119-26-000002",
-   "PRK",
-   "2026-10-26",
-   "A",
-   "A",
-   301
-  ],
-  [
-   "0001311245-26-000002",
-   "PRK",
-   "2026-10-26",
-   "A",
-   "A",
-   301
-  ],
-  [
-   "0001479568-26-000002",
-   "PRK",
-   "2026-10-26",
-   "A",
-   "A",
-   301
-  ],
-  [
-   "0001575176-26-000002",
-   "PRK",
-   "2026-10-26",
-   "A",
-   "A",
-   301
-  ],
-  [
-   "0001763378-26-000002",
-   "PRK",
-   "2026-10-26",
-   "A",
-   "A",
-   301
-  ],
-  [
-   "0001880645-26-000002",
-   "PRK",
-   "2026-10-26",
-   "A",
-   "A",
-   301
-  ],
-  [
-   "0001905347-26-000002",
-   "PRK",
-   "2026-10-26",
-   "A",
-   "A",
-   301
-  ],
-  [
-   "0001914572-26-000002",
-   "PRK",
-   "2026-10-26",
-   "A",
-   "A",
-   301
-  ],
-  [
-   "0002027021-26-000002",
-   "PRK",
-   "2026-10-26",
-   "A",
-   "A",
-   301
-  ],
-  [
-   "0001628280-26-067694",
-   "PSMT",
-   "2026-10-26",
-   "F",
-   "D",
-   13366
-  ],
-  [
-   "0001628280-26-067695",
-   "PSMT",
-   "2026-10-26",
-   "F",
-   "D",
-   6920
-  ],
-  [
-   "0001628280-26-067696",
-   "PSMT",
-   "2026-10-26",
-   "F",
-   "D",
-   5563
-  ],
-  [
-   "0001628280-26-067697",
-   "PSMT",
-   "2026-10-26",
-   "F",
-   "D",
-   10515
-  ],
-  [
-   "0001597870-26-000025",
-   "PCTY",
-   "2026-10-26",
-   "S",
-   "D",
-   2283
-  ],
-  [
-   "0001597870-26-000025",
-   "PCTY",
-   "2026-10-26",
-   "S",
-   "D",
-   5117
-  ],
-  [
-   "0001597870-26-000025",
-   "PCTY",
-   "2026-10-26",
-   "S",
-   "D",
-   5300
-  ],
-  [
-   "0001597870-26-000025",
-   "PCTY",
-   "2026-10-26",
-   "S",
-   "D",
-   1000
-  ],
-  [
-   "0001209181-26-000009",
-   "ROIV",
-   "2026-10-23",
-   "A",
-   "A",
-   383
-  ],
-  [
-   "0001209181-26-000009",
-   "ROIV",
-   "2026-10-23",
-   "F",
-   "D",
-   77
-  ],
-  [
-   "0001635088-26-000118",
-   "ROIV",
-   "2026-10-23",
-   "A",
-   "A",
-   810
-  ],
-  [
-   "0001807359-26-000020",
-   "ROIV",
-   "2026-10-23",
-   "A",
-   "A",
-   513
-  ],
-  [
-   "0001807359-26-000020",
-   "ROIV",
-   "2026-10-23",
-   "F",
-   "D",
-   116
-  ],
-  [
-   "0001628280-26-067616",
-   "STC",
-   "2026-10-26",
-   "P",
-   "A",
-   3000
-  ],
-  [
-   "0001628280-26-067619",
-   "STC",
-   "2026-10-23",
-   "P",
-   "A",
-   1000
-  ],
-  [
-   "0001213900-26-113031",
-   "LRN",
-   "2026-10-23",
-   "P",
-   "A",
-   59188
-  ],
-  [
-   "0001213900-26-113031",
-   "LRN",
-   "2026-10-26",
-   "P",
-   "A",
-   4152
-  ],
-  [
-   "0001213900-26-113031",
-   "LRN",
-   "2026-10-26",
-   "P",
-   "A",
-   90856
-  ],
-  [
-   "0001505300-26-000013",
-   "SYM",
-   "2026-10-23",
-   "M",
-   "A",
-   14785
-  ],
-  [
-   "0001654009-26-000014",
-   "SYM",
-   "2026-10-23",
-   "M",
-   "A",
-   20512
-  ],
-  [
-   "0001807561-26-000022",
-   "SYM",
-   "2026-10-23",
-   "M",
-   "A",
-   1144
-  ],
-  [
-   "0001807561-26-000022",
-   "SYM",
-   "2026-10-23",
-   "M",
-   "A",
-   3457
-  ],
-  [
-   "0001877346-26-000024",
-   "SYM",
-   "2026-10-23",
-   "M",
-   "A",
-   47923
-  ],
-  [
-   "0001932973-26-000024",
-   "SYM",
-   "2026-10-23",
-   "M",
-   "A",
-   2909
-  ],
-  [
-   "0001932973-26-000024",
-   "SYM",
-   "2026-10-23",
-   "M",
-   "A",
-   6285
-  ],
-  [
-   "0001932973-26-000024",
-   "SYM",
-   "2026-10-27",
-   "S",
-   "D",
-   3500
-  ],
-  [
-   "0001932973-26-000024",
-   "SYM",
-   "2026-10-27",
-   "S",
-   "D",
-   5694
-  ],
-  [
-   "0001140361-26-040937",
-   "TALO",
-   "2026-10-23",
-   "S",
-   "D",
-   2500000
-  ],
-  [
-   "0000947871-26-000947",
-   "TM",
-   "2026-10-23",
-   "A",
-   "A",
-   67
-  ],
-  [
-   "0000947871-26-000948",
-   "TM",
-   "2026-10-23",
-   "A",
-   "A",
-   34
-  ],
-  [
-   "0000947871-26-000949",
-   "TM",
-   "2026-10-23",
-   "A",
-   "A",
-   68
-  ],
-  [
-   "0000947871-26-000950",
-   "TM",
-   "2026-10-23",
-   "A",
-   "A",
-   336
-  ],
-  [
-   "0000947871-26-000951",
-   "TM",
-   "2026-10-23",
-   "A",
-   "A",
-   102
-  ],
-  [
-   "0000947871-26-000952",
-   "TM",
-   "2026-10-23",
-   "A",
-   "A",
-   118
-  ],
-  [
-   "0000947871-26-000953",
-   "TM",
-   "2026-10-23",
-   "A",
-   "A",
-   34
-  ],
-  [
-   "0000947871-26-000954",
-   "TM",
-   "2026-10-23",
-   "A",
-   "A",
-   84
-  ],
-  [
-   "0000947871-26-000955",
-   "TM",
-   "2026-10-23",
-   "A",
-   "A",
-   34
-  ],
-  [
-   "0000947871-26-000956",
-   "TM",
-   "2026-10-23",
-   "A",
-   "A",
-   17
-  ],
-  [
-   "0000947871-26-000957",
-   "TM",
-   "2026-10-23",
-   "A",
-   "A",
-   102
-  ],
-  [
-   "0001650164-26-000206",
-   "TOST",
-   "2026-10-24",
-   "M",
-   "A",
-   3566
-  ],
-  [
-   "0001628280-26-067635",
-   "UNF",
-   "2026-10-23",
-   "M",
-   "A",
-   1000
-  ],
-  [
-   "0001628280-26-067635",
-   "UNF",
-   "2026-10-23",
-   "F",
-   "D",
-   669
-  ],
-  [
-   "0001106578-26-000172",
-   "UTHR",
-   "2026-10-26",
-   "M",
-   "A",
-   9500
-  ],
-  [
-   "0001106578-26-000172",
-   "UTHR",
-   "2026-10-26",
-   "S",
-   "D",
-   600
-  ],
-  [
-   "0001106578-26-000172",
-   "UTHR",
-   "2026-10-26",
-   "S",
-   "D",
-   1492
-  ],
-  [
-   "0001106578-26-000172",
-   "UTHR",
-   "2026-10-26",
-   "S",
-   "D",
-   2707
-  ],
-  [
-   "0001106578-26-000172",
-   "UTHR",
-   "2026-10-26",
-   "S",
-   "D",
-   1241
-  ],
-  [
-   "0001106578-26-000172",
-   "UTHR",
-   "2026-10-26",
-   "S",
-   "D",
-   1280
-  ],
-  [
-   "0001106578-26-000172",
-   "UTHR",
-   "2026-10-26",
-   "S",
-   "D",
-   680
-  ],
-  [
-   "0001106578-26-000172",
-   "UTHR",
-   "2026-10-26",
-   "S",
-   "D",
-   694
-  ],
-  [
-   "0001106578-26-000172",
-   "UTHR",
-   "2026-10-26",
-   "S",
-   "D",
-   806
-  ],
-  [
-   "0001225208-26-008523",
-   "VSXY",
-   "2026-10-26",
-   "S",
-   "D",
-   2500
-  ],
-  [
-   "0000105132-26-000099",
-   "WDFC",
-   "2026-10-26",
-   "F",
-   "D",
-   34
-  ],
-  [
-   "0000105132-26-000100",
-   "WDFC",
-   "2026-10-26",
-   "F",
-   "D",
-   693
-  ],
-  [
-   "0000105132-26-000101",
-   "WDFC",
-   "2026-10-26",
-   "F",
-   "D",
-   183
-  ],
-  [
-   "0000105132-26-000102",
-   "WDFC",
-   "2026-10-26",
-   "F",
-   "D",
-   269
-  ],
-  [
-   "0000105132-26-000103",
-   "WDFC",
-   "2026-10-26",
-   "F",
-   "D",
-   293
-  ],
-  [
-   "0000105132-26-000104",
-   "WDFC",
-   "2026-10-26",
-   "F",
-   "D",
-   3101
-  ],
-  [
-   "0000105132-26-000105",
-   "WDFC",
-   "2026-10-26",
-   "F",
-   "D",
-   332
-  ],
-  [
-   "0001028284-26-000012",
-   "WH",
-   "2026-10-23",
-   "A",
-   "A",
-   735
-  ],
-  [
-   "0001128480-26-000005",
-   "WH",
-   "2026-10-23",
-   "A",
-   "A",
-   544
-  ],
-  [
-   "0001128480-26-000005",
-   "WH",
-   "2026-10-23",
-   "A",
-   "A",
-   554
-  ],
-  [
-   "0001128483-26-000013",
-   "WH",
-   "2026-10-23",
-   "A",
-   "A",
-   1081
-  ],
-  [
-   "0001176368-26-000006",
-   "WH",
-   "2026-10-23",
-   "A",
-   "A",
-   556
-  ],
-  [
-   "0001223012-26-000005",
-   "WH",
-   "2026-10-23",
-   "A",
-   "A",
-   470
-  ],
-  [
-   "0001223012-26-000005",
-   "WH",
-   "2026-10-23",
-   "A",
-   "A",
-   382
-  ],
-  [
-   "0001273861-26-000006",
-   "WH",
-   "2026-10-23",
-   "A",
-   "A",
-   647
-  ],
-  [
-   "0001722684-26-000084",
-   "WH",
-   "2026-10-23",
-   "A",
-   "A",
-   584
-  ],
-  [
-   "0001760265-26-000005",
-   "WH",
-   "2026-10-23",
-   "A",
-   "A",
-   445
-  ],
-  [
-   "0001713683-26-000210",
-   "ZS",
-   "2026-10-26",
-   "S",
-   "D",
-   20
-  ],
-  [
-   "0001713683-26-000210",
-   "ZS",
-   "2026-10-26",
-   "S",
-   "D",
-   32
-  ],
-  [
-   "0001713683-26-000210",
-   "ZS",
-   "2026-10-26",
-   "S",
-   "D",
-   14
-  ],
-  [
-   "0001713683-26-000210",
-   "ZS",
-   "2026-10-26",
-   "S",
-   "D",
-   16
-  ],
-  [
-   "0001713683-26-000210",
-   "ZS",
-   "2026-10-26",
-   "S",
-   "D",
-   21
-  ],
-  [
-   "0001713683-26-000210",
-   "ZS",
-   "2026-10-26",
-   "S",
-   "D",
-   19
-  ],
-  [
-   "0001713683-26-000210",
-   "ZS",
-   "2026-10-26",
-   "S",
-   "D",
-   120
-  ],
-  [
-   "0001713683-26-000210",
-   "ZS",
-   "2026-10-26",
-   "S",
-   "D",
-   252
-  ],
-  [
-   "0001713683-26-000210",
-   "ZS",
-   "2026-10-26",
-   "S",
-   "D",
-   20
-  ],
-  [
-   "0001193485-26-000002",
-   "AYI",
-   "2026-10-22",
-   "A",
-   "A",
-   8078
-  ],
-  [
-   "0001302261-26-000010",
-   "AYI",
-   "2026-10-22",
-   "A",
-   "A",
-   2648
-  ],
-  [
-   "0001790061-26-000004",
-   "AYI",
-   "2026-10-22",
-   "A",
-   "A",
-   1734
-  ],
-  [
-   "0002006945-26-000007",
-   "AYI",
-   "2026-10-22",
-   "A",
-   "A",
-   1388
-  ],
-  [
-   "0000732717-26-000376",
-   "T",
-   "2026-10-23",
-   "G",
-   "D",
-   13000
-  ],
-  [
-   "0000821026-26-000138",
-   "ANDE",
-   "2026-10-22",
-   "J",
-   "A",
-   38.291
-  ],
-  [
-   "0001966032-26-000006",
-   "AUB",
-   "2026-10-22",
-   "S",
-   "D",
-   7746
-  ],
-  [
-   "0001104659-26-118785",
-   "BSY",
-   "2026-10-22",
-   "A",
-   "A",
-   63793
-  ],
-  [
-   "0001104659-26-118785",
-   "BSY",
-   "2026-10-22",
-   "F",
-   "D",
-   27903
-  ],
-  [
-   "0001628280-26-067255",
-   "BBT",
-   "2026-10-26",
-   "P",
-   "A",
-   3450
-  ],
-  [
-   "0001628280-26-067257",
-   "BBT",
-   "2026-10-26",
-   "S",
-   "D",
-   641
-  ],
-  [
-   "0001178913-26-004848",
-   "CHKP",
-   "2026-10-22",
-   "S",
-   "D",
-   3185
-  ],
-  [
-   "0000909832-26-000103",
-   "COST",
-   "2026-10-22",
-   "F",
-   "D",
-   96.942
-  ],
-  [
-   "0000909832-26-000103",
-   "COST",
-   "2026-10-22",
-   "F",
-   "D",
-   198.289
-  ],
-  [
-   "0000909832-26-000103",
-   "COST",
-   "2026-10-22",
-   "F",
-   "D",
-   177.058
-  ],
-  [
-   "0000909832-26-000103",
-   "COST",
-   "2026-10-22",
-   "F",
-   "D",
-   110.967
-  ],
-  [
-   "0000909832-26-000103",
-   "COST",
-   "2026-10-22",
-   "F",
-   "D",
-   108.607
-  ],
-  [
-   "0000909832-26-000105",
-   "COST",
-   "2026-10-22",
-   "A",
-   "A",
-   1965
-  ],
-  [
-   "0000909832-26-000105",
-   "COST",
-   "2026-10-22",
-   "F",
-   "D",
-   90.23
-  ],
-  [
-   "0000909832-26-000105",
-   "COST",
-   "2026-10-22",
-   "F",
-   "D",
-   93.948
-  ],
-  [
-   "0000909832-26-000105",
-   "COST",
-   "2026-10-22",
-   "F",
-   "D",
-   101.536
-  ],
-  [
-   "0000909832-26-000105",
-   "COST",
-   "2026-10-22",
-   "F",
-   "D",
-   84.603
-  ],
-  [
-   "0000909832-26-000105",
-   "COST",
-   "2026-10-22",
-   "F",
-   "D",
-   166.451
-  ],
-  [
-   "0000909832-26-000107",
-   "COST",
-   "2026-10-22",
-   "A",
-   "A",
-   266
-  ],
-  [
-   "0000909832-26-000109",
-   "COST",
-   "2026-10-22",
-   "A",
-   "A",
-   266
-  ],
-  [
-   "0000909832-26-000111",
-   "COST",
-   "2026-10-22",
-   "A",
-   "A",
-   266
-  ],
-  [
-   "0000909832-26-000113",
-   "COST",
-   "2026-10-22",
-   "F",
-   "D",
-   59.988
-  ],
-  [
-   "0000909832-26-000113",
-   "COST",
-   "2026-10-22",
-   "F",
-   "D",
-   62.467
-  ],
-  [
-   "0000909832-26-000113",
-   "COST",
-   "2026-10-22",
-   "F",
-   "D",
-   55.774
-  ],
-  [
-   "0000909832-26-000113",
-   "COST",
-   "2026-10-22",
-   "F",
-   "D",
-   34.821
-  ],
-  [
-   "0000909832-26-000113",
-   "COST",
-   "2026-10-22",
-   "F",
-   "D",
-   46.711
-  ],
-  [
-   "0000909832-26-000115",
-   "COST",
-   "2026-10-22",
-   "A",
-   "A",
-   266
-  ],
-  [
-   "0000909832-26-000117",
-   "COST",
-   "2026-10-22",
-   "A",
-   "A",
-   266
-  ],
-  [
-   "0000909832-26-000119",
-   "COST",
-   "2026-10-22",
-   "F",
-   "D",
-   190.678
-  ],
-  [
-   "0000909832-26-000119",
-   "COST",
-   "2026-10-22",
-   "F",
-   "D",
-   396.177
-  ],
-  [
-   "0000909832-26-000119",
-   "COST",
-   "2026-10-22",
-   "F",
-   "D",
-   529.972
-  ],
-  [
-   "0000909832-26-000119",
-   "COST",
-   "2026-10-22",
-   "F",
-   "D",
-   442.688
-  ],
-  [
-   "0000909832-26-000119",
-   "COST",
-   "2026-10-22",
-   "F",
-   "D",
-   541.85
-  ],
-  [
-   "0000909832-26-000120",
-   "COST",
-   "2026-10-22",
-   "A",
-   "A",
-   266
-  ],
-  [
-   "0000909832-26-000121",
-   "COST",
-   "2026-10-22",
-   "A",
-   "A",
-   266
-  ],
-  [
-   "0000909832-26-000122",
-   "COST",
-   "2026-10-22",
-   "A",
-   "A",
-   266
-  ],
-  [
-   "0000909832-26-000123",
-   "COST",
-   "2026-10-22",
-   "A",
-   "A",
-   266
-  ],
-  [
-   "0000909832-26-000124",
-   "COST",
-   "2026-10-22",
-   "A",
-   "A",
-   13973
-  ],
-  [
-   "0000909832-26-000124",
-   "COST",
-   "2026-10-22",
-   "F",
-   "D",
-   1403.592
-  ],
-  [
-   "0000909832-26-000124",
-   "COST",
-   "2026-10-22",
-   "F",
-   "D",
-   1120.544
-  ],
-  [
-   "0000909832-26-000124",
-   "COST",
-   "2026-10-22",
-   "F",
-   "D",
-   1131.478
-  ],
-  [
-   "0000909832-26-000125",
-   "COST",
-   "2026-10-22",
-   "A",
-   "A",
-   6140
-  ],
-  [
-   "0000909832-26-000125",
-   "COST",
-   "2026-10-22",
-   "F",
-   "D",
-   313.451
-  ],
-  [
-   "0000909832-26-000125",
-   "COST",
-   "2026-10-22",
-   "F",
-   "D",
-   500.323
-  ],
-  [
-   "0000909832-26-000125",
-   "COST",
-   "2026-10-22",
-   "F",
-   "D",
-   816.968
-  ],
-  [
-   "0001128404-26-000006",
-   "CFR",
-   "2026-10-24",
-   "M",
-   "A",
-   20045
-  ],
-  [
-   "0001128404-26-000006",
-   "CFR",
-   "2026-10-24",
-   "F",
-   "D",
-   7888
-  ],
-  [
-   "0001388767-26-000006",
-   "CFR",
-   "2026-10-24",
-   "M",
-   "A",
-   2741
-  ],
-  [
-   "0001388767-26-000006",
-   "CFR",
-   "2026-10-24",
-   "F",
-   "D",
-   1079
-  ],
-  [
-   "0001388772-26-000004",
-   "CFR",
-   "2026-10-24",
-   "M",
-   "A",
-   4876
-  ],
-  [
-   "0001388772-26-000004",
-   "CFR",
-   "2026-10-24",
-   "F",
-   "D",
-   1919
-  ],
-  [
-   "0001649840-26-000004",
-   "CFR",
-   "2026-10-24",
-   "M",
-   "A",
-   3508
-  ],
-  [
-   "0001649840-26-000004",
-   "CFR",
-   "2026-10-24",
-   "F",
-   "D",
-   1381
-  ],
-  [
-   "0001695033-26-000004",
-   "CFR",
-   "2026-10-24",
-   "M",
-   "A",
-   4628
-  ],
-  [
-   "0001695033-26-000004",
-   "CFR",
-   "2026-10-24",
-   "F",
-   "D",
-   1822
-  ],
-  [
-   "0001767197-26-000006",
-   "CFR",
-   "2026-10-24",
-   "M",
-   "A",
-   3685
-  ],
-  [
-   "0001767197-26-000006",
-   "CFR",
-   "2026-10-24",
-   "F",
-   "D",
-   1451
-  ],
-  [
-   "0001883925-26-000006",
-   "CFR",
-   "2026-10-24",
-   "M",
-   "A",
-   3685
-  ],
-  [
-   "0001883925-26-000006",
-   "CFR",
-   "2026-10-24",
-   "F",
-   "D",
-   1451
-  ],
-  [
-   "0001960954-26-000004",
-   "CFR",
-   "2026-10-24",
-   "M",
-   "A",
-   2004
-  ],
-  [
-   "0001960954-26-000004",
-   "CFR",
-   "2026-10-24",
-   "F",
-   "D",
-   789
-  ],
-  [
-   "0002005471-26-000002",
-   "CFR",
-   "2026-10-24",
-   "M",
-   "A",
-   3125
-  ],
-  [
-   "0002005471-26-000002",
-   "CFR",
-   "2026-10-24",
-   "F",
-   "D",
-   1230
-  ],
-  [
-   "0002049881-26-000002",
-   "CFR",
-   "2026-10-24",
-   "M",
-   "A",
-   2004
-  ],
-  [
-   "0002049881-26-000002",
-   "CFR",
-   "2026-10-24",
-   "F",
-   "D",
-   789
-  ],
-  [
-   "0002050987-26-000002",
-   "CFR",
-   "2026-10-24",
-   "M",
-   "A",
-   707
-  ],
-  [
-   "0002050987-26-000002",
-   "CFR",
-   "2026-10-24",
-   "F",
-   "D",
-   173
-  ],
-  [
-   "0002066961-26-000002",
-   "CFR",
-   "2026-10-24",
-   "M",
-   "A",
-   707
-  ],
-  [
-   "0002066961-26-000002",
-   "CFR",
-   "2026-10-24",
-   "F",
-   "D",
-   272
-  ],
-  [
-   "0001193125-26-432280",
-   "CRBG",
-   "2026-10-22",
-   "P",
-   "A",
-   246440
-  ],
-  [
-   "0001749928-26-000007",
-   "CUBI",
-   "2026-10-24",
-   "F",
-   "D",
-   3332
-  ],
-  [
-   "0001628280-26-067278",
-   "EGP",
-   "2026-10-23",
-   "G",
-   "D",
-   125
-  ],
-  [
-   "0001628280-26-067278",
-   "EGP",
-   "2026-10-23",
-   "S",
-   "D",
-   1600
-  ],
-  [
-   "0001493152-26-048502",
-   "FIBK",
-   "2026-10-23",
-   "S",
-   "D",
-   825
-  ],
-  [
-   "0001493152-26-048502",
-   "FIBK",
-   "2026-10-26",
-   "S",
-   "D",
-   4175
-  ],
-  [
-   "0001178913-26-004847",
-   "FVRR",
-   "2026-10-25",
-   "A",
-   "A",
-   25951
-  ],
-  [
-   "0001910388-26-000012",
-   "GS",
-   "2026-10-22",
-   "S",
-   "D",
-   183
-  ],
-  [
-   "0001910388-26-000012",
-   "GS",
-   "2026-10-22",
-   "S",
-   "D",
-   67
-  ],
-  [
-   "0000905148-26-004561",
-   "GPI",
-   "2026-10-22",
-   "P",
-   "A",
-   120
-  ],
-  [
-   "0000905148-26-004561",
-   "GPI",
-   "2026-10-22",
-   "P",
-   "A",
-   1
-  ],
-  [
-   "0000905148-26-004561",
-   "GPI",
-   "2026-10-22",
-   "P",
-   "A",
-   164
-  ],
-  [
-   "0000905148-26-004561",
-   "GPI",
-   "2026-10-22",
-   "P",
-   "A",
-   160
-  ],
-  [
-   "0000905148-26-004561",
-   "GPI",
-   "2026-10-22",
-   "P",
-   "A",
-   120
-  ],
-  [
-   "0000905148-26-004561",
-   "GPI",
-   "2026-10-22",
-   "P",
-   "A",
-   563
-  ],
-  [
-   "0000905148-26-004561",
-   "GPI",
-   "2026-10-22",
-   "P",
-   "A",
-   9501
-  ],
-  [
-   "0000905148-26-004561",
-   "GPI",
-   "2026-10-22",
-   "P",
-   "A",
-   1907
-  ],
-  [
-   "0000905148-26-004561",
-   "GPI",
-   "2026-10-22",
-   "P",
-   "A",
-   500
-  ],
-  [
-   "0000905148-26-004561",
-   "GPI",
-   "2026-10-22",
-   "P",
-   "A",
-   339
-  ],
-  [
-   "0000905148-26-004561",
-   "GPI",
-   "2026-10-22",
-   "P",
-   "A",
-   9093
-  ],
-  [
-   "0000905148-26-004561",
-   "GPI",
-   "2026-10-22",
-   "P",
-   "A",
-   2659
-  ],
-  [
-   "0000905148-26-004561",
-   "GPI",
-   "2026-10-22",
-   "P",
-   "A",
-   18920
-  ],
-  [
-   "0000905148-26-004561",
-   "GPI",
-   "2026-10-22",
-   "P",
-   "A",
-   953
-  ],
-  [
-   "0000905148-26-004561",
-   "GPI",
-   "2026-10-23",
-   "P",
-   "A",
-   1190
-  ],
-  [
-   "0000905148-26-004561",
-   "GPI",
-   "2026-10-23",
-   "P",
-   "A",
-   823
-  ],
-  [
-   "0000905148-26-004561",
-   "GPI",
-   "2026-10-23",
-   "P",
-   "A",
-   1223
-  ],
-  [
-   "0000905148-26-004561",
-   "GPI",
-   "2026-10-23",
-   "P",
-   "A",
-   1196
-  ],
-  [
-   "0000905148-26-004561",
-   "GPI",
-   "2026-10-23",
-   "P",
-   "A",
-   5747
-  ],
-  [
-   "0000905148-26-004561",
-   "GPI",
-   "2026-10-23",
-   "P",
-   "A",
-   1720
-  ],
-  [
-   "0000905148-26-004561",
-   "GPI",
-   "2026-10-23",
-   "P",
-   "A",
-   1894
-  ],
-  [
-   "0000905148-26-004561",
-   "GPI",
-   "2026-10-23",
-   "P",
-   "A",
-   3405
-  ],
-  [
-   "0000905148-26-004561",
-   "GPI",
-   "2026-10-23",
-   "P",
-   "A",
-   8049
-  ],
-  [
-   "0000905148-26-004561",
-   "GPI",
-   "2026-10-23",
-   "P",
-   "A",
-   9282
-  ],
-  [
-   "0000905148-26-004561",
-   "GPI",
-   "2026-10-26",
-   "P",
-   "A",
-   6606
-  ],
-  [
-   "0000905148-26-004561",
-   "GPI",
-   "2026-10-26",
-   "P",
-   "A",
-   3720
-  ],
-  [
-   "0000905148-26-004561",
-   "GPI",
-   "2026-10-26",
-   "P",
-   "A",
-   2498
-  ],
-  [
-   "0000905148-26-004561",
-   "GPI",
-   "2026-10-26",
-   "P",
-   "A",
-   1577
-  ],
-  [
-   "0000905148-26-004561",
-   "GPI",
-   "2026-10-26",
-   "P",
-   "A",
-   4040
-  ],
-  [
-   "0000905148-26-004561",
-   "GPI",
-   "2026-10-26",
-   "P",
-   "A",
-   2030
-  ],
-  [
-   "0001193125-26-432207",
-   "THRM",
-   "2026-10-23",
-   "P",
-   "A",
-   5000
-  ],
-  [
-   "0001193125-26-432218",
-   "THRM",
-   "2026-10-23",
-   "P",
-   "A",
-   20000
-  ],
-  [
-   "0001784996-26-000105",
-   "GWRE",
-   "2026-10-26",
-   "S",
-   "D",
-   1200
-  ],
-  [
-   "0000950142-26-002851",
-   "HSY",
-   "2026-10-22",
-   "S",
-   "D",
-   363
-  ],
-  [
-   "0000950142-26-002851",
-   "HSY",
-   "2026-10-22",
-   "S",
-   "D",
-   102
-  ],
-  [
-   "0000950142-26-002851",
-   "HSY",
-   "2026-10-22",
-   "S",
-   "D",
-   417
-  ],
-  [
-   "0000950142-26-002851",
-   "HSY",
-   "2026-10-22",
-   "S",
-   "D",
-   522
-  ],
-  [
-   "0000950142-26-002851",
-   "HSY",
-   "2026-10-22",
-   "S",
-   "D",
-   482
-  ],
-  [
-   "0000950142-26-002851",
-   "HSY",
-   "2026-10-22",
-   "S",
-   "D",
-   4361
-  ],
-  [
-   "0000950142-26-002851",
-   "HSY",
-   "2026-10-22",
-   "S",
-   "D",
-   3753
-  ],
-  [
-   "0000950142-26-002851",
-   "HSY",
-   "2026-10-23",
-   "S",
-   "D",
-   5610
-  ],
-  [
-   "0000950142-26-002851",
-   "HSY",
-   "2026-10-23",
-   "S",
-   "D",
-   2073
-  ],
-  [
-   "0000950142-26-002851",
-   "HSY",
-   "2026-10-23",
-   "S",
-   "D",
-   298
-  ],
-  [
-   "0000950142-26-002851",
-   "HSY",
-   "2026-10-23",
-   "S",
-   "D",
-   1160
-  ],
-  [
-   "0000950142-26-002851",
-   "HSY",
-   "2026-10-23",
-   "S",
-   "D",
-   491
-  ],
-  [
-   "0000950142-26-002851",
-   "HSY",
-   "2026-10-23",
-   "S",
-   "D",
-   209
-  ],
-  [
-   "0000950142-26-002851",
-   "HSY",
-   "2026-10-23",
-   "S",
-   "D",
-   159
-  ],
-  [
-   "0001274559-26-000007",
-   "ISRG",
-   "2026-10-23",
-   "S",
-   "D",
-   1078
-  ],
-  [
-   "0001277620-26-000009",
-   "ISRG",
-   "2026-10-23",
-   "M",
-   "A",
-   1150
-  ],
-  [
-   "0001277620-26-000009",
-   "ISRG",
-   "2026-10-23",
-   "S",
-   "D",
-   1150
-  ],
-  [
-   "0001280628-26-000016",
-   "ISRG",
-   "2026-10-23",
-   "S",
-   "D",
-   20095
-  ],
-  [
-   "0001897970-26-000010",
-   "ISRG",
-   "2026-10-23",
-   "M",
-   "A",
-   307
-  ],
-  [
-   "0001897970-26-000010",
-   "ISRG",
-   "2026-10-23",
-   "M",
-   "A",
-   307
-  ],
-  [
-   "0001897970-26-000010",
-   "ISRG",
-   "2026-10-23",
-   "M",
-   "A",
-   312
-  ],
-  [
-   "0001897970-26-000010",
-   "ISRG",
-   "2026-10-23",
-   "M",
-   "A",
-   406
-  ],
-  [
-   "0001897970-26-000010",
-   "ISRG",
-   "2026-10-23",
-   "M",
-   "A",
-   406
-  ],
-  [
-   "0001897970-26-000010",
-   "ISRG",
-   "2026-10-23",
-   "M",
-   "A",
-   567
-  ],
-  [
-   "0001897970-26-000010",
-   "ISRG",
-   "2026-10-23",
-   "M",
-   "A",
-   567
-  ],
-  [
-   "0001897970-26-000010",
-   "ISRG",
-   "2026-10-23",
-   "M",
-   "A",
-   262
-  ],
-  [
-   "0001897970-26-000010",
-   "ISRG",
-   "2026-10-23",
-   "M",
-   "A",
-   263
-  ],
-  [
-   "0001897970-26-000010",
-   "ISRG",
-   "2026-10-23",
-   "M",
-   "A",
-   325
-  ],
-  [
-   "0001897970-26-000010",
-   "ISRG",
-   "2026-10-23",
-   "M",
-   "A",
-   325
-  ],
-  [
-   "0001897970-26-000010",
-   "ISRG",
-   "2026-10-23",
-   "S",
-   "D",
-   4047
-  ],
-  [
-   "0001731729-26-000008",
-   "ITGR",
-   "2026-10-24",
-   "M",
-   "A",
-   2514
-  ],
-  [
-   "0001731729-26-000008",
-   "ITGR",
-   "2026-10-24",
-   "F",
-   "D",
-   990
-  ],
-  [
-   "0001628280-26-067340",
-   "LUNR",
-   "2026-10-22",
-   "A",
-   "A",
-   11798
-  ],
-  [
-   "0001123292-26-001426",
-   "IRDM",
-   "2026-10-22",
-   "G",
-   "D",
-   42800
-  ],
-  [
-   "0001978134-26-000006",
-   "JBLU",
-   "2026-10-22",
-   "M",
-   "A",
-   27777
-  ],
-  [
-   "0001978134-26-000006",
-   "JBLU",
-   "2026-10-22",
-   "F",
-   "D",
-   11195
-  ],
-  [
-   "0001140361-26-040789",
-   "KKR",
-   "2026-10-26",
-   "A",
-   "A",
-   163
-  ],
-  [
-   "0001343600-26-000015",
-   "LRCX",
-   "2026-10-23",
-   "M",
-   "A",
-   31400
-  ],
-  [
-   "0001343600-26-000015",
-   "LRCX",
-   "2026-10-23",
-   "S",
-   "D",
-   31400
-  ],
-  [
-   "0001621228-26-000008",
-   "MLKN",
-   "2026-10-22",
-   "M",
-   "A",
-   4887
-  ],
-  [
-   "0001621228-26-000008",
-   "MLKN",
-   "2026-10-22",
-   "F",
-   "D",
-   2214.306
-  ],
-  [
-   "0001990106-26-000026",
-   "CART",
-   "2026-10-22",
-   "M",
-   "A",
-   18390
-  ],
-  [
-   "0001990106-26-000026",
-   "CART",
-   "2026-10-22",
-   "S",
-   "D",
-   15382
-  ],
-  [
-   "0001990106-26-000026",
-   "CART",
-   "2026-10-22",
-   "S",
-   "D",
-   3008
-  ],
-  [
-   "0002022050-26-000011",
-   "CART",
-   "2026-10-23",
-   "S",
-   "D",
-   50000
-  ],
-  [
-   "0002082930-26-000018",
-   "CART",
-   "2026-10-23",
-   "S",
-   "D",
-   24060
-  ],
-  [
-   "0000938885-26-000016",
-   "NYT",
-   "2026-10-22",
-   "A",
-   "A",
-   111
-  ],
-  [
-   "0001193074-26-000013",
-   "NYT",
-   "2026-10-22",
-   "A",
-   "A",
-   184
-  ],
-  [
-   "0001214659-26-013230",
-   "NYT",
-   "2026-10-22",
-   "A",
-   "A",
-   73
-  ],
-  [
-   "0001214659-26-013232",
-   "NYT",
-   "2026-10-22",
-   "A",
-   "A",
-   32
-  ],
-  [
-   "0001497570-26-000016",
-   "NYT",
-   "2026-10-22",
-   "A",
-   "A",
-   116
-  ],
-  [
-   "0001641294-26-000011",
-   "NYT",
-   "2026-10-22",
-   "A",
-   "A",
-   184
-  ],
-  [
-   "0001753365-26-000004",
-   "NYT",
-   "2026-10-22",
-   "A",
-   "A",
-   103
-  ],
-  [
-   "0001786769-26-000014",
-   "NYT",
-   "2026-10-22",
-   "A",
-   "A",
-   71
-  ],
-  [
-   "0001842720-26-000012",
-   "NYT",
-   "2026-10-22",
-   "A",
-   "A",
-   38
-  ],
-  [
-   "0001847776-26-000014",
-   "NYT",
-   "2026-10-22",
-   "A",
-   "A",
-   65
-  ],
-  [
-   "0001789109-26-000005",
-   "CASH",
-   "2026-10-23",
-   "D",
-   "D",
-   9113
-  ],
-  [
-   "0000080424-26-000260",
-   "PG",
-   "2026-10-23",
-   "S",
-   "D",
-   4331
-  ],
-  [
-   "0000080424-26-000261",
-   "PG",
-   "2026-10-23",
-   "S",
-   "D",
-   4181
-  ],
-  [
-   "0000080424-26-000263",
-   "PG",
-   "2026-10-23",
-   "M",
-   "A",
-   35000
-  ],
-  [
-   "0000080424-26-000263",
-   "PG",
-   "2026-10-23",
-   "S",
-   "D",
-   35000
-  ],
-  [
-   "0000080661-26-000369",
-   "PGR",
-   "2026-10-22",
-   "S",
-   "D",
-   1225
-  ],
-  [
-   "0001597870-26-000023",
-   "PCTY",
-   "2026-10-22",
-   "S",
-   "D",
-   8080
-  ],
-  [
-   "0001597870-26-000023",
-   "PCTY",
-   "2026-10-23",
-   "S",
-   "D",
-   10398
-  ],
-  [
-   "0001597870-26-000023",
-   "PCTY",
-   "2026-10-23",
-   "S",
-   "D",
-   2448
-  ],
-  [
-   "0001944970-26-000031",
-   "PENG",
-   "2026-10-23",
-   "S",
-   "D",
-   869
-  ],
-  [
-   "0001343352-26-000027",
-   "POST",
-   "2026-10-22",
-   "A",
-   "A",
-   40710
-  ],
-  [
-   "0001343352-26-000027",
-   "POST",
-   "2026-10-22",
-   "F",
-   "D",
-   17933
-  ],
-  [
-   "0001540021-26-000002",
-   "POST",
-   "2026-10-22",
-   "A",
-   "A",
-   118919
-  ],
-  [
-   "0001540021-26-000002",
-   "POST",
-   "2026-10-22",
-   "F",
-   "D",
-   52384
-  ],
-  [
-   "0001557413-26-000002",
-   "POST",
-   "2026-10-22",
-   "A",
-   "A",
-   42349
-  ],
-  [
-   "0001557413-26-000002",
-   "POST",
-   "2026-10-22",
-   "F",
-   "D",
-   18655
-  ],
-  [
-   "0001730096-26-000002",
-   "POST",
-   "2026-10-22",
-   "A",
-   "A",
-   38441
-  ],
-  [
-   "0001730096-26-000002",
-   "POST",
-   "2026-10-22",
-   "F",
-   "D",
-   17530
-  ],
-  [
-   "0001882375-26-000002",
-   "POST",
-   "2026-10-22",
-   "A",
-   "A",
-   40962
-  ],
-  [
-   "0001882375-26-000002",
-   "POST",
-   "2026-10-22",
-   "F",
-   "D",
-   18533
-  ],
-  [
-   "0001954094-26-000002",
-   "POST",
-   "2026-10-22",
-   "A",
-   "A",
-   18024
-  ],
-  [
-   "0001954094-26-000002",
-   "POST",
-   "2026-10-22",
-   "F",
-   "D",
-   7940
-  ],
-  [
-   "0001225208-26-008499",
-   "SIGI",
-   "2026-10-26",
-   "S",
-   "D",
-   3691
-  ],
-  [
-   "0000310354-26-000102",
-   "SXI",
-   "2026-10-22",
-   "A",
-   "A",
-   617
-  ],
-  [
-   "0000310354-26-000104",
-   "SXI",
-   "2026-10-22",
-   "A",
-   "A",
-   617
-  ],
-  [
-   "0000310354-26-000106",
-   "SXI",
-   "2026-10-22",
-   "A",
-   "A",
-   617
-  ],
-  [
-   "0000310354-26-000108",
-   "SXI",
-   "2026-10-22",
-   "A",
-   "A",
-   617
-  ],
-  [
-   "0000310354-26-000110",
-   "SXI",
-   "2026-10-22",
-   "A",
-   "A",
-   617
-  ],
-  [
-   "0000310354-26-000112",
-   "SXI",
-   "2026-10-22",
-   "A",
-   "A",
-   617
-  ],
-  [
-   "0001628280-26-067360",
-   "STC",
-   "2026-10-23",
-   "P",
-   "A",
-   2000
-  ],
-  [
-   "0001628280-26-067362",
-   "STC",
-   "2026-10-23",
-   "P",
-   "A",
-   2000
-  ],
-  [
-   "0001628280-26-067363",
-   "STC",
-   "2026-10-23",
-   "P",
-   "A",
-   1000
-  ],
-  [
-   "0001628280-26-067363",
-   "STC",
-   "2026-10-23",
-   "P",
-   "A",
-   1000
-  ],
-  [
-   "0001511998-26-000007",
-   "SSB",
-   "2026-10-26",
-   "M",
-   "A",
-   2183
-  ],
-  [
-   "0001511998-26-000007",
-   "SSB",
-   "2026-10-26",
-   "F",
-   "D",
-   1988
-  ],
-  [
-   "0001608560-26-000014",
-   "UCB",
-   "2026-10-26",
-   "S",
-   "D",
-   1339
-  ],
-  [
-   "0001608560-26-000014",
-   "UCB",
-   "2026-10-26",
-   "S",
-   "D",
-   6
-  ],
-  [
-   "0001106578-26-000171",
-   "UTHR",
-   "2026-10-23",
-   "M",
-   "A",
-   9500
-  ],
-  [
-   "0001106578-26-000171",
-   "UTHR",
-   "2026-10-23",
-   "S",
-   "D",
-   200
-  ],
-  [
-   "0001106578-26-000171",
-   "UTHR",
-   "2026-10-23",
-   "S",
-   "D",
-   700
-  ],
-  [
-   "0001106578-26-000171",
-   "UTHR",
-   "2026-10-23",
-   "S",
-   "D",
-   1038
-  ],
-  [
-   "0001106578-26-000171",
-   "UTHR",
-   "2026-10-23",
-   "S",
-   "D",
-   1017
-  ],
-  [
-   "0001106578-26-000171",
-   "UTHR",
-   "2026-10-23",
-   "S",
-   "D",
-   1650
-  ],
-  [
-   "0001106578-26-000171",
-   "UTHR",
-   "2026-10-23",
-   "S",
-   "D",
-   1732
-  ],
-  [
-   "0001106578-26-000171",
-   "UTHR",
-   "2026-10-23",
-   "S",
-   "D",
-   427
-  ],
-  [
-   "0001106578-26-000171",
-   "UTHR",
-   "2026-10-23",
-   "S",
-   "D",
-   676
-  ],
-  [
-   "0001106578-26-000171",
-   "UTHR",
-   "2026-10-23",
-   "S",
-   "D",
-   778
-  ],
-  [
-   "0001106578-26-000171",
-   "UTHR",
-   "2026-10-23",
-   "S",
-   "D",
-   542
-  ],
-  [
-   "0001106578-26-000171",
-   "UTHR",
-   "2026-10-23",
-   "S",
-   "D",
-   740
-  ],
-  [
-   "0002127293-26-000013",
-   "PATH",
-   "2026-10-22",
-   "S",
-   "D",
-   29565
-  ],
-  [
-   "0001822516-26-000007",
-   "WAY",
-   "2026-10-23",
-   "F",
-   "D",
-   3409
   ],
   [
    "0001783147-26-000013",
@@ -34416,22 +25762,6 @@
    "S",
    "D",
    2500
-  ],
-  [
-   "0000899140-26-001170",
-   "DCOM",
-   "2026-10-23",
-   "S",
-   "D",
-   31146
-  ],
-  [
-   "0000899140-26-001171",
-   "DCOM",
-   "2026-10-27",
-   "S",
-   "D",
-   12926
   ],
   [
    "0001610717-26-000453",
@@ -88354,14 +79684,6 @@
    1500
   ],
   [
-   "0001194348-26-000010",
-   "DCOM",
-   "2026-10-26",
-   "S",
-   "D",
-   1755
-  ],
-  [
    "0001832614-26-000044",
    "DASH",
    "2026-12-02",
@@ -100496,14 +91818,6 @@
    "P",
    "A",
    59911
-  ],
-  [
-   "0001213900-26-126134",
-   "LRN",
-   "2026-10-22",
-   "A",
-   "A",
-   603
   ],
   [
    "0000946581-26-000108",
