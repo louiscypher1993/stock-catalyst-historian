@@ -1,6 +1,6 @@
 {
   "_note": "symbol -> ClinicalTrials.gov v2 active-trial snapshot (lead-sponsor search, 4 active statuses). Free/no-auth. POINT-IN-TIME SNAPSHOT ONLY -- API has no history endpoint; diff successive snapshots to detect real status changes. Rebuild via buildClinicalTrials.ts.",
-  "_built": "2026-12-13",
+  "_built": "2026-12-20",
   "_activeStatusesQueried": [
     "RECRUITING",
     "ACTIVE_NOT_RECRUITING",
@@ -24,42 +24,42 @@
     "ABBV": {
       "companyName": "AbbVie Inc.",
       "queryUsed": "AbbVie",
-      "activeTrialsCount": 241,
+      "activeTrialsCount": 242,
       "recentTrials": [
         {
-          "nctId": "NCT07005102",
+          "nctId": "NCT07956923",
           "status": "RECRUITING",
-          "date": "2026-12-10",
-          "title": "A Study to Assess Adverse Events, Change in Disease Activity of Intravenous Telisotuzumab Adizutecan in Combination With Osimertinib as First-Line Treatment in Adult Participants With Locally Advanced Unresectable or Metastatic EGFR-Mutated Non-Squamous Non-Small Cell Lung Cancer",
-          "phase": "PHASE2/PHASE3"
-        },
-        {
-          "nctId": "NCT07985354",
-          "status": "NOT_YET_RECRUITING",
-          "date": "2026-12-10",
-          "title": "A Study to Evaluate the Efficacy, Safety, and Tolerability of Upadacitinib Add-On to Risankizumab or Upadacitinib Monotherapy in Adult Participants With Crohn's Disease With Risankizumab Inadequate Response",
-          "phase": "PHASE4"
-        },
-        {
-          "nctId": "NCT07772492",
-          "status": "RECRUITING",
-          "date": "2026-12-10",
-          "title": "A Study to Evaluate the Safety and Effectiveness of Upadacitinib in Pediatric Participants With Alopecia Areata",
-          "phase": "PHASE3"
-        },
-        {
-          "nctId": "NCT06972446",
-          "status": "RECRUITING",
-          "date": "2026-12-10",
-          "title": "A Study to Evaluate Different Targeted Therapies for Patients With Rheumatoid Arthritis",
+          "date": "2026-12-17",
+          "title": "Study of Subcutaneous ABBV-295 to Assess Adverse Events and Change in Disease Activity in Adults With Obesity or Overweight",
           "phase": "PHASE2"
         },
         {
-          "nctId": "NCT07985445",
+          "nctId": "NCT07998094",
           "status": "NOT_YET_RECRUITING",
-          "date": "2026-12-10",
-          "title": "A Study to Assess Adverse Events and Change in Disease Activity of Subcutaneous Injection of Zumilokibart Alone and With Topical Corticosteroids in Adults and Adolescents With Moderate-to-Severe Atopic Dermatitis",
-          "phase": "PHASE3"
+          "date": "2026-12-16",
+          "title": "Biomarker Study of Targeted Advanced Therapies in Adults With Moderately to Severely Active Ulcerative Colitis",
+          "phase": "PHASE1"
+        },
+        {
+          "nctId": "NCT05862012",
+          "status": "RECRUITING",
+          "date": "2026-12-15",
+          "title": "Study of ISB 2001 in Relapsed/Refractory Multiple Myeloma (TRIgnite-1)",
+          "phase": "PHASE1"
+        },
+        {
+          "nctId": "NCT07933497",
+          "status": "RECRUITING",
+          "date": "2026-12-15",
+          "title": "M4 Receptor PET Radioligand Validation Study in Healthy Adults",
+          "phase": "EARLY_PHASE1"
+        },
+        {
+          "nctId": "NCT07991789",
+          "status": "RECRUITING",
+          "date": "2026-12-14",
+          "title": "A Study to Assess the Effectiveness and Safety of Multimodal Lower Face Contouring With BOTOX and JUVÉDERM Products in Chinese Adult Participants",
+          "phase": "PHASE4"
         }
       ]
     },
@@ -69,39 +69,39 @@
       "activeTrialsCount": 212,
       "recentTrials": [
         {
-          "nctId": "NCT07987681",
-          "status": "NOT_YET_RECRUITING",
-          "date": "2026-12-11",
-          "title": "A Phase 1, Multi-part Study to Evaluate the Drug-levels, Safety, Tolerability, and Drug Effects of BMS-986458 in Healthy Participants",
-          "phase": "PHASE1"
+          "nctId": "NCT07100080",
+          "status": "RECRUITING",
+          "date": "2026-12-18",
+          "title": "Study of Izalontamab Brengitecan (BMS-986507) Versus Platinum-based Chemotherapy With or Without Amivantamab for EGFR-mutated Non-small Cell Lung Cancer After Failure of EGFR TKI Therapy (IZABRIGHT-Lung01)",
+          "phase": "PHASE2/PHASE3"
         },
         {
-          "nctId": "NCT06929273",
+          "nctId": "NCT07680790",
           "status": "RECRUITING",
-          "date": "2026-12-10",
-          "title": "A Study to Assess the Long-term Safety of KarXT for the Treatment of Manic Episodes in Bipolar-I Disorder (BALSAM-3)",
+          "date": "2026-12-18",
+          "title": "Study of Izalontamab Brengitecan (BMS-986507) in Combination With Osimertinib Versus Osimertinib Monotherapy or Osimertinib in Combination With Platinum-based Chemotherapy for EGFRmt Non-small Cell Lung Cancer (IZABRIGHT-Lung02)",
           "phase": "PHASE3"
         },
         {
-          "nctId": "NCT07873931",
+          "nctId": "NCT07780383",
           "status": "RECRUITING",
-          "date": "2026-12-10",
-          "title": "A Study of BMS-986553 in Participants With Refractory Autoimmune Diseases",
+          "date": "2026-12-18",
+          "title": "A Study to Evaluate the Drug Levels, Absolute Bioavailability, Safety, Tolerability, and Immunogenicity of Single-Dose of BMS-986446 in Healthy Adults After Single-dose Administration, and Participants With Early Alzheimer's Disease After Multiple Dose Administration",
           "phase": "PHASE1"
         },
         {
-          "nctId": "NCT07603557",
-          "status": "NOT_YET_RECRUITING",
-          "date": "2026-12-10",
-          "title": "Study of Zola-cel (BMS-986353), in Participants With Autoimmune Cytopenia (Breakfree-AiCE)",
-          "phase": "PHASE2"
+          "nctId": "NCT07063745",
+          "status": "RECRUITING",
+          "date": "2026-12-18",
+          "title": "A Study to Compare the Combination of Navlimetostat (BMS-986504) With Pembrolizumab and Chemotherapy Versus Placebo Plus Pembrolizumab and Chemotherapy in First-line Metastatic Non-small Cell Lung Cancer Participants With Homozygous MTAP Deletion",
+          "phase": "PHASE2/PHASE3"
         },
         {
-          "nctId": "NCT04895709",
+          "nctId": "NCT07772531",
           "status": "RECRUITING",
-          "date": "2026-12-10",
-          "title": "A Study of BMS-986340 as Monotherapy and as Combination Therapy in Participants With Advanced Solid Tumors",
-          "phase": "PHASE1/PHASE2"
+          "date": "2026-12-18",
+          "title": "A Study to Evaluate BMS-986511 in Adults With Major Depressive Disorder",
+          "phase": "PHASE2"
         }
       ]
     },
@@ -118,17 +118,17 @@
           "phase": "PHASE2"
         },
         {
-          "nctId": "NCT07123779",
-          "status": "RECRUITING",
-          "date": "2026-10-30",
-          "title": "HS235 Study in Overweight and Obese Participants With Combined Pre and Post-Capillary Pulmonary Hypertension Due to Heart Failure With Preserved Ejection Fraction",
-          "phase": "PHASE1/PHASE2"
-        },
-        {
           "nctId": "NCT07143448",
           "status": "RECRUITING",
           "date": "2026-10-30",
           "title": "A Study of HS235 for Treatment of Pulmonary Arterial Hypertension (PAH) in Adults",
+          "phase": "PHASE1/PHASE2"
+        },
+        {
+          "nctId": "NCT07123779",
+          "status": "RECRUITING",
+          "date": "2026-10-30",
+          "title": "HS235 Study in Overweight and Obese Participants With Combined Pre and Post-Capillary Pulmonary Hypertension Due to Heart Failure With Preserved Ejection Fraction",
           "phase": "PHASE1/PHASE2"
         },
         {
@@ -143,167 +143,167 @@
     "JNJ": {
       "companyName": "Johnson & Johnson",
       "queryUsed": "Johnson & Johnson",
-      "activeTrialsCount": 24,
+      "activeTrialsCount": 22,
       "recentTrials": [
-        {
-          "nctId": "NCT06665295",
-          "status": "RECRUITING",
-          "date": "2026-12-08",
-          "title": "THRIVE-CAR-T Digital App",
-          "phase": "NA"
-        },
         {
           "nctId": "NCT06510205",
           "status": "RECRUITING",
-          "date": "2026-12-07",
+          "date": "2026-12-18",
           "title": "The Study is an Observational Post-market Follow-up Program to Evaluate Long Term (5 Years) Safety of Mentor Breast Implants in Chinese Population",
           "phase": ""
         },
         {
-          "nctId": "NCT04892173",
+          "nctId": "NCT06116786",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "date": "2026-12-18",
+          "title": "A Study of JNJ-86974680 in Participants With Advanced Non-small Cell Lung Cancer",
+          "phase": "PHASE1"
+        },
+        {
+          "nctId": "NCT07228312",
           "status": "RECRUITING",
-          "date": "2026-12-04",
-          "title": "JNJ-90301900 (NBTXR3) Activated by Radiotherapy With or Without Cetuximab in LA-HNSCC",
-          "phase": "PHASE3"
+          "date": "2026-12-18",
+          "title": "A Study of Choydar Flow-Directed Mesh Stent in the Treatment of Unruptured Intracranial Aneurysms",
+          "phase": ""
         },
         {
           "nctId": "NCT06667908",
           "status": "RECRUITING",
-          "date": "2026-12-04",
+          "date": "2026-12-18",
           "title": "A Study of JNJ-90301900 in Combination With Chemoradiation Followed by Consolidation Immunotherapy for Non-Small Cell Lung Cancer (NSCLC)",
           "phase": "PHASE2"
         },
         {
-          "nctId": "NCT07525141",
-          "status": "RECRUITING",
-          "date": "2026-12-02",
-          "title": "A Study of JNJ-1761981 in Participants With Solid Tumors",
-          "phase": "PHASE1"
+          "nctId": "NCT07030517",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "date": "2026-12-18",
+          "title": "A Study to Assess Safety of Teclistamab in Indian Participants With Relapsed and Refractory Multiple Myeloma",
+          "phase": "PHASE4"
         }
       ]
     },
     "LLY": {
       "companyName": "Eli Lilly and Company",
       "queryUsed": "Eli Lilly",
-      "activeTrialsCount": 245,
+      "activeTrialsCount": 246,
       "recentTrials": [
         {
-          "nctId": "NCT07202884",
-          "status": "ACTIVE_NOT_RECRUITING",
-          "date": "2026-12-11",
-          "title": "A Study of Orforglipron in Female Participants With Stress Urinary Incontinence Who Have Obesity or Overweight",
-          "phase": "PHASE3"
-        },
-        {
-          "nctId": "NCT07213791",
-          "status": "RECRUITING",
-          "date": "2026-12-11",
-          "title": "A Study of LY4337713 in Participants With FAP-Positive Solid Tumors",
-          "phase": "PHASE1"
-        },
-        {
-          "nctId": "NCT05738486",
-          "status": "ACTIVE_NOT_RECRUITING",
-          "date": "2026-12-11",
-          "title": "A Study of Different Donanemab (LY3002813) Dosing Regimens in Adults With Early Alzheimer's Disease (TRAILBLAZER-ALZ 6)",
-          "phase": "PHASE3"
-        },
-        {
-          "nctId": "NCT07985237",
+          "nctId": "NCT08003983",
           "status": "NOT_YET_RECRUITING",
-          "date": "2026-12-10",
-          "title": "A Study of LY5775377 in Adult Participants With Advanced Solid Tumors",
+          "date": "2026-12-18",
+          "title": "A Study to Evaluate Efficacy of LY3985297 in Systemic Lupus Erythematosus With Active Skin Manifestations",
+          "phase": "PHASE2"
+        },
+        {
+          "nctId": "NCT07803744",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "date": "2026-12-18",
+          "title": "A Study of Tirzepatide (LY3298176) in Participants With Type 1 Diabetes Mellitus and Overweight or Obesity",
           "phase": "PHASE1"
         },
         {
-          "nctId": "NCT06164730",
+          "nctId": "NCT06657768",
           "status": "RECRUITING",
-          "date": "2026-12-09",
-          "title": "A Study of VERVE-102 in Patients With Familial Hypercholesterolemia or Premature Coronary Artery Disease",
+          "date": "2026-12-18",
+          "title": "A Study of LY4006895 in Healthy Participants With Early Symptomatic Alzheimer's Disease (AD)",
           "phase": "PHASE1"
+        },
+        {
+          "nctId": "NCT07665879",
+          "status": "RECRUITING",
+          "date": "2026-12-18",
+          "title": "A Study of Eloralintide (LY3841136) in Participants With Overweight or Obesity",
+          "phase": "PHASE1"
+        },
+        {
+          "nctId": "NCT05735483",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "date": "2026-12-18",
+          "title": "A Study to Assess the Long-Term Safety and Efficacy of Lebrikizumab (LY3650150) in Participants 6 Months to <18 Years of Age With Moderate-to-Severe Atopic Dermatitis",
+          "phase": "PHASE3"
         }
       ]
     },
     "MRK": {
       "companyName": "Merck & Co., Inc.",
       "queryUsed": "Merck",
-      "activeTrialsCount": 255,
+      "activeTrialsCount": 253,
       "recentTrials": [
         {
-          "nctId": "NCT06818643",
+          "nctId": "NCT06596694",
           "status": "ACTIVE_NOT_RECRUITING",
-          "date": "2026-12-11",
-          "title": "A Study to Evaluate the Safety and Efficacy of MK-3120 in Participants With Advanced Solid Tumors (MK-3120-002)",
+          "date": "2026-12-18",
+          "title": "Study of Patritumab Deruxtecan in Participants With Gastrointestinal Cancers (MK-1022-011) (HERTHENA-PanTumor02)",
           "phase": "PHASE1/PHASE2"
         },
         {
-          "nctId": "NCT06780098",
+          "nctId": "NCT06395103",
           "status": "RECRUITING",
-          "date": "2026-12-11",
-          "title": "Substudy 01I: A Study of Investigational Agents in Participants With Previously Treated Stage IV Squamous Non-small Cell Lung Cancer (NSCLC) (MK-3475-01I/KEYMAKER-U01I)",
+          "date": "2026-12-18",
+          "title": "Substudy 01A: Zilovertamab Vedotin in Pediatric and Young Adult Participants With Hematologic Malignancies or Solid Tumors (MK-9999-01A/LIGHTBEAM-U01)",
+          "phase": "PHASE1/PHASE2"
+        },
+        {
+          "nctId": "NCT07499362",
+          "status": "RECRUITING",
+          "date": "2026-12-18",
+          "title": "Study of Pimicotinib in Japanese Participants With Tenosynovial Giant Cell Tumor (TGCT) (J-MANEUVER)",
           "phase": "PHASE2"
         },
         {
-          "nctId": "NCT07917754",
+          "nctId": "NCT07340827",
           "status": "RECRUITING",
-          "date": "2026-12-11",
-          "title": "A Clinical Trial of MK-1045 With Zilovertamab Vedotin in Participants With Diffuse Large B-cell Lymphoma (MK-1045-010)",
-          "phase": "PHASE2/PHASE3"
+          "date": "2026-12-18",
+          "title": "A Study to Compare the Efficacy and Safety of Follitropin Alfa/Lutropin Alfa Versus hMG in Japanese Participants With LH and FSH Deficiency Undergoing ART (HINATA)",
+          "phase": "PHASE3"
         },
         {
-          "nctId": "NCT05067283",
+          "nctId": "NCT07209111",
           "status": "RECRUITING",
-          "date": "2026-12-10",
-          "title": "A Study of Calderasib (MK-1084) in KRAS Mutant Advanced Solid Tumors (MK-1084-001)",
-          "phase": "PHASE1"
-        },
-        {
-          "nctId": "NCT07801027",
-          "status": "RECRUITING",
-          "date": "2026-12-10",
-          "title": "A Trial of Pembrolizumab With Chemotherapy or Chemoradiotherapy in Participants From India With Different Types of Cancer (MK-3475-G44/KEYNOTE-G44)",
-          "phase": "PHASE4"
+          "date": "2026-12-18",
+          "title": "A Clinical Study of Calderasib (MK-1084) in People With Advanced Solid Tumors (MK-1084-014)",
+          "phase": "PHASE2"
         }
       ]
     },
     "NVO": {
       "companyName": "Novo Nordisk A/S",
       "queryUsed": "Novo Nordisk",
-      "activeTrialsCount": 159,
+      "activeTrialsCount": 157,
       "recentTrials": [
         {
-          "nctId": "NCT07988786",
-          "status": "NOT_YET_RECRUITING",
-          "date": "2026-12-11",
-          "title": "Research Study to Compare Blood Levels of Cagrilintide After Multiple Doses of Different Versions of Cagrilintide in Adults With Overweight or Obesity",
-          "phase": "PHASE1"
-        },
-        {
-          "nctId": "NCT07710729",
+          "nctId": "NCT06298955",
           "status": "ACTIVE_NOT_RECRUITING",
-          "date": "2026-12-11",
-          "title": "A Research Study Looking Into How UBT251 Works With Birth Control Tablets and Emptying of the Stomach in Women With Excess Body Weight Not Able to Become Pregnant",
-          "phase": "PHASE1"
+          "date": "2026-12-18",
+          "title": "Long-Term Safety, Tolerability and Efficacy of OMS906 in Paroxysmal Nocturnal Hemoglobinuria",
+          "phase": "PHASE2"
         },
         {
-          "nctId": "NCT07710768",
+          "nctId": "NCT07557953",
           "status": "ACTIVE_NOT_RECRUITING",
-          "date": "2026-12-11",
-          "title": "A Research Study on How UBT251 Affects Levels of Midazolam, Caffeine and Warfarin in the Blood of Participants With Excess Body Weight",
+          "date": "2026-12-17",
+          "title": "A Research Study Looking Into How Cagrilintide Influences Food Intake and Appetite in People With Overweight or Obesity",
           "phase": "PHASE1"
         },
         {
-          "nctId": "NCT07770841",
-          "status": "RECRUITING",
-          "date": "2026-12-10",
-          "title": "Research Study on How Well Oral Semaglutide Works for Weight Loss in Adults With Excess Body Weight",
+          "nctId": "NCT07011667",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "date": "2026-12-17",
+          "title": "A Research Study to Look at How Well CagriSema Helps People Living With Obesity Lose Weight and Maintain Weight Loss in the Long-term",
           "phase": "PHASE3"
         },
         {
-          "nctId": "NCT07720271",
+          "nctId": "NCT07282613",
           "status": "RECRUITING",
-          "date": "2026-12-10",
-          "title": "AMAZE 9: A Research Study Investigating How Well Zenagamtide Tablets Help People With Excess Body Weight Lose Weight",
+          "date": "2026-12-17",
+          "title": "A Research Study to See How Much CagriSema Lowers Blood Sugar and Body Weight Compared to Placebo in Children and Adolescents With Type 2 Diabetes",
+          "phase": "PHASE3"
+        },
+        {
+          "nctId": "NCT07220642",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "date": "2026-12-17",
+          "title": "Weight Loss in People Living With Overweight or Obesity Following Treatment With Cagrilintide",
           "phase": "PHASE3"
         }
       ]
@@ -311,168 +311,168 @@
     "NVS": {
       "companyName": "Novartis AG",
       "queryUsed": "Novartis",
-      "activeTrialsCount": 360,
+      "activeTrialsCount": 359,
       "recentTrials": [
         {
-          "nctId": "NCT04939610",
-          "status": "ACTIVE_NOT_RECRUITING",
-          "date": "2026-12-11",
-          "title": "A Study of 177Lu-FAP-2286 in Advanced Solid Tumors",
-          "phase": "PHASE1/PHASE2"
-        },
-        {
-          "nctId": "NCT07821411",
-          "status": "ACTIVE_NOT_RECRUITING",
-          "date": "2026-12-11",
-          "title": "A Real-World Study of Ofatumumab in Multiple Sclerosis Patients in Germany and Japan",
-          "phase": ""
-        },
-        {
-          "nctId": "NCT07938411",
+          "nctId": "NCT02445222",
           "status": "RECRUITING",
-          "date": "2026-12-11",
-          "title": "A Study to Assess the Effect of Pacibekitug on Major Cardiovascular Events in Patients After a Myocardial Infarction",
+          "date": "2026-12-18",
+          "title": "CAR-T Long Term Follow Up (LTFU) Study",
           "phase": "PHASE3"
         },
         {
-          "nctId": "NCT07681258",
+          "nctId": "NCT07498335",
           "status": "RECRUITING",
-          "date": "2026-12-11",
-          "title": "A Study of Asciminib Safety and Efficacy in Young Adults With Chronic Myeloid Leukemia in the Gulf Region",
+          "date": "2026-12-18",
+          "title": "Study to Assess the Efficacy, Pharmacokinetics, Safety and Tolerability of Atrasentan in Pediatric Patients With Primary IgAN",
+          "phase": "PHASE3"
+        },
+        {
+          "nctId": "NCT07690319",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "date": "2026-12-18",
+          "title": "A Study of Early Secukinumab Treatment in Moderate to Severe Hidradenitis Suppurativa Patients",
           "phase": ""
         },
         {
-          "nctId": "NCT07357727",
+          "nctId": "NCT06388941",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "date": "2026-12-18",
+          "title": "Iptacopan in Patients With ANCA Associated Vasculitis",
+          "phase": "PHASE2"
+        },
+        {
+          "nctId": "NCT07354074",
           "status": "RECRUITING",
-          "date": "2026-12-11",
-          "title": "A Phase 3 Study of Pelabresib (DAK539) and Ruxolitinib in Myelofibrosis (MF)",
-          "phase": "PHASE3"
+          "date": "2026-12-18",
+          "title": "Study to Determine the Efficacy and Safety of Asciminib in Pediatric Patients With Ph+ CML-CP",
+          "phase": "PHASE2"
         }
       ]
     },
     "PFE": {
       "companyName": "Pfizer Inc.",
       "queryUsed": "Pfizer",
-      "activeTrialsCount": 259,
+      "activeTrialsCount": 260,
       "recentTrials": [
         {
-          "nctId": "NCT07845500",
-          "status": "RECRUITING",
-          "date": "2026-12-11",
-          "title": "A Study to Learn About Switching to a Monthly Study Medicine Called Berobenatide (PF-08653944) to Help Keep Weight Off in People With Overweight or Obesity",
+          "nctId": "NCT06679140",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "date": "2026-12-18",
+          "title": "A Study to Learn About a Study Medicine Called Ibuzatrelvir in Adult and Adolescent Patients With COVID-19 Who Are Not Hospitalized But Are at Risk For Severe Disease",
           "phase": "PHASE3"
         },
         {
-          "nctId": "NCT06564389",
-          "status": "RECRUITING",
-          "date": "2026-12-11",
-          "title": "FIH Study to Evaluate the Tolerability of PF-07832837 in Healthy Adults and Patients",
-          "phase": "PHASE1"
-        },
-        {
-          "nctId": "NCT07489066",
-          "status": "RECRUITING",
-          "date": "2026-12-11",
-          "title": "Symbiotic-Lung-10: A Study to Learn About PF-08634404 Alone or in Combination in Early-stage or Locally Advanced NSCLC",
-          "phase": "PHASE2"
-        },
-        {
-          "nctId": "NCT07729462",
-          "status": "RECRUITING",
-          "date": "2026-12-11",
-          "title": "A Study to Learn About the Study Medicine Called Rimegepant in Adults When Used for the Prevention of Chronic Migraine",
+          "nctId": "NCT07013474",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "date": "2026-12-18",
+          "title": "A Study to Learn About the Study Medicine Ibuzatrelvir in Adults With COVID-19 Who Are Severely Immunocompromised",
           "phase": "PHASE3"
         },
         {
-          "nctId": "NCT07881835",
+          "nctId": "NCT07144280",
           "status": "RECRUITING",
-          "date": "2026-12-11",
-          "title": "A Phase IV Study to Learn About the Study Medicine Called Elranatamab in People With Multiple Myeloma That is Not Responding to Four or More Standard Treatments or Has Come Back After Several Standard Treatments",
-          "phase": "PHASE4"
+          "date": "2026-12-17",
+          "title": "A Study to Learn About the Study Medicine Called PF-08046054/SGN-PDL1V Versus Docetaxel in Adult Participants With Previously-Treated Programmed Cell Death Ligand 1 (PD-L1) Positive Non-Small-Cell Lung Cancer (NSCLC)",
+          "phase": "PHASE3"
+        },
+        {
+          "nctId": "NCT06733337",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "date": "2026-12-17",
+          "title": "A Study to Learn About the Safety of TALZENNA in People With Prostate Cancer.",
+          "phase": ""
+        },
+        {
+          "nctId": "NCT07993596",
+          "status": "NOT_YET_RECRUITING",
+          "date": "2026-12-15",
+          "title": "A Study to Learn How a New Pneumococcal Vaccine Works in Adults",
+          "phase": "PHASE1/PHASE2"
         }
       ]
     },
     "REGN": {
       "companyName": "Regeneron Pharmaceuticals, Inc.",
       "queryUsed": "Regeneron Pharmaceuticals",
-      "activeTrialsCount": 122,
+      "activeTrialsCount": 119,
       "recentTrials": [
         {
-          "nctId": "NCT06469281",
+          "nctId": "NCT03972657",
           "status": "RECRUITING",
-          "date": "2026-12-11",
-          "title": "A Study to Learn if 27T51, a Mucin-16 (MUC16) Protein Targeting Immune Cell Therapy, Administered Alone or in Combination is Safe and How Well it Works for Adult Participants With Recurrent or Treatment Resistant Ovarian Cancers",
-          "phase": "PHASE1"
-        },
-        {
-          "nctId": "NCT07587658",
-          "status": "RECRUITING",
-          "date": "2026-12-11",
-          "title": "This After Market Study is Seeing if Dupilumab Plus Usual Standard of Care (SOC) is Better Than Usual Care Alone for Adult Participants After a Severe Chronic Obstructive Pulmonary Disease (COPD) Flare-Up Requiring Hospitalization",
-          "phase": "PHASE4"
-        },
-        {
-          "nctId": "NCT07675824",
-          "status": "RECRUITING",
-          "date": "2026-12-10",
-          "title": "REGN22530 for Adults With Primary Open Angle Glaucoma or Ocular Hypertension",
+          "date": "2026-12-18",
+          "title": "A Trial to Find Out if REGN5678 (Nezastomig) is Safe and How Well it Works Alone or in Combination With Cemiplimab for Adult Participants With Metastatic Castration-Resistant Prostate Cancer and Other Tumors",
           "phase": "PHASE1/PHASE2"
         },
         {
-          "nctId": "NCT07318610",
+          "nctId": "NCT07493304",
           "status": "RECRUITING",
-          "date": "2026-12-09",
-          "title": "Reducing Adverse Vascular Outcomes With Factor XI Inhibition in Adult Participants With Peripheral Artery Disease",
+          "date": "2026-12-17",
+          "title": "Treatment and Secondary Prevention of Venous Thromboembolism (VTE) in Adult Participants With Solid and Hematologic Cancers",
           "phase": "PHASE3"
         },
         {
-          "nctId": "NCT07410117",
+          "nctId": "NCT05648214",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "date": "2026-12-17",
+          "title": "A Trial to Learn if ALN-PNP is Safe and Well Tolerated in Healthy Adults and Adult Participants With Metabolic Dysfunction-Associated Steatotic Liver Disease (MASLD)",
+          "phase": "PHASE1/PHASE2"
+        },
+        {
+          "nctId": "NCT07626411",
           "status": "RECRUITING",
-          "date": "2026-12-09",
-          "title": "REGN7508 in Adult Participants for Prevention of Cancer-Associated Thrombosis",
+          "date": "2026-12-16",
+          "title": "Stroke and Systemic Embolism Prevention in Adult Participants With Atrial Fibrillation",
           "phase": "PHASE3"
+        },
+        {
+          "nctId": "NCT07631637",
+          "status": "RECRUITING",
+          "date": "2026-12-16",
+          "title": "Study to Evaluate ALN-CIDEB in Adults With Fibrotic Metabolic Dysfunction-Associated Steatohepatitis (MASH)",
+          "phase": "PHASE2"
         }
       ]
     },
     "SNY": {
       "companyName": "Sanofi",
       "queryUsed": "Sanofi",
-      "activeTrialsCount": 180,
+      "activeTrialsCount": 179,
       "recentTrials": [
         {
-          "nctId": "NCT06500702",
-          "status": "RECRUITING",
-          "date": "2026-12-11",
-          "title": "A Study to Evaluate the Efficacy and Safety of Frexalimab, Brivekimig, or Rilzabrutinib in Participants Aged 16 to 75 Years With Primary Focal Segmental Glomerulosclerosis or Minimal Change Disease",
-          "phase": "PHASE2"
-        },
-        {
-          "nctId": "NCT07756957",
-          "status": "RECRUITING",
-          "date": "2026-12-11",
-          "title": "Safety of the Acne mRNA Vaccine in Adolescents 12 to 17 Years of Age With Moderate to Severe Acne",
-          "phase": "PHASE1/PHASE2"
-        },
-        {
-          "nctId": "NCT07923383",
-          "status": "RECRUITING",
-          "date": "2026-12-10",
-          "title": "An Open-label, DDI Study to Investigate the Effects of Duvakitug on the PK of Selected Cytochrome P450 Substrates",
-          "phase": "PHASE1"
-        },
-        {
-          "nctId": "NCT07088068",
-          "status": "RECRUITING",
-          "date": "2026-12-10",
-          "title": "A Study to Investigate Efficacy and Safety of Teplizumab Compared With Placebo in Participants 1 to 25 Years of Age With Stage 3 Type 1 Diabetes",
+          "nctId": "NCT07325292",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "date": "2026-12-18",
+          "title": "Non-inferiority Study of Frexalimab Subcutaneous Administration Compared to Intravenous Administration in Adult Participants With Multiple Sclerosis",
           "phase": "PHASE3"
         },
         {
-          "nctId": "NCT07944885",
+          "nctId": "NCT07556159",
           "status": "RECRUITING",
-          "date": "2026-12-09",
-          "title": "First-in-human Study of SAR448632 in Healthy Adult Participants",
+          "date": "2026-12-17",
+          "title": "A Study Evaluating Disease Characteristics and Outcomes in Participants With Asthma in Routine Clinical Practice",
+          "phase": ""
+        },
+        {
+          "nctId": "NCT07853131",
+          "status": "RECRUITING",
+          "date": "2026-12-17",
+          "title": "Study to Assess the Plasma Concentration of Rilzabrutinib Given as a Tablet to Adult Participants With Severe Renal Impairment Compared to Matched Participants With Normal Renal Function",
           "phase": "PHASE1"
+        },
+        {
+          "nctId": "NCT07143669",
+          "status": "RECRUITING",
+          "date": "2026-12-16",
+          "title": "Screening Study for KIT D816V Mutated Mast Cell Disease in Select Populations",
+          "phase": ""
+        },
+        {
+          "nctId": "NCT04910685",
+          "status": "RECRUITING",
+          "date": "2026-12-16",
+          "title": "(HARBOR) Study to Evaluate Efficacy and Safety of BLU-263 Versus Placebo in Patients With Indolent Systemic Mastocytosis",
+          "phase": "PHASE2/PHASE3"
         }
       ]
     },
@@ -485,42 +485,42 @@
     "AMGN": {
       "companyName": "Amgen Inc.",
       "queryUsed": "Amgen",
-      "activeTrialsCount": 105,
+      "activeTrialsCount": 102,
       "recentTrials": [
         {
-          "nctId": "NCT04185883",
+          "nctId": "NCT06054555",
           "status": "ACTIVE_NOT_RECRUITING",
-          "date": "2026-12-11",
-          "title": "Sotorasib Activity in Subjects With Advanced Solid Tumors With KRAS p.G12C Mutation (CodeBreak 101)",
+          "date": "2026-12-18",
+          "title": "A Study to Evaluate ABP 206 Compared With OPDIVO® (Nivolumab) in Subjects With Unresectable or Metastatic Melanoma",
+          "phase": "PHASE3"
+        },
+        {
+          "nctId": "NCT07037459",
+          "status": "RECRUITING",
+          "date": "2026-12-17",
+          "title": "Maridebart Cafraglutide in Heart Failure With Preserved or Mildly Reduced Ejection Fraction and Obesity",
+          "phase": "PHASE3"
+        },
+        {
+          "nctId": "NCT07531095",
+          "status": "RECRUITING",
+          "date": "2026-12-17",
+          "title": "Study of Tarlatamab + ZL-1310 +/- Anti-programmed Death Ligand 1 (Anti-PD-L1) in Small Cell Lung Cancer (SCLC)",
           "phase": "PHASE1"
         },
         {
-          "nctId": "NCT07832799",
+          "nctId": "NCT06858878",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "date": "2026-12-16",
+          "title": "Efficacy and Safety of Maridebart Cafraglutide in Adult Participants With Type 2 Diabetes Mellitus Who Have Obesity or Are Overweight",
+          "phase": "PHASE3"
+        },
+        {
+          "nctId": "NCT06598306",
           "status": "RECRUITING",
-          "date": "2026-12-10",
-          "title": "Comparing the Extent to Which Two Maridebart Cafraglutide Drug Products Are Made Available in the Body After a Single Subcutaneous Dose",
+          "date": "2026-12-15",
+          "title": "Subcutaneous Tarlatamab in Participants With Extensive Stage Small Cell Lung Cancer (DeLLphi-308)",
           "phase": "PHASE1"
-        },
-        {
-          "nctId": "NCT07575399",
-          "status": "RECRUITING",
-          "date": "2026-12-10",
-          "title": "Efficacy, Safety and Tolerability of Switching From Glucagon-like Peptide-1 Receptor Agonists (GLP-1RA) to Maridebart Cafraglutide in Adults With Obesity or Overweight (MARITIME-SWITCH)",
-          "phase": "PHASE3"
-        },
-        {
-          "nctId": "NCT04528082",
-          "status": "RECRUITING",
-          "date": "2026-12-10",
-          "title": "Apremilast Pediatric Study in Children With Active Oral Ulcers Associated With Behçet's Disease",
-          "phase": "PHASE3"
-        },
-        {
-          "nctId": "NCT05920356",
-          "status": "RECRUITING",
-          "date": "2026-12-10",
-          "title": "A Study Evaluating Sotorasib Platinum Doublet Combination Versus Pembrolizumab Platinum Doublet Combination as a Front-Line Therapy in Participants With Stage IV or Advanced Stage IIIB/C Nonsquamous Non-Small Cell Lung Cancers (CodeBreaK 202)",
-          "phase": "PHASE3"
         }
       ]
     },
@@ -530,38 +530,38 @@
       "activeTrialsCount": 508,
       "recentTrials": [
         {
-          "nctId": "NCT07088926",
-          "status": "ACTIVE_NOT_RECRUITING",
-          "date": "2026-12-11",
-          "title": "A Study to Evaluate the Efficacy, Safety, and PK of AZD0292 Administered IV in Participants 12 Years of Age and Older With Bronchiectasis and Chronic Pseudomonas Aeruginosa Colonization",
-          "phase": "PHASE2"
+          "nctId": "NCT07570394",
+          "status": "RECRUITING",
+          "date": "2026-12-18",
+          "title": "BREZTRI REGULATORY POST MARKETING SURVEILLANCE IN KOREA",
+          "phase": ""
         },
         {
-          "nctId": "NCT07662044",
-          "status": "RECRUITING",
-          "date": "2026-12-11",
-          "title": "A Phase III Study to Investigate the Efficacy and Safety of Elecoglipron Alone or in Combination With Dapagliflozin Compared With Placebo in Adults With Type 2 Diabetes Mellitus",
+          "nctId": "NCT06746116",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "date": "2026-12-18",
+          "title": "Durvalumab and Platinum Chemotherapy Then Durvalumab and Olaparib in Advanced or Recurrent Endometrial Cancer in Spain",
           "phase": "PHASE3"
         },
         {
-          "nctId": "NCT05450692",
+          "nctId": "NCT08003294",
+          "status": "RECRUITING",
+          "date": "2026-12-18",
+          "title": "A Postmarketing Study of Lokelma in Patients With Hyperkalemia in the Republic of Korea",
+          "phase": ""
+        },
+        {
+          "nctId": "NCT03682068",
           "status": "ACTIVE_NOT_RECRUITING",
-          "date": "2026-12-11",
-          "title": "A Phase III Study of Ceralasertib Plus Durvalumab Versus Docetaxel in Patients With Non Small Cell Lung Cancer (NSCLC) Whose Disease Progressed On or After Prior Anti PD (L)1 Therapy And Platinum Based Chemotherapy",
+          "date": "2026-12-18",
+          "title": "Study of Durvalumab Given With Chemotherapy, Durvalumab in Combination With Tremelimumab Given With Chemotherapy, or Chemotherapy in Patients With Unresectable Urothelial Cancer",
           "phase": "PHASE3"
         },
         {
-          "nctId": "NCT07546760",
-          "status": "RECRUITING",
-          "date": "2026-12-11",
-          "title": "A Phase I Study to Investigate the Effect of Hepatic Impairment of AZD9550 and AZD6234",
-          "phase": "PHASE1"
-        },
-        {
-          "nctId": "NCT04960709",
+          "nctId": "NCT04590963",
           "status": "ACTIVE_NOT_RECRUITING",
-          "date": "2026-12-11",
-          "title": "Treatment Combination of Durvalumab, Tremelimumab and Enfortumab Vedotin or Durvalumab and Enfortumab Vedotin in Patients With Muscle Invasive Bladder Cancer Ineligible to Cisplatin or Who Refuse Cisplatin",
+          "date": "2026-12-18",
+          "title": "Assessment of Efficacy and Safety of Monalizumab Plus Cetuximab Compared to Placebo Plus Cetuximab in Recurrent or Metastatic Head and Neck Cancer",
           "phase": "PHASE3"
         }
       ]
@@ -569,14 +569,21 @@
     "BNTX": {
       "companyName": "BioNTech SE",
       "queryUsed": "BioNTech",
-      "activeTrialsCount": 34,
+      "activeTrialsCount": 33,
       "recentTrials": [
         {
           "nctId": "NCT07111520",
           "status": "RECRUITING",
-          "date": "2026-12-09",
+          "date": "2026-12-16",
           "title": "A Clinical Trial to Test if an Investigational Combination Therapy With BNT326 and BNT327 is Safe and Potentially Beneficial for People With Advanced Non-small Cell Lung Cancer (NSCLC)",
           "phase": "PHASE1/PHASE2"
+        },
+        {
+          "nctId": "NCT04534205",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "date": "2026-12-16",
+          "title": "A Clinical Trial Investigating the Safety, Tolerability, and Therapeutic Effects of BNT113 in Combination With Pembrolizumab Versus Pembrolizumab Alone for Patients With a Form of Head and Neck Cancer Positive for Human Papilloma Virus 16 and Expressing the Protein PD-L1",
+          "phase": "PHASE2/PHASE3"
         },
         {
           "nctId": "NCT06892548",
@@ -598,13 +605,6 @@
           "date": "2026-11-27",
           "title": "Safety and Preliminary Efficacy of Pumitamig (BNT327), an Investigational Therapy for Patients With Non-small Cell Lung Cancer in Combination With Chemotherapy as First-line or Second-line Treatment",
           "phase": "PHASE2"
-        },
-        {
-          "nctId": "NCT05142189",
-          "status": "RECRUITING",
-          "date": "2026-11-27",
-          "title": "Clinical Trial Evaluating the Safety, Tolerability and Preliminary Efficacy of BNT116 Alone and in Combinations in Patients With Advanced Non-small Cell Lung Cancer",
-          "phase": "PHASE1"
         }
       ]
     },
@@ -620,39 +620,39 @@
       "activeTrialsCount": 74,
       "recentTrials": [
         {
-          "nctId": "NCT07983131",
+          "nctId": "NCT07743541",
           "status": "RECRUITING",
-          "date": "2026-12-09",
-          "title": "A Study to Evaluate the Safety and Antitumor Activity of GS-4358 and GS-4358 in Combination With an Anti-PD-1 Antibody in Adults With Solid Tumors",
-          "phase": "PHASE1"
+          "date": "2026-12-18",
+          "title": "Study of TUB-040 in Patients With Recurrent or Progressive Uterine Cancer After Chemotherapy and Immune Therapy",
+          "phase": "PHASE1/PHASE2"
         },
         {
-          "nctId": "NCT06051617",
-          "status": "RECRUITING",
-          "date": "2026-12-08",
-          "title": "Seladelpar in Subjects With Primary Biliary Cholangitis (PBC) and Compensated Cirrhosis",
+          "nctId": "NCT06630286",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "date": "2026-12-18",
+          "title": "Study to Compare an Oral Weekly Islatravir/Lenacapavir Regimen With Bictegravir/Emtricitabine/Tenofovir Alafenamide in Virologically Suppressed People With HIV-1",
           "phase": "PHASE3"
         },
         {
-          "nctId": "NCT07841977",
+          "nctId": "NCT07683000",
           "status": "RECRUITING",
-          "date": "2026-12-08",
-          "title": "Study of Seladelpar and Cilofexor in Participants With Primary Biliary Cholangitis",
+          "date": "2026-12-18",
+          "title": "Study of Lenacapavir, Teropavimab, and Zinlirvimab in Virologically Suppressed Adults With HIV-1 on Stable Oral Treatment Regimens",
+          "phase": "PHASE3"
+        },
+        {
+          "nctId": "NCT07682961",
+          "status": "RECRUITING",
+          "date": "2026-12-15",
+          "title": "Study of Lenacapavir, Teropavimab, and Zinlirvimab Versus Cabotegravir and Rilpivirine in Virologically Suppressed Adults With HIV-1 on Oral Daily Antiretroviral Therapy",
+          "phase": "PHASE3"
+        },
+        {
+          "nctId": "NCT06749054",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "date": "2026-12-15",
+          "title": "Evaluation of Long-Acting Lenacapavir for the Treatment of HIV-1 in Treatment-experienced Adolescents and Children",
           "phase": "PHASE2"
-        },
-        {
-          "nctId": "NCT06532565",
-          "status": "RECRUITING",
-          "date": "2026-12-07",
-          "title": "Study of GS-2121 Given Alone or in Combination in Adults With Advanced Solid Tumors",
-          "phase": "PHASE1"
-        },
-        {
-          "nctId": "NCT07719491",
-          "status": "RECRUITING",
-          "date": "2026-12-07",
-          "title": "Study of GS-0415 and How It Works in People With HIV",
-          "phase": "PHASE1"
         }
       ]
     },
@@ -662,81 +662,81 @@
       "activeTrialsCount": 33,
       "recentTrials": [
         {
+          "nctId": "NCT07951970",
+          "status": "RECRUITING",
+          "date": "2026-12-18",
+          "title": "A Study to Investigate Immunogenicity and Safety of mRNA-1273.262 in Individuals ≥6 Months to <12 Years With Risk Factors for Severe COVID-19",
+          "phase": "PHASE4"
+        },
+        {
+          "nctId": "NCT05164094",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "date": "2026-12-17",
+          "title": "A Study of an Epstein-Barr Virus (EBV) Candidate Vaccine, mRNA-1189, in 10- to 30-Year-Old Healthy Adolescents and Adults",
+          "phase": "PHASE1/PHASE2"
+        },
+        {
+          "nctId": "NCT05533697",
+          "status": "RECRUITING",
+          "date": "2026-12-16",
+          "title": "Study of mRNA-4359 Administered Alone and in Combination With Immune Checkpoint Blockade in Participants With Advanced Solid Tumors",
+          "phase": "PHASE1/PHASE2"
+        },
+        {
+          "nctId": "NCT07808697",
+          "status": "RECRUITING",
+          "date": "2026-12-14",
+          "title": "A Study to Evaluate the Safety, Reactogenicity, and Immunogenicity of mRNA-1283 in Participants ≥6 Months to <12 Years of Age",
+          "phase": "PHASE2"
+        },
+        {
           "nctId": "NCT07919197",
           "status": "RECRUITING",
           "date": "2026-12-10",
           "title": "A Study to Investigate the Safety and Immunogenicity of mRNA-1469 in African Participants 1 to 65 Years of Age",
           "phase": "PHASE1"
-        },
-        {
-          "nctId": "NCT07863635",
-          "status": "ACTIVE_NOT_RECRUITING",
-          "date": "2026-12-04",
-          "title": "A Study to Investigate the Immunogenicity and Safety of mRNA COVID-19 Variant-containing Formulations",
-          "phase": "PHASE4"
-        },
-        {
-          "nctId": "NCT07973667",
-          "status": "NOT_YET_RECRUITING",
-          "date": "2026-12-03",
-          "title": "Study of Safety and Immunogenicity of mRNA-1273 Variant Formulation in Infants 12 Weeks to <6 Months Old",
-          "phase": "PHASE2"
-        },
-        {
-          "nctId": "NCT07919210",
-          "status": "RECRUITING",
-          "date": "2026-11-23",
-          "title": "A Study to Investigate the Safety, Reactogenicity, and Immunogenicity of a Preventative Vaccine for Marburg Virus (mRNA-1519) in Healthy Adult Participants",
-          "phase": "PHASE1"
-        },
-        {
-          "nctId": "NCT07951970",
-          "status": "NOT_YET_RECRUITING",
-          "date": "2026-11-23",
-          "title": "A Study to Investigate Immunogenicity and Safety of mRNA-1273.262 in Individuals ≥6 Months to <12 Years With Risk Factors for Severe COVID-19",
-          "phase": "PHASE4"
         }
       ]
     },
     "RHHBY": {
       "companyName": "Roche Holding AG",
       "queryUsed": "Roche",
-      "activeTrialsCount": 201,
+      "activeTrialsCount": 203,
       "recentTrials": [
         {
-          "nctId": "NCT04639050",
-          "status": "ACTIVE_NOT_RECRUITING",
-          "date": "2026-12-11",
-          "title": "Brainshuttle AD: A Multiple Ascending Dose Study to Investigate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of RO7126209 Following Intravenous Infusion in Participants With Prodromal or Mild to Moderate Alzheimer's Disease",
-          "phase": "PHASE1/PHASE2"
-        },
-        {
-          "nctId": "NCT05704361",
-          "status": "ACTIVE_NOT_RECRUITING",
-          "date": "2026-12-11",
-          "title": "A Study to Investigate the Safety, Tolerability, and Processing by the Body of Intravenous and Subcutaneous RO7121932 Administration in Participants With Multiple Sclerosis",
-          "phase": "PHASE1"
-        },
-        {
-          "nctId": "NCT04246086",
-          "status": "ACTIVE_NOT_RECRUITING",
-          "date": "2026-12-11",
-          "title": "A Study Evaluating the Safety, Pharmacokinetics, and Efficacy of Mosunetuzumab + Lenalidomide (+Len), and the Safety, Tolerability, and Pharmacokinetics of SC Versus IV Mosunetuzumab + Len in Participants With Follicular Lymphoma",
-          "phase": "PHASE1/PHASE2"
-        },
-        {
-          "nctId": "NCT07988188",
+          "nctId": "NCT08002761",
           "status": "NOT_YET_RECRUITING",
-          "date": "2026-12-11",
-          "title": "A Clinical Study to Evaluate the Effects of Enicepatide Versus Semaglutide in Participants With Type 2 Diabetes and Inadequate Blood Sugar Control on Insulin and/or Oral Glucose-Lowering Medications",
+          "date": "2026-12-18",
+          "title": "A Clinical Study to Evaluate the Effects of Enicepatide in Participants With Type 2 Diabetes and Inadequate Glycemic Control on Insulin With or Without Oral Glucose-Lowering Medications",
           "phase": "PHASE3"
         },
         {
-          "nctId": "NCT07749157",
+          "nctId": "NCT06819891",
           "status": "RECRUITING",
-          "date": "2026-12-10",
-          "title": "A Study of Subcutaneously Administered RO7845860 in Participants With Relapsing Multiple Sclerosis",
-          "phase": "PHASE1"
+          "date": "2026-12-18",
+          "title": "A Study to Assess the Efficacy and Safety of Induction Therapy With Afimkibart (RO7790121) in Participants With Moderately to Severely Active Crohn's Disease",
+          "phase": "PHASE3"
+        },
+        {
+          "nctId": "NCT05646862",
+          "status": "RECRUITING",
+          "date": "2026-12-18",
+          "title": "A Study Evaluating the Efficacy and Safety of Inavolisib Plus Fulvestrant Compared With Alpelisib Plus Fulvestrant in Participants With HR-Positive, HER2-Negative, PIK3CA Mutated, Locally Advanced or Metastatic Breast Cancer Post CDK4/6i and Endocrine Combination Therapy",
+          "phase": "PHASE3"
+        },
+        {
+          "nctId": "NCT07177352",
+          "status": "RECRUITING",
+          "date": "2026-12-18",
+          "title": "Screening Study to Determine Individuals With Potential Trial Eligibility for Alzheimer's Disease Studies",
+          "phase": "PHASE3"
+        },
+        {
+          "nctId": "NCT07282574",
+          "status": "RECRUITING",
+          "date": "2026-12-18",
+          "title": "A Study to Evaluate the Safety, Pharmacokinetics, Pharmacodynamics, and Efficacy of RO7268489 as Add-on Therapy to Ocrelizumab, in Participants With Progressive Forms of Multiple Sclerosis (MS)",
+          "phase": "PHASE2"
         }
       ]
     },
@@ -758,6 +758,27 @@
       "activeTrialsCount": 30,
       "recentTrials": [
         {
+          "nctId": "NCT06696443",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "date": "2026-12-16",
+          "title": "Evaluation of the Long-term Safety and Effectiveness of Suzetrigine (SUZ) in Participants With Painful Diabetic Peripheral Neuropathy (DPN)",
+          "phase": "PHASE3"
+        },
+        {
+          "nctId": "NCT06747572",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "date": "2026-12-15",
+          "title": "Polycystic Kidney Disease 1 (PKD1) Gene Variant Groups in Autosomal Dominant Polycystic Kidney Disease",
+          "phase": ""
+        },
+        {
+          "nctId": "NCT05331183",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "date": "2026-12-14",
+          "title": "Study to Evaluate Elexacaftor/Tezacaftor/Ivacaftor (ELX/TEZ/IVA) Long-term Safety and Efficacy in Subjects Without F508del",
+          "phase": "PHASE3"
+        },
+        {
           "nctId": "NCT05444257",
           "status": "ACTIVE_NOT_RECRUITING",
           "date": "2026-12-11",
@@ -770,40 +791,19 @@
           "date": "2026-12-08",
           "title": "Absorption, Distribution, Metabolism, and Excretion of 14C-VX-407 After a Single Oral Dose",
           "phase": "PHASE1"
-        },
-        {
-          "nctId": "NCT07807995",
-          "status": "ENROLLING_BY_INVITATION",
-          "date": "2026-12-04",
-          "title": "A Phase 3 Open-Label Study of Long-term Treatment With Povetacicept in Adults With Immunoglobulin A Nephropathy",
-          "phase": "PHASE3"
-        },
-        {
-          "nctId": "NCT07204275",
-          "status": "RECRUITING",
-          "date": "2026-12-04",
-          "title": "Evaluation of Efficacy, Safety, and Tolerability of Povetacicept in Participants With Primary Membranous Nephropathy (pMN)",
-          "phase": "PHASE2/PHASE3"
-        },
-        {
-          "nctId": "NCT07231419",
-          "status": "RECRUITING",
-          "date": "2026-12-03",
-          "title": "Evaluation of Efficacy and Safety of Suzetrigine (SUZ) for Pain Associated With Diabetic Peripheral Neuropathy",
-          "phase": "PHASE3"
         }
       ]
     },
     "600276.SS": {
       "companyName": "Jiangsu Hengrui Medicine Co., Ltd.",
       "queryUsed": "Jiangsu Hengrui Medicine",
-      "activeTrialsCount": 96,
+      "activeTrialsCount": 95,
       "recentTrials": [
         {
-          "nctId": "NCT07711184",
+          "nctId": "NCT07134998",
           "status": "RECRUITING",
-          "date": "2026-12-10",
-          "title": "A Clinical Study of HRS-7525 Tablets in Patients With Advanced Prostate Cancer",
+          "date": "2026-12-16",
+          "title": "Phase I Study of HRS-6093 in Participants With Advanced Solid Tumors Harboring KRAS G12D Mutations",
           "phase": "PHASE1"
         },
         {
@@ -812,6 +812,13 @@
           "date": "2026-12-10",
           "title": "Irinotecan Hydrochloride Liposome Injection (II)in Combination With Oxaliplatin, 5-FU/LV Versus AG for First-line Treatment of Metastatic Pancreatic Cancer",
           "phase": "PHASE3"
+        },
+        {
+          "nctId": "NCT07711184",
+          "status": "RECRUITING",
+          "date": "2026-12-10",
+          "title": "A Clinical Study of HRS-7525 Tablets in Patients With Advanced Prostate Cancer",
+          "phase": "PHASE1"
         },
         {
           "nctId": "NCT07971925",
@@ -825,13 +832,6 @@
           "status": "NOT_YET_RECRUITING",
           "date": "2026-12-02",
           "title": "A Phase III Clinical Study to Evaluate the Diagnostic Efficacy and Safety of PET/CT in Detecting Pelvic Lymph Node Metastasis in Prostate Cancer Participants Scheduled for Radical Prostatectomy",
-          "phase": "PHASE3"
-        },
-        {
-          "nctId": "NCT07746726",
-          "status": "RECRUITING",
-          "date": "2026-11-30",
-          "title": "Safety and Efficacy of HRS-9190 Compared to Rocuronium for Tracheal Intubation and Bolus Maintenance in Adults",
           "phase": "PHASE3"
         }
       ]
@@ -848,39 +848,39 @@
       "activeTrialsCount": 47,
       "recentTrials": [
         {
-          "nctId": "NCT06970665",
+          "nctId": "NCT04223856",
           "status": "ACTIVE_NOT_RECRUITING",
-          "date": "2026-12-10",
-          "title": "A Study About the Safety of ASP3021 Eye Injections and if They Help People in Japan With Vision Loss From Age-related Macular Degeneration",
-          "phase": "PHASE4"
+          "date": "2026-12-18",
+          "title": "Enfortumab Vedotin and Pembrolizumab vs. Chemotherapy Alone in Untreated Locally Advanced or Metastatic Urothelial Cancer",
+          "phase": "PHASE3"
         },
         {
-          "nctId": "NCT06779773",
+          "nctId": "NCT03505320",
           "status": "ACTIVE_NOT_RECRUITING",
-          "date": "2026-12-10",
-          "title": "A Study to Learn How Avacincaptad Pegol (Izervay™) is Used in Clinical Practice in People Who Have Geographic Atrophy",
+          "date": "2026-12-18",
+          "title": "A Study of Zolbetuximab (IMAB362) in Adults With Gastric Cancer",
+          "phase": "PHASE2"
+        },
+        {
+          "nctId": "NCT07829653",
+          "status": "RECRUITING",
+          "date": "2026-12-17",
+          "title": "A Study to Confirm if Fezolinetant Helps to Reduce Hot Flashes in Indian Women Going Through Menopause",
+          "phase": "PHASE3"
+        },
+        {
+          "nctId": "NCT06011954",
+          "status": "RECRUITING",
+          "date": "2026-12-17",
+          "title": "A Study to Survey Adults in South Korea With Cancer Who Receive PADCEV Injection",
           "phase": ""
         },
         {
-          "nctId": "NCT07673887",
+          "nctId": "NCT07140016",
           "status": "RECRUITING",
-          "date": "2026-12-10",
-          "title": "A Study of ASP2138 Together With Chemotherapy and Pembrolizumab in Adults With Gastric Cancer",
-          "phase": "PHASE3"
-        },
-        {
-          "nctId": "NCT07488676",
-          "status": "RECRUITING",
-          "date": "2026-12-10",
-          "title": "A Study of ASP546C in Adults With Gastroesophageal Cancer, Pancreatic Cancer or Other Solid Tumors",
-          "phase": "PHASE1/PHASE2"
-        },
-        {
-          "nctId": "NCT07566156",
-          "status": "RECRUITING",
-          "date": "2026-12-09",
-          "title": "Enfortumab Vedotin in Combination With Pembrolizumab vs. Concurrent Chemoradiotherapy (cCRT) in People With Muscle Invasive Bladder Cancer (EV-309)",
-          "phase": "PHASE3"
+          "date": "2026-12-17",
+          "title": "A Study of Gilteritinib in Adults With Advanced ALK-positive Non-small Cell Lung Cancer (NSCLC)",
+          "phase": "PHASE1"
         }
       ]
     },
@@ -932,11 +932,32 @@
       "activeTrialsCount": 67,
       "recentTrials": [
         {
-          "nctId": "NCT05765851",
+          "nctId": "NCT06899126",
           "status": "RECRUITING",
-          "date": "2026-12-08",
-          "title": "A Study of DS-1103a Combination Therapy in Participants With Advanced Solid Tumors",
-          "phase": "PHASE1"
+          "date": "2026-12-17",
+          "title": "Study of Trastuzumab Deruxtecan, Pembrolizumab, and Platinum-based Chemotherapy in First-line HER2 Overexpressing Non-small Cell Lung Cancer",
+          "phase": "PHASE3"
+        },
+        {
+          "nctId": "NCT07022483",
+          "status": "RECRUITING",
+          "date": "2026-12-15",
+          "title": "A Study of Trastuzumab Deruxtecan Versus Standard of Care Chemotherapy for HER2-Expressing (IHC 3+/2+) Endometrial Cancer in Adjuvant Setting",
+          "phase": "PHASE3"
+        },
+        {
+          "nctId": "NCT06731478",
+          "status": "RECRUITING",
+          "date": "2026-12-15",
+          "title": "Study of TDXd, Chemotherapy, Pembrolizumab, and Trastuzumab in First-Line Metastatic HER2-Positive Gastric or Gastroesophageal Junction Cancer",
+          "phase": "PHASE3"
+        },
+        {
+          "nctId": "NCT07739966",
+          "status": "RECRUITING",
+          "date": "2026-12-14",
+          "title": "A Study of DS-3939a in Participants With Solid Tumors",
+          "phase": "PHASE1/PHASE2"
         },
         {
           "nctId": "NCT06740799",
@@ -944,153 +965,132 @@
           "date": "2026-12-08",
           "title": "Quizartinib Pharmacokinetics in Subjects With Severe Hepatic Impairment",
           "phase": "PHASE1"
-        },
-        {
-          "nctId": "NCT04042701",
-          "status": "ACTIVE_NOT_RECRUITING",
-          "date": "2026-12-08",
-          "title": "DS8201a and Pembrolizumab in Participants With Locally Advanced/Metastatic Breast or Non-Small Cell Lung Cancer",
-          "phase": "PHASE1"
-        },
-        {
-          "nctId": "NCT05875168",
-          "status": "RECRUITING",
-          "date": "2026-12-04",
-          "title": "First-in-Human Study of DS-3939a in Participants With Advanced Solid Tumors",
-          "phase": "PHASE1/PHASE2"
-        },
-        {
-          "nctId": "NCT06330064",
-          "status": "RECRUITING",
-          "date": "2026-12-04",
-          "title": "A Study to Evaluate the Efficacy and Safety of Ifinatamab Deruxtecan (I-DXd) in Subjects With Recurrent or Metastatic Solid Tumors (IDeate-PanTumor02)",
-          "phase": "PHASE1/PHASE2"
         }
       ]
     },
     "BAYN.DE": {
       "companyName": "Bayer AG",
       "queryUsed": "Bayer",
-      "activeTrialsCount": 87,
+      "activeTrialsCount": 86,
       "recentTrials": [
         {
-          "nctId": "NCT04899661",
+          "nctId": "NCT06763146",
           "status": "ACTIVE_NOT_RECRUITING",
-          "date": "2026-12-10",
-          "title": "A Study to Learn More About the Long-term Safety and Effectiveness of Molidustat as a Treatment for Japanese Men and Women With Renal Anemia",
+          "date": "2026-12-18",
+          "title": "An Observational Study to Learn More About How Safe Finerenone is and How Well it Works in Indian People With Chronic Kidney Disease and Type 2 Diabetes in Routine Medical Practice",
           "phase": ""
         },
         {
-          "nctId": "NCT07986394",
+          "nctId": "NCT05348733",
           "status": "ACTIVE_NOT_RECRUITING",
-          "date": "2026-12-10",
-          "title": "Retrospective Observational Study of Treatment Outcomes With Darolutamide, Apalutamide, or Enzalutamide Plus Hormone Therapy in People With Metastatic Hormone-sensitive Prostate Cancer",
+          "date": "2026-12-18",
+          "title": "A Study Called FINE-REAL to Learn More About the Use of the Drug Finerenone in a Routine Medical Care Setting",
           "phase": ""
         },
         {
-          "nctId": "NCT06659341",
+          "nctId": "NCT07557147",
           "status": "RECRUITING",
-          "date": "2026-12-09",
-          "title": "A Phase I Study of BAY3498264 Given Together With Sotorasib in Participants Who Have Advanced Solid Cancers With Specific Genetic Changes Called KRASG12C Mutation",
-          "phase": "PHASE1"
-        },
-        {
-          "nctId": "NCT07806591",
-          "status": "NOT_YET_RECRUITING",
-          "date": "2026-12-09",
-          "title": "A Study of Darolutamide Plus Androgen Deprivation Therapy in Patients With Metastatic Hormone-sensitive Prostate Cancer in India",
+          "date": "2026-12-18",
+          "title": "Single-arm, Multi-center Study Evaluating the Acceptance and Feasibility of a Digital Remote Monitoring Tool Configured for Patients With ATTR-CM: ACO-Monitor",
           "phase": ""
         },
         {
-          "nctId": "NCT06246643",
-          "status": "ACTIVE_NOT_RECRUITING",
-          "date": "2026-12-09",
-          "title": "A Study of Continued Treatment With Regorafenib in Participants With Solid Tumors Who Have Participated in Other Bayer Studies",
-          "phase": "PHASE2"
+          "nctId": "NCT07330258",
+          "status": "RECRUITING",
+          "date": "2026-12-18",
+          "title": "A US Study That Observes How Parkinson's Disease Changes Over Time in Patients Who Still Have Movement Symptoms Despite Taking Parkinson's Medications",
+          "phase": ""
+        },
+        {
+          "nctId": "NCT05348876",
+          "status": "RECRUITING",
+          "date": "2026-12-17",
+          "title": "A Study to Learn More About How Safe Darolutamide is and How Well it Works Under Real World Conditions When Taken in Addition to Standard Androgen Deprivation Therapy (ADT) in Indian Participants With High-risk Non-metastatic Castration-resistant Prostate Cancer (nmCRPC)",
+          "phase": "PHASE4"
         }
       ]
     },
     "NOVN.SW": {
       "companyName": "Novartis AG",
       "queryUsed": "Novartis",
-      "activeTrialsCount": 360,
+      "activeTrialsCount": 359,
       "recentTrials": [
         {
-          "nctId": "NCT04939610",
-          "status": "ACTIVE_NOT_RECRUITING",
-          "date": "2026-12-11",
-          "title": "A Study of 177Lu-FAP-2286 in Advanced Solid Tumors",
-          "phase": "PHASE1/PHASE2"
-        },
-        {
-          "nctId": "NCT07821411",
-          "status": "ACTIVE_NOT_RECRUITING",
-          "date": "2026-12-11",
-          "title": "A Real-World Study of Ofatumumab in Multiple Sclerosis Patients in Germany and Japan",
-          "phase": ""
-        },
-        {
-          "nctId": "NCT07938411",
+          "nctId": "NCT02445222",
           "status": "RECRUITING",
-          "date": "2026-12-11",
-          "title": "A Study to Assess the Effect of Pacibekitug on Major Cardiovascular Events in Patients After a Myocardial Infarction",
+          "date": "2026-12-18",
+          "title": "CAR-T Long Term Follow Up (LTFU) Study",
           "phase": "PHASE3"
         },
         {
-          "nctId": "NCT07681258",
+          "nctId": "NCT07498335",
           "status": "RECRUITING",
-          "date": "2026-12-11",
-          "title": "A Study of Asciminib Safety and Efficacy in Young Adults With Chronic Myeloid Leukemia in the Gulf Region",
+          "date": "2026-12-18",
+          "title": "Study to Assess the Efficacy, Pharmacokinetics, Safety and Tolerability of Atrasentan in Pediatric Patients With Primary IgAN",
+          "phase": "PHASE3"
+        },
+        {
+          "nctId": "NCT07690319",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "date": "2026-12-18",
+          "title": "A Study of Early Secukinumab Treatment in Moderate to Severe Hidradenitis Suppurativa Patients",
           "phase": ""
         },
         {
-          "nctId": "NCT07357727",
+          "nctId": "NCT06388941",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "date": "2026-12-18",
+          "title": "Iptacopan in Patients With ANCA Associated Vasculitis",
+          "phase": "PHASE2"
+        },
+        {
+          "nctId": "NCT07354074",
           "status": "RECRUITING",
-          "date": "2026-12-11",
-          "title": "A Phase 3 Study of Pelabresib (DAK539) and Ruxolitinib in Myelofibrosis (MF)",
-          "phase": "PHASE3"
+          "date": "2026-12-18",
+          "title": "Study to Determine the Efficacy and Safety of Asciminib in Pediatric Patients With Ph+ CML-CP",
+          "phase": "PHASE2"
         }
       ]
     },
     "SAN.PA": {
       "companyName": "Sanofi",
       "queryUsed": "Sanofi",
-      "activeTrialsCount": 180,
+      "activeTrialsCount": 179,
       "recentTrials": [
         {
-          "nctId": "NCT06500702",
-          "status": "RECRUITING",
-          "date": "2026-12-11",
-          "title": "A Study to Evaluate the Efficacy and Safety of Frexalimab, Brivekimig, or Rilzabrutinib in Participants Aged 16 to 75 Years With Primary Focal Segmental Glomerulosclerosis or Minimal Change Disease",
-          "phase": "PHASE2"
-        },
-        {
-          "nctId": "NCT07756957",
-          "status": "RECRUITING",
-          "date": "2026-12-11",
-          "title": "Safety of the Acne mRNA Vaccine in Adolescents 12 to 17 Years of Age With Moderate to Severe Acne",
-          "phase": "PHASE1/PHASE2"
-        },
-        {
-          "nctId": "NCT07923383",
-          "status": "RECRUITING",
-          "date": "2026-12-10",
-          "title": "An Open-label, DDI Study to Investigate the Effects of Duvakitug on the PK of Selected Cytochrome P450 Substrates",
-          "phase": "PHASE1"
-        },
-        {
-          "nctId": "NCT07088068",
-          "status": "RECRUITING",
-          "date": "2026-12-10",
-          "title": "A Study to Investigate Efficacy and Safety of Teplizumab Compared With Placebo in Participants 1 to 25 Years of Age With Stage 3 Type 1 Diabetes",
+          "nctId": "NCT07325292",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "date": "2026-12-18",
+          "title": "Non-inferiority Study of Frexalimab Subcutaneous Administration Compared to Intravenous Administration in Adult Participants With Multiple Sclerosis",
           "phase": "PHASE3"
         },
         {
-          "nctId": "NCT07944885",
+          "nctId": "NCT07556159",
           "status": "RECRUITING",
-          "date": "2026-12-09",
-          "title": "First-in-human Study of SAR448632 in Healthy Adult Participants",
+          "date": "2026-12-17",
+          "title": "A Study Evaluating Disease Characteristics and Outcomes in Participants With Asthma in Routine Clinical Practice",
+          "phase": ""
+        },
+        {
+          "nctId": "NCT07853131",
+          "status": "RECRUITING",
+          "date": "2026-12-17",
+          "title": "Study to Assess the Plasma Concentration of Rilzabrutinib Given as a Tablet to Adult Participants With Severe Renal Impairment Compared to Matched Participants With Normal Renal Function",
           "phase": "PHASE1"
+        },
+        {
+          "nctId": "NCT07143669",
+          "status": "RECRUITING",
+          "date": "2026-12-16",
+          "title": "Screening Study for KIT D816V Mutated Mast Cell Disease in Select Populations",
+          "phase": ""
+        },
+        {
+          "nctId": "NCT04910685",
+          "status": "RECRUITING",
+          "date": "2026-12-16",
+          "title": "(HARBOR) Study to Evaluate Efficacy and Safety of BLU-263 Versus Placebo in Patients With Indolent Systemic Mastocytosis",
+          "phase": "PHASE2/PHASE3"
         }
       ]
     },
@@ -1100,39 +1100,39 @@
       "activeTrialsCount": 30,
       "recentTrials": [
         {
-          "nctId": "NCT07503444",
-          "status": "RECRUITING",
-          "date": "2026-12-11",
-          "title": "A Phase 3 Study of Fenfluramine Hydrochloride in Rett Syndrome",
-          "phase": "PHASE3"
-        },
-        {
-          "nctId": "NCT06921850",
-          "status": "ACTIVE_NOT_RECRUITING",
-          "date": "2026-12-10",
-          "title": "A Study to Assess the Pharmacokinetics and Safety of Bimekizumab in Children and Adolescents With Moderate to Severe Hidradenitis Suppurativa",
-          "phase": "PHASE3"
-        },
-        {
           "nctId": "NCT07725939",
           "status": "RECRUITING",
-          "date": "2026-12-08",
+          "date": "2026-12-16",
           "title": "A Study of 24 to 52 Weeks Treatment to Evaluate The Efficacy And Safety of Galvokimig in Study Participants With Moderate-to-Severe Chronic Obstructive Pulmonary Disease (COPD) With Chronic Bronchitis",
           "phase": "PHASE2"
         },
         {
-          "nctId": "NCT06315322",
-          "status": "ACTIVE_NOT_RECRUITING",
-          "date": "2026-12-08",
-          "title": "A Study to Test the Long-term Safety and Tolerability of Brivaracetam in Study Participants With Childhood Absence Epilepsy or Juvenile Absence Epilepsy",
-          "phase": "PHASE3"
+          "nctId": "NCT07531511",
+          "status": "RECRUITING",
+          "date": "2026-12-16",
+          "title": "SLC6A1-NDD Prospective Longitudinal Natural History Study",
+          "phase": ""
         },
         {
           "nctId": "NCT07720375",
           "status": "RECRUITING",
-          "date": "2026-12-08",
+          "date": "2026-12-16",
           "title": "A Study of 24 to 52 Weeks Treatment to Evaluate The Efficacy And Safety of Galvokimig in Adult Study Participants With Non-Cystic Fibrosis Bronchiectasis",
           "phase": "PHASE2"
+        },
+        {
+          "nctId": "NCT07246564",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "date": "2026-12-16",
+          "title": "Phase 4 Study Evaluating Efficacy and Safety of Rozanolixizumab in Adult Chinese Participants With Generalized Myasthenia Gravis",
+          "phase": "PHASE4"
+        },
+        {
+          "nctId": "NCT07290036",
+          "status": "RECRUITING",
+          "date": "2026-12-16",
+          "title": "A Study to Learn if Bimekizumab Given in Different Ways is Safe and Moves Similarly Throughout the Body Over Time in Adults",
+          "phase": "PHASE1"
         }
       ]
     },
@@ -1175,18 +1175,18 @@
           "phase": "PHASE1"
         },
         {
-          "nctId": "NCT07938034",
-          "status": "RECRUITING",
-          "date": "2026-11-16",
-          "title": "A Study of SYH2053 Injection in Participants With Renal Impairment Compared to Participants With Normal Renal Function",
-          "phase": "PHASE1"
-        },
-        {
           "nctId": "NCT07940075",
           "status": "RECRUITING",
           "date": "2026-11-16",
           "title": "SYH2062 Injection in Participants With Mild to Moderate Essential Hypertension .",
           "phase": "PHASE2"
+        },
+        {
+          "nctId": "NCT07938034",
+          "status": "RECRUITING",
+          "date": "2026-11-16",
+          "title": "A Study of SYH2053 Injection in Participants With Renal Impairment Compared to Participants With Normal Renal Function",
+          "phase": "PHASE1"
         },
         {
           "nctId": "NCT07933133",
@@ -1263,17 +1263,17 @@
           "phase": "PHASE1"
         },
         {
-          "nctId": "NCT07144852",
-          "status": "RECRUITING",
-          "date": "2026-11-04",
-          "title": "Study of Reformulated Levulan Kerastick Plus PDT for Actinic Keratosis on Upper Extremities",
-          "phase": "PHASE3"
-        },
-        {
           "nctId": "NCT07144345",
           "status": "RECRUITING",
           "date": "2026-11-04",
           "title": "Study of Reformulated Levulan Kerastick Plus PDT for Actinic Keratosis on Face and Scalp",
+          "phase": "PHASE3"
+        },
+        {
+          "nctId": "NCT07144852",
+          "status": "RECRUITING",
+          "date": "2026-11-04",
+          "title": "Study of Reformulated Levulan Kerastick Plus PDT for Actinic Keratosis on Upper Extremities",
           "phase": "PHASE3"
         },
         {
@@ -1291,38 +1291,38 @@
       "activeTrialsCount": 508,
       "recentTrials": [
         {
-          "nctId": "NCT07088926",
-          "status": "ACTIVE_NOT_RECRUITING",
-          "date": "2026-12-11",
-          "title": "A Study to Evaluate the Efficacy, Safety, and PK of AZD0292 Administered IV in Participants 12 Years of Age and Older With Bronchiectasis and Chronic Pseudomonas Aeruginosa Colonization",
-          "phase": "PHASE2"
+          "nctId": "NCT07570394",
+          "status": "RECRUITING",
+          "date": "2026-12-18",
+          "title": "BREZTRI REGULATORY POST MARKETING SURVEILLANCE IN KOREA",
+          "phase": ""
         },
         {
-          "nctId": "NCT07662044",
-          "status": "RECRUITING",
-          "date": "2026-12-11",
-          "title": "A Phase III Study to Investigate the Efficacy and Safety of Elecoglipron Alone or in Combination With Dapagliflozin Compared With Placebo in Adults With Type 2 Diabetes Mellitus",
+          "nctId": "NCT06746116",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "date": "2026-12-18",
+          "title": "Durvalumab and Platinum Chemotherapy Then Durvalumab and Olaparib in Advanced or Recurrent Endometrial Cancer in Spain",
           "phase": "PHASE3"
         },
         {
-          "nctId": "NCT05450692",
+          "nctId": "NCT08003294",
+          "status": "RECRUITING",
+          "date": "2026-12-18",
+          "title": "A Postmarketing Study of Lokelma in Patients With Hyperkalemia in the Republic of Korea",
+          "phase": ""
+        },
+        {
+          "nctId": "NCT03682068",
           "status": "ACTIVE_NOT_RECRUITING",
-          "date": "2026-12-11",
-          "title": "A Phase III Study of Ceralasertib Plus Durvalumab Versus Docetaxel in Patients With Non Small Cell Lung Cancer (NSCLC) Whose Disease Progressed On or After Prior Anti PD (L)1 Therapy And Platinum Based Chemotherapy",
+          "date": "2026-12-18",
+          "title": "Study of Durvalumab Given With Chemotherapy, Durvalumab in Combination With Tremelimumab Given With Chemotherapy, or Chemotherapy in Patients With Unresectable Urothelial Cancer",
           "phase": "PHASE3"
         },
         {
-          "nctId": "NCT07546760",
-          "status": "RECRUITING",
-          "date": "2026-12-11",
-          "title": "A Phase I Study to Investigate the Effect of Hepatic Impairment of AZD9550 and AZD6234",
-          "phase": "PHASE1"
-        },
-        {
-          "nctId": "NCT04960709",
+          "nctId": "NCT04590963",
           "status": "ACTIVE_NOT_RECRUITING",
-          "date": "2026-12-11",
-          "title": "Treatment Combination of Durvalumab, Tremelimumab and Enfortumab Vedotin or Durvalumab and Enfortumab Vedotin in Patients With Muscle Invasive Bladder Cancer Ineligible to Cisplatin or Who Refuse Cisplatin",
+          "date": "2026-12-18",
+          "title": "Assessment of Efficacy and Safety of Monalizumab Plus Cetuximab Compared to Placebo Plus Cetuximab in Recurrent or Metastatic Head and Neck Cancer",
           "phase": "PHASE3"
         }
       ]
@@ -1340,17 +1340,17 @@
           "phase": "PHASE2"
         },
         {
-          "nctId": "NCT07123779",
-          "status": "RECRUITING",
-          "date": "2026-10-30",
-          "title": "HS235 Study in Overweight and Obese Participants With Combined Pre and Post-Capillary Pulmonary Hypertension Due to Heart Failure With Preserved Ejection Fraction",
-          "phase": "PHASE1/PHASE2"
-        },
-        {
           "nctId": "NCT07143448",
           "status": "RECRUITING",
           "date": "2026-10-30",
           "title": "A Study of HS235 for Treatment of Pulmonary Arterial Hypertension (PAH) in Adults",
+          "phase": "PHASE1/PHASE2"
+        },
+        {
+          "nctId": "NCT07123779",
+          "status": "RECRUITING",
+          "date": "2026-10-30",
+          "title": "HS235 Study in Overweight and Obese Participants With Combined Pre and Post-Capillary Pulmonary Hypertension Due to Heart Failure With Preserved Ejection Fraction",
           "phase": "PHASE1/PHASE2"
         },
         {
@@ -1393,8 +1393,15 @@
     "HLN.L": {
       "companyName": "Haleon plc",
       "queryUsed": "Haleon",
-      "activeTrialsCount": 9,
+      "activeTrialsCount": 10,
       "recentTrials": [
+        {
+          "nctId": "NCT07991243",
+          "status": "NOT_YET_RECRUITING",
+          "date": "2026-12-14",
+          "title": "A Clinical Study to Evaluate Intra-Oral Kinetics of Fluoride Containing Dentifrices",
+          "phase": "NA"
+        },
         {
           "nctId": "NCT07817134",
           "status": "RECRUITING",
@@ -1422,13 +1429,6 @@
           "date": "2026-11-17",
           "title": "A Study Evaluating the Impact of a Painkiller Product on Quality-of-Life and Daily Functioning",
           "phase": ""
-        },
-        {
-          "nctId": "NCT07931859",
-          "status": "NOT_YET_RECRUITING",
-          "date": "2026-11-12",
-          "title": "A Retrospective Study to Assess Patient-Reported Treatment Experience With Over-the-Counter Analgesic Products",
-          "phase": ""
         }
       ]
     },
@@ -1438,18 +1438,25 @@
       "activeTrialsCount": 18,
       "recentTrials": [
         {
-          "nctId": "NCT07094087",
-          "status": "ACTIVE_NOT_RECRUITING",
-          "date": "2026-12-07",
-          "title": "Efficacy and Safety of 4F-PCC (4-Factor Prothrombin Complex Concentrate) in Adult Patients Undergoing Complex Cardiovascular Surgery With Cardiopulmonary Bypass (CPB)",
+          "nctId": "NCT07080905",
+          "status": "RECRUITING",
+          "date": "2026-12-17",
+          "title": "Phase 3, Open-label, Single-dose Study of CSL222 in Adolescent Male Subjects (≥ 12 to < 18 Years of Age) With Severe or Moderately Severe Hemophilia B",
           "phase": "PHASE3"
         },
         {
           "nctId": "NCT05485961",
           "status": "RECRUITING",
-          "date": "2026-12-03",
+          "date": "2026-12-16",
           "title": "Combined Dose-Finding and CV Outcomes Study With CSL300 (Clazakizumab) in Adult Subjects With ESKD Undergoing Dialysis (POSIBIL6ESKD)",
           "phase": "PHASE2/PHASE3"
+        },
+        {
+          "nctId": "NCT07094087",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "date": "2026-12-07",
+          "title": "Efficacy and Safety of 4F-PCC (4-Factor Prothrombin Complex Concentrate) in Adult Patients Undergoing Complex Cardiovascular Surgery With Cardiopulmonary Bypass (CPB)",
+          "phase": "PHASE3"
         },
         {
           "nctId": "NCT07648264",
@@ -1464,13 +1471,6 @@
           "date": "2026-11-27",
           "title": "Long-term Follow-up Study of Male Adults With Hemophilia B Previously Treated With Etranacogene Dezaparvovec (CSL222)",
           "phase": ""
-        },
-        {
-          "nctId": "NCT07080905",
-          "status": "RECRUITING",
-          "date": "2026-11-25",
-          "title": "Phase 3, Open-label, Single-dose Study of CSL222 in Adolescent Male Subjects (≥ 12 to < 18 Years of Age) With Severe or Moderately Severe Hemophilia B",
-          "phase": "PHASE3"
         }
       ]
     },
@@ -1528,47 +1528,54 @@
       "activeTrialsCount": 35,
       "recentTrials": [
         {
-          "nctId": "NCT03526835",
-          "status": "RECRUITING",
-          "date": "2026-12-10",
-          "title": "A Study of Bispecific Antibody MCLA-158 in Patients With Advanced Solid Tumors",
-          "phase": "PHASE1/PHASE2"
-        },
-        {
-          "nctId": "NCT06525220",
+          "nctId": "NCT06635824",
           "status": "ACTIVE_NOT_RECRUITING",
-          "date": "2026-12-10",
-          "title": "A Phase 3 Study to Evaluate Petosemtamab Plus Pembrolizumab vs Pembrolizumab in First-line Treatment of Head and Neck Cancer (LiGeR - HN1)",
+          "date": "2026-12-14",
+          "title": "Trial to Evaluate Acasunlimab and Pembrolizumab Combination Superiority Over Standard of Care Docetaxel in Non-Small Cell Lung Cancer (ABBIL1TY NSCLC-06)",
           "phase": "PHASE3"
         },
         {
-          "nctId": "NCT07288177",
+          "nctId": "NCT07859215",
           "status": "RECRUITING",
-          "date": "2026-12-08",
-          "title": "Study to Assess the Efficacy and Safety of Rina-S in Participants With Non-small Cell Lung Cancer",
-          "phase": "PHASE2"
+          "date": "2026-12-14",
+          "title": "Study to Assess the Efficacy and Safety of Rina-S Plus Standard of Care Compared to Standard of Care Maintenance Treatment After First-line (1L) Platinum-based Chemotherapy in Participants With Ovarian Cancer",
+          "phase": "PHASE3"
         },
         {
-          "nctId": "NCT04663347",
-          "status": "ACTIVE_NOT_RECRUITING",
-          "date": "2026-12-08",
-          "title": "Safety and Efficacy Trial of Epcoritamab Combinations in Subjects With B-cell Non-Hodgkin Lymphoma (B-NHL)",
+          "nctId": "NCT07384715",
+          "status": "RECRUITING",
+          "date": "2026-12-14",
+          "title": "First-in-human (FIH) Trial of GEN3018 in Relapsed or Refractory (R/R) Acute Myeloid Leukemia (AML) or Higher-risk Myelodysplastic Syndrome (HR-MDS)",
+          "phase": "PHASE1"
+        },
+        {
+          "nctId": "NCT05579366",
+          "status": "RECRUITING",
+          "date": "2026-12-14",
+          "title": "Rinatabart Sesutecan (Rina-S, PRO1184, GEN1184) for Advanced Solid Tumors (GCT1184-01/ PRO1184-001)",
           "phase": "PHASE1/PHASE2"
         },
         {
-          "nctId": "NCT07225270",
-          "status": "RECRUITING",
-          "date": "2026-12-08",
-          "title": "Study to Assess the Efficacy and Safety of Rina-S Plus Standard of Care Compared to Standard of Care for Maintenance Treatment of Participants With Recurrent Platinum-sensitive Ovarian Cancer After Second-line (2L) Platinum-based Doublet Chemotherapy",
-          "phase": "PHASE3"
+          "nctId": "NCT04623541",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "date": "2026-12-14",
+          "title": "Safety and Efficacy Study of Epcoritamab in Subjects With Relapsed/Refractory Chronic Lymphocytic Leukemia and Richter's Syndrome",
+          "phase": "PHASE1/PHASE2"
         }
       ]
     },
     "BEAM": {
       "companyName": "Beam Therapeutics Inc.",
       "queryUsed": "Beam Therapeutics",
-      "activeTrialsCount": 6,
+      "activeTrialsCount": 7,
       "recentTrials": [
+        {
+          "nctId": "NCT07993401",
+          "status": "NOT_YET_RECRUITING",
+          "date": "2026-12-14",
+          "title": "A Study to Evaluate the Safety and Efficacy of BEAM-304 in Patients With Phenylketonuria (PKU)",
+          "phase": "PHASE1/PHASE2"
+        },
         {
           "nctId": "NCT06389877",
           "status": "RECRUITING",
@@ -1595,13 +1602,6 @@
           "status": "ACTIVE_NOT_RECRUITING",
           "date": "2025-12-16",
           "title": "BEACON: A Study Evaluating the Safety and Efficacy of BEAM-101 in Patients With Severe Sickle Cell Disease",
-          "phase": "PHASE1/PHASE2"
-        },
-        {
-          "nctId": "NCT06735755",
-          "status": "RECRUITING",
-          "date": "2025-12-15",
-          "title": "A Phase 1/2, Dose-Exploration Study to Evaluate the Safety and Efficacy of BEAM-301 in Patients With Glycogen Storage Disease Type Ia (GSDIa)",
           "phase": "PHASE1/PHASE2"
         }
       ]
